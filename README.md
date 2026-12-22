@@ -49,6 +49,7 @@ same default, so that it also runs in Terminal: `CITY=${NESOS_OPTION_CITY:-Paris
 | `list` | several texts, `choices` being suggestions | one a line |
 | `dates` | days with a name | `2027-06-21 Summer`, one a line |
 | `zones` | cities | `Europe/Paris`, one a line |
+| `secret` | a hidden text, for a key or a password, kept in the keychain (Nesos 0.9.0 and later) | the text; `default` must be `""` |
 
 `title` and `help` are a text, or one for each language. Always quote these
 variables in the script: people can type anything.

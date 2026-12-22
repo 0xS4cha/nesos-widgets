@@ -14,7 +14,7 @@ LANGUAGES = {"es", "fr"}
 LIMITS = {"name": 40, "author": 39, "description": 160}
 KEYS = {"name", "author", "description", "icon", "color", "category", "requires", "contacts", "options", "translations"}
 EXAMPLES = {"en": "example.json", "es": "example.es.json", "fr": "example.fr.json"}
-OPTION_TYPES = {"text", "choice", "list", "dates", "zones"}
+OPTION_TYPES = {"text", "choice", "list", "dates", "zones", "secret"}
 HOST = r"[a-z0-9-]+(?:\.[a-z0-9-]+)+"
 
 
@@ -43,6 +43,8 @@ def check_options(options, script):
             problems.append(f"option {name}: title and help must be texts of 1 to 40 and 160 characters")
         if not isinstance(option.get("default"), str) or len(option["default"]) > 1000:
             problems.append(f"option {name}: default must be a text")
+        if option.get("type") == "secret" and option.get("default") != "":
+            problems.append(f"option {name}: a secret has no default")
         choices = option.get("choices", [])
         if not isinstance(choices, list) or len(choices) > 40 or not all(
             isinstance(c, dict) and c.keys() <= {"value", "title"} and isinstance(c.get("value"), str)
