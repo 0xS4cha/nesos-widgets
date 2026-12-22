@@ -1,0 +1,33 @@
+{
+  "title": "Programmes les plus actifs",
+  "icon": "flame.fill",
+  "color": "red",
+  "rows": [
+    {
+      "label": "Browser",
+      "progress": 0.184,
+      "value": "18.4%"
+    },
+    {
+      "label": "Music",
+      "progress": 0.092,
+      "value": "9.2%"
+    },
+    {
+      "label": "Editor",
+      "progress": 0.061,
+      "value": "6.1%"
+    },
+    {
+      "label": "Mail",
+      "progress": 0.023,
+      "value": "2.3%"
+    },
+    {
+      "label": "Notes",
+      "progress": 0.008,
+      "value": "0.8%"
+    }
+  ],
+  "refresh": 5
+}

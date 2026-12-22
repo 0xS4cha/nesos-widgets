@@ -1,0 +1,38 @@
+{
+  "title": "Relojes del mundo",
+  "icon": "globe",
+  "color": "indigo",
+  "rows": [
+    {
+      "label": "Los Angeles",
+      "value": "mar. 07:00",
+      "icon": "sun.max.fill",
+      "color": "yellow"
+    },
+    {
+      "label": "New York",
+      "value": "mar. 10:00",
+      "icon": "sun.max.fill",
+      "color": "yellow"
+    },
+    {
+      "label": "London",
+      "value": "mar. 15:00",
+      "icon": "sun.max.fill",
+      "color": "yellow"
+    },
+    {
+      "label": "Tokyo",
+      "value": "mié. 00:00",
+      "icon": "moon.fill",
+      "color": "indigo"
+    },
+    {
+      "label": "Sydney",
+      "value": "mié. 02:00",
+      "icon": "moon.fill",
+      "color": "indigo"
+    }
+  ],
+  "refresh": 20
+}

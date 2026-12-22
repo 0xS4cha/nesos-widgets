@@ -1,0 +1,56 @@
+{
+  "title": "Paris",
+  "icon": "cloud.sun.fill",
+  "color": "cyan",
+  "value": "10°",
+  "caption": "Peu nuageux",
+  "chart": [
+    9.5,
+    9.4,
+    8.8,
+    8.2,
+    7.5,
+    6.9,
+    6.5,
+    6.2,
+    6.0,
+    6.1,
+    6.0,
+    5.9,
+    6.0,
+    6.1,
+    6.1,
+    6.0,
+    5.8,
+    5.7,
+    5.9,
+    6.4,
+    6.9,
+    7.4,
+    8.2,
+    9.3
+  ],
+  "rows": [
+    {
+      "icon": "thermometer.high",
+      "label": "Max",
+      "value": "10°"
+    },
+    {
+      "icon": "thermometer.low",
+      "label": "Min",
+      "value": "6°"
+    },
+    {
+      "icon": "umbrella.fill",
+      "label": "Pluie",
+      "value": "35%"
+    },
+    {
+      "icon": "wind",
+      "label": "Vent",
+      "value": "14 km/h"
+    }
+  ],
+  "refresh": 1800
+}

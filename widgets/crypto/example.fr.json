@@ -1,0 +1,50 @@
+{
+  "title": "Crypto",
+  "icon": "bitcoinsign.circle.fill",
+  "color": "orange",
+  "value": 64250,
+  "caption": "Bitcoin, 7 derniers jours",
+  "chart": [
+    60100,
+    60900,
+    60400,
+    61200,
+    62050,
+    61700,
+    62400,
+    62100,
+    61500,
+    61950,
+    62800,
+    63300,
+    62900,
+    63050,
+    62600,
+    63400,
+    63900,
+    63500,
+    64100,
+    64250
+  ],
+  "rows": [
+    {
+      "label": "Bitcoin",
+      "value": "64250  +1.8%",
+      "color": "green",
+      "url": "https://www.coingecko.com/en/coins/bitcoin"
+    },
+    {
+      "label": "Ethereum",
+      "value": "3120  -0.6%",
+      "color": "red",
+      "url": "https://www.coingecko.com/en/coins/ethereum"
+    },
+    {
+      "label": "Solana",
+      "value": "148  +3.1%",
+      "color": "green",
+      "url": "https://www.coingecko.com/en/coins/solana"
+    }
+  ],
+  "refresh": 300
+}

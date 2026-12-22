@@ -6,6 +6,7 @@
   "color": "red",
   "category": "System",
   "requires": ["jq"],
+  "contacts": [],
   "translations": {
     "es": {
       "name": "Programas más activos",

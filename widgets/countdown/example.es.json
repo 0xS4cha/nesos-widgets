@@ -1,0 +1,18 @@
+{
+  "title": "Cuenta atrás",
+  "icon": "calendar.badge.clock",
+  "color": "pink",
+  "value": 10,
+  "caption": "días para Año Nuevo",
+  "rows": [
+    {
+      "label": "Primavera",
+      "value": "88 días"
+    },
+    {
+      "label": "Verano",
+      "value": "181 días"
+    }
+  ],
+  "refresh": 3600
+}

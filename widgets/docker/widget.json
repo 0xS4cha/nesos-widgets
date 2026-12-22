@@ -6,6 +6,7 @@
   "color": "blue",
   "category": "Developer",
   "requires": ["docker", "jq"],
+  "contacts": [],
   "translations": {
     "es": {
       "name": "Docker",

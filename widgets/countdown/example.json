@@ -1,0 +1,18 @@
+{
+  "title": "Countdown",
+  "icon": "calendar.badge.clock",
+  "color": "pink",
+  "value": 10,
+  "caption": "days until New Year",
+  "rows": [
+    {
+      "label": "Spring",
+      "value": "88 days"
+    },
+    {
+      "label": "Summer",
+      "value": "181 days"
+    }
+  ],
+  "refresh": 3600
+}

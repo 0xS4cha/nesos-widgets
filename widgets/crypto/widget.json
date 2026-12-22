@@ -1,19 +1,55 @@
 {
   "name": "Crypto prices",
   "author": "0xS4cha",
-  "description": "Price and change over a day for a few coins, from CoinGecko. Choose the coins at the top.",
+  "description": "Price and change over a day for the coins you follow, from CoinGecko.",
   "icon": "bitcoinsign.circle.fill",
   "color": "orange",
   "category": "Everyday",
   "requires": ["curl", "jq"],
+  "contacts": ["api.coingecko.com"],
+  "options": [
+    {
+      "id": "COINS",
+      "type": "list",
+      "title": { "en": "Coins", "fr": "Monnaies", "es": "Monedas" },
+      "help": { "en": "The name in the address of the coin's page on coingecko.com.", "fr": "Le nom dans l'adresse de la page de la monnaie sur coingecko.com.", "es": "El nombre en la dirección de la página de la moneda en coingecko.com." },
+      "default": "bitcoin\nethereum\nsolana",
+      "choices": [
+        { "value": "bitcoin" },
+        { "value": "ethereum" },
+        { "value": "solana" },
+        { "value": "cardano" },
+        { "value": "dogecoin" },
+        { "value": "litecoin" },
+        { "value": "polkadot" },
+        { "value": "ripple" },
+        { "value": "chainlink" },
+        { "value": "monero" }
+      ]
+    },
+    {
+      "id": "CURRENCY",
+      "type": "choice",
+      "title": { "en": "Currency", "fr": "Devise", "es": "Divisa" },
+      "default": "usd",
+      "choices": [
+        { "value": "usd", "title": { "en": "US dollar ($)", "fr": "Dollar américain ($)", "es": "Dólar estadounidense ($)" } },
+        { "value": "eur", "title": "Euro (€)" },
+        { "value": "gbp", "title": { "en": "Pound (£)", "fr": "Livre sterling (£)", "es": "Libra esterlina (£)" } },
+        { "value": "chf", "title": { "en": "Swiss franc", "fr": "Franc suisse", "es": "Franco suizo" } },
+        { "value": "cad", "title": { "en": "Canadian dollar", "fr": "Dollar canadien", "es": "Dólar canadiense" } },
+        { "value": "jpy", "title": "Yen (¥)" }
+      ]
+    }
+  ],
   "translations": {
     "es": {
       "name": "Precios cripto",
-      "description": "Precio y variación en un día de algunas monedas, desde CoinGecko. Elígelas al principio del script."
+      "description": "Precio y variación en un día de las monedas que sigues, desde CoinGecko."
     },
     "fr": {
       "name": "Cours des cryptos",
-      "description": "Prix et variation sur un jour de quelques monnaies, depuis CoinGecko. Choisis-les en haut du script."
+      "description": "Prix et variation sur un jour des monnaies que tu suis, depuis CoinGecko."
     }
   }
 }

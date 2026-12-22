@@ -1,9 +1,7 @@
 #!/bin/bash
 # One date per line, year-month-day, then its name.
-DATES="
-2027-01-01 New Year
-2027-06-21 Summer
-"
+DATES=${NESOS_OPTION_DATES-"2027-01-01 New Year
+2027-06-21 Summer"}
 
 case $NESOS_LANGUAGE in
     fr) title="Compte à rebours" until="jours avant" days="jours" none="Aucune date à venir" ;;

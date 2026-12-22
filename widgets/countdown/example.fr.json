@@ -1,0 +1,18 @@
+{
+  "title": "Compte à rebours",
+  "icon": "calendar.badge.clock",
+  "color": "pink",
+  "value": 10,
+  "caption": "jours avant Nouvel an",
+  "rows": [
+    {
+      "label": "Printemps",
+      "value": "88 jours"
+    },
+    {
+      "label": "Été",
+      "value": "181 jours"
+    }
+  ],
+  "refresh": 3600
+}

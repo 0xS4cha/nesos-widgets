@@ -1,0 +1,38 @@
+{
+  "title": "World clocks",
+  "icon": "globe",
+  "color": "indigo",
+  "rows": [
+    {
+      "label": "Los Angeles",
+      "value": "Tue 07:00",
+      "icon": "sun.max.fill",
+      "color": "yellow"
+    },
+    {
+      "label": "New York",
+      "value": "Tue 10:00",
+      "icon": "sun.max.fill",
+      "color": "yellow"
+    },
+    {
+      "label": "London",
+      "value": "Tue 15:00",
+      "icon": "sun.max.fill",
+      "color": "yellow"
+    },
+    {
+      "label": "Tokyo",
+      "value": "Wed 00:00",
+      "icon": "moon.fill",
+      "color": "indigo"
+    },
+    {
+      "label": "Sydney",
+      "value": "Wed 02:00",
+      "icon": "moon.fill",
+      "color": "indigo"
+    }
+  ],
+  "refresh": 20
+}

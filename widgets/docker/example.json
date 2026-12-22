@@ -1,0 +1,34 @@
+{
+  "title": "Docker",
+  "icon": "shippingbox.fill",
+  "color": "blue",
+  "value": 2,
+  "caption": "running of 3",
+  "rows": [
+    {
+      "label": "web",
+      "value": "Up 2 hours",
+      "icon": "circle.fill",
+      "color": "green"
+    },
+    {
+      "label": "database",
+      "value": "Up 2 hours",
+      "icon": "circle.fill",
+      "color": "green"
+    },
+    {
+      "label": "cache",
+      "value": "Exited 3 days ago",
+      "icon": "circle.fill",
+      "color": "white"
+    }
+  ],
+  "buttons": [
+    {
+      "title": "Stop all",
+      "action": "stop"
+    }
+  ],
+  "refresh": 15
+}
