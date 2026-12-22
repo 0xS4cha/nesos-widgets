@@ -1,0 +1,19 @@
+{
+  "name": "Crypto prices",
+  "author": "0xS4cha",
+  "description": "Price and change over a day for a few coins, from CoinGecko. Choose the coins at the top.",
+  "icon": "bitcoinsign.circle.fill",
+  "color": "orange",
+  "category": "Everyday",
+  "requires": ["curl", "jq"],
+  "translations": {
+    "es": {
+      "name": "Precios cripto",
+      "description": "Precio y variación en un día de algunas monedas, desde CoinGecko. Elígelas al principio del script."
+    },
+    "fr": {
+      "name": "Cours des cryptos",
+      "description": "Prix et variation sur un jour de quelques monnaies, depuis CoinGecko. Choisis-les en haut du script."
+    }
+  }
+}

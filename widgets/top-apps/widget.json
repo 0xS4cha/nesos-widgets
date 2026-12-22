@@ -1,0 +1,19 @@
+{
+  "name": "Busiest programs",
+  "author": "0xS4cha",
+  "description": "What uses the processor the most right now.",
+  "icon": "flame.fill",
+  "color": "red",
+  "category": "System",
+  "requires": ["jq"],
+  "translations": {
+    "es": {
+      "name": "Programas más activos",
+      "description": "Lo que más usa el procesador ahora mismo."
+    },
+    "fr": {
+      "name": "Programmes les plus actifs",
+      "description": "Ce qui utilise le plus le processeur en ce moment."
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Docker",
+  "author": "0xS4cha",
+  "description": "Your containers and their state, with a button to stop them all.",
+  "icon": "shippingbox.fill",
+  "color": "blue",
+  "category": "Developer",
+  "requires": ["docker", "jq"],
+  "translations": {
+    "es": {
+      "name": "Docker",
+      "description": "Tus contenedores y su estado, con un botón para pararlos todos."
+    },
+    "fr": {
+      "name": "Docker",
+      "description": "Tes conteneurs et leur état, avec un bouton pour tous les arrêter."
+    }
+  }
+}

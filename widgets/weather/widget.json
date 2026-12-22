@@ -1,0 +1,19 @@
+{
+  "name": "Weather",
+  "author": "0xS4cha",
+  "description": "Temperature now and for the next hours, from Open-Meteo. Set your city's coordinates at the top.",
+  "icon": "cloud.sun.fill",
+  "color": "cyan",
+  "category": "Everyday",
+  "requires": ["curl", "jq"],
+  "translations": {
+    "es": {
+      "name": "El tiempo",
+      "description": "La temperatura ahora y en las próximas horas, desde Open-Meteo. Pon las coordenadas de tu ciudad al principio del script."
+    },
+    "fr": {
+      "name": "Météo",
+      "description": "La température maintenant et dans les prochaines heures, depuis Open-Meteo. Mets les coordonnées de ta ville en haut du script."
+    }
+  }
+}

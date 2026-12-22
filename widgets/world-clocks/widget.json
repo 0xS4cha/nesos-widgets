@@ -1,0 +1,19 @@
+{
+  "name": "World clocks",
+  "author": "0xS4cha",
+  "description": "The time in other cities. Choose them at the top.",
+  "icon": "globe",
+  "color": "indigo",
+  "category": "Everyday",
+  "requires": ["jq"],
+  "translations": {
+    "es": {
+      "name": "Relojes del mundo",
+      "description": "La hora en otras ciudades. Elígelas al principio del script."
+    },
+    "fr": {
+      "name": "Horloges du monde",
+      "description": "L'heure dans d'autres villes. Choisis-les en haut du script."
+    }
+  }
+}

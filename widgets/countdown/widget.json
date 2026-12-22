@@ -1,0 +1,19 @@
+{
+  "name": "Countdown",
+  "author": "0xS4cha",
+  "description": "The days left before the dates that matter to you. Write them at the top.",
+  "icon": "calendar.badge.clock",
+  "color": "pink",
+  "category": "Everyday",
+  "requires": ["jq"],
+  "translations": {
+    "es": {
+      "name": "Cuenta atrás",
+      "description": "Los días que faltan para las fechas que te importan. Escríbelas al principio del script."
+    },
+    "fr": {
+      "name": "Compte à rebours",
+      "description": "Les jours qui restent avant les dates qui comptent pour toi. Écris-les en haut du script."
+    }
+  }
+}
