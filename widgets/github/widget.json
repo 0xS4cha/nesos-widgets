@@ -1,0 +1,72 @@
+{
+  "name": "GitHub",
+  "author": "0xS4cha",
+  "description": "Pull requests to review, your issues, your stars and the downloads of a project.",
+  "icon": "chevron.left.forwardslash.chevron.right",
+  "color": "purple",
+  "category": "Developer",
+  "requires": [
+    "curl",
+    "jq"
+  ],
+  "contacts": [
+    "api.github.com"
+  ],
+  "options": [
+    {
+      "id": "LOGIN",
+      "type": "text",
+      "title": {
+        "en": "GitHub name",
+        "fr": "Nom GitHub",
+        "es": "Nombre de GitHub"
+      },
+      "help": {
+        "en": "Yours, as in github.com/name.",
+        "fr": "Le tien, comme dans github.com/nom.",
+        "es": "El tuyo, como en github.com/nombre."
+      },
+      "default": ""
+    },
+    {
+      "id": "REPO",
+      "type": "text",
+      "title": {
+        "en": "Project to follow",
+        "fr": "Projet à suivre",
+        "es": "Proyecto a seguir"
+      },
+      "help": {
+        "en": "Optional: owner/project, for its downloads.",
+        "fr": "Facultatif : propriétaire/projet, pour ses téléchargements.",
+        "es": "Opcional: propietario/proyecto, para sus descargas."
+      },
+      "default": ""
+    },
+    {
+      "id": "TOKEN",
+      "type": "secret",
+      "title": {
+        "en": "Token",
+        "fr": "Jeton",
+        "es": "Token"
+      },
+      "help": {
+        "en": "Optional: to see private projects too. Create a read-only one in github.com/settings/tokens.",
+        "fr": "Facultatif : pour voir aussi le privé. Crée-en un en lecture seule sur github.com/settings/tokens.",
+        "es": "Opcional: para ver también lo privado. Crea uno de solo lectura en github.com/settings/tokens."
+      },
+      "default": ""
+    }
+  ],
+  "translations": {
+    "fr": {
+      "name": "GitHub",
+      "description": "Les PR à relire, tes issues, tes étoiles et les téléchargements d’un projet."
+    },
+    "es": {
+      "name": "GitHub",
+      "description": "Las PR por revisar, tus issues, tus estrellas y las descargas de un proyecto."
+    }
+  }
+}

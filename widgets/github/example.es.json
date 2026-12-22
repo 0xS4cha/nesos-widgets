@@ -1,0 +1,76 @@
+{
+  "title": "GitHub",
+  "icon": "chevron.left.forwardslash.chevron.right",
+  "color": "purple",
+  "value": 164,
+  "caption": "estrellas",
+  "rows": [
+    {
+      "label": "Por revisar",
+      "icon": "eye.fill",
+      "value": 1,
+      "color": "orange",
+      "url": "https://github.com/pulls/review-requested"
+    },
+    {
+      "label": "Inicio más rápido",
+      "icon": "arrow.triangle.pull",
+      "color": "orange",
+      "value": "island",
+      "url": "https://github.com/alex/island/pull/12"
+    },
+    {
+      "label": "Mis PR abiertas",
+      "icon": "arrow.triangle.pull",
+      "value": 1,
+      "url": "https://github.com/pulls"
+    },
+    {
+      "label": "Ordenar las notas por fecha",
+      "icon": "arrow.turn.down.right",
+      "color": "white",
+      "value": "notes",
+      "url": "https://github.com/alex/notes/pull/4"
+    },
+    {
+      "label": "Issues abiertas",
+      "icon": "smallcircle.filled.circle",
+      "value": 6,
+      "url": "https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Aalex"
+    },
+    {
+      "label": "Descargas",
+      "icon": "arrow.down.circle.fill",
+      "color": "green",
+      "value": 1285,
+      "url": "https://github.com/alex/island/releases"
+    },
+    {
+      "label": "Última versión",
+      "icon": "tag.fill",
+      "value": "v1.4.0 · 412",
+      "url": "https://github.com/alex/island/releases/tag/v1.4.0"
+    },
+    {
+      "label": "island",
+      "icon": "star.fill",
+      "color": "yellow",
+      "value": 128,
+      "url": "https://github.com/alex/island"
+    },
+    {
+      "label": "notes",
+      "icon": "star.fill",
+      "color": "yellow",
+      "value": 36,
+      "url": "https://github.com/alex/notes"
+    }
+  ],
+  "buttons": [
+    {
+      "title": "GitHub",
+      "url": "https://github.com/alex"
+    }
+  ],
+  "refresh": 900
+}
