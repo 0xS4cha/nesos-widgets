@@ -1,0 +1,87 @@
+{
+  "name": "42",
+  "author": "0xS4cha",
+  "description": "Your hours at school 42 against your goal, your black hole, projects and next event.",
+  "icon": "graduationcap.fill",
+  "color": "teal",
+  "category": "Everyday",
+  "requires": [
+    "curl",
+    "jq"
+  ],
+  "contacts": [
+    "api.intra.42.fr"
+  ],
+  "options": [
+    {
+      "id": "LOGIN",
+      "type": "text",
+      "title": {
+        "en": "Login",
+        "fr": "Login",
+        "es": "Login"
+      },
+      "help": {
+        "en": "Yours at 42.",
+        "fr": "Le tien à 42.",
+        "es": "El tuyo en 42."
+      },
+      "default": ""
+    },
+    {
+      "id": "UID",
+      "type": "text",
+      "title": {
+        "en": "UID of your application",
+        "fr": "UID de ton application",
+        "es": "UID de tu aplicación"
+      },
+      "help": {
+        "en": "Create one on profile.intra.42.fr/oauth/applications/new. Any redirect address will do.",
+        "fr": "Crée-en une sur profile.intra.42.fr/oauth/applications/new. N’importe quelle adresse de redirection convient.",
+        "es": "Crea una en profile.intra.42.fr/oauth/applications/new. Sirve cualquier dirección de redirección."
+      },
+      "default": ""
+    },
+    {
+      "id": "SECRET",
+      "type": "secret",
+      "title": {
+        "en": "Secret of your application",
+        "fr": "Secret de ton application",
+        "es": "Secreto de tu aplicación"
+      },
+      "help": {
+        "en": "Under the UID. 42 renews it: paste the new one when the widget asks.",
+        "fr": "Sous l’UID. 42 le renouvelle : colle le nouveau quand le widget le demande.",
+        "es": "Bajo el UID. 42 lo renueva: pega el nuevo cuando el widget lo pida."
+      },
+      "default": ""
+    },
+    {
+      "id": "GOAL",
+      "type": "text",
+      "title": {
+        "en": "Hours a month",
+        "fr": "Heures par mois",
+        "es": "Horas al mes"
+      },
+      "help": {
+        "en": "For a scholarship or a contract, such as 140. 0 for no goal.",
+        "fr": "Pour une bourse ou un contrat, par exemple 140. 0 pour aucun objectif.",
+        "es": "Para una beca o un contrato, por ejemplo 140. 0 para ningún objetivo."
+      },
+      "default": "0"
+    }
+  ],
+  "translations": {
+    "es": {
+      "name": "42",
+      "description": "Tus horas en 42 frente a tu objetivo, tu agujero negro, tus proyectos y el próximo evento."
+    },
+    "fr": {
+      "name": "42",
+      "description": "Tes heures à 42 face à ton objectif, ton trou noir, tes projets et le prochain événement."
+    }
+  }
+}
