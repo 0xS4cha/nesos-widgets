@@ -1,0 +1,75 @@
+{
+  "name": "FiveM server",
+  "author": "0xS4cha",
+  "description": "Players and slots of a FiveM or RedM server, and whether it is up.",
+  "icon": "gamecontroller.fill",
+  "color": "orange",
+  "category": "Everyday",
+  "requires": [
+    "curl",
+    "jq"
+  ],
+  "contacts": [
+    "frontend.cfx-services.net"
+  ],
+  "options": [
+    {
+      "id": "SERVER",
+      "type": "text",
+      "title": {
+        "en": "Server",
+        "fr": "Serveur",
+        "es": "Servidor"
+      },
+      "help": {
+        "en": "Its cfx.re/join link or code. For a server you are working on, its address: 127.0.0.1:30120.",
+        "fr": "Son lien ou son code cfx.re/join. Pour un serveur en développement, son adresse : 127.0.0.1:30120.",
+        "es": "Su enlace o código cfx.re/join. Para un servidor en desarrollo, su dirección: 127.0.0.1:30120."
+      },
+      "default": ""
+    },
+    {
+      "id": "SHOW",
+      "type": "choice",
+      "title": {
+        "en": "Show",
+        "fr": "Afficher",
+        "es": "Mostrar"
+      },
+      "default": "players",
+      "choices": [
+        {
+          "value": "players",
+          "title": {
+            "en": "Numbers and players",
+            "fr": "Les chiffres et les joueurs",
+            "es": "Las cifras y los jugadores"
+          }
+        },
+        {
+          "value": "numbers",
+          "title": {
+            "en": "Only numbers",
+            "fr": "Seulement les chiffres",
+            "es": "Solo las cifras"
+          }
+        }
+      ],
+      "help": {
+        "en": "The public list often hides names and pings. With the address of the server, they can appear.",
+        "fr": "La liste publique masque souvent les noms et les pings. Avec l’adresse du serveur, ils peuvent apparaître.",
+        "es": "La lista pública suele ocultar los nombres y los pings. Con la dirección del servidor, pueden aparecer."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "name": "Serveur FiveM",
+      "description": "Joueurs et places d’un serveur FiveM ou RedM, et s’il est en ligne."
+    },
+    "es": {
+      "name": "Servidor FiveM",
+      "description": "Jugadores y plazas de un servidor FiveM o RedM, y si está en línea."
+    }
+  }
+}

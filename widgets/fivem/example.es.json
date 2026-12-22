@@ -1,0 +1,53 @@
+{
+  "title": "Los amigos RP",
+  "icon": "gamecontroller.fill",
+  "color": "orange",
+  "value": 5,
+  "caption": "jugadores de 48",
+  "rows": [
+    {
+      "label": "Plazas",
+      "icon": "person.3.fill",
+      "value": "10 %",
+      "progress": 0.10416666666666667,
+      "color": "orange"
+    },
+    {
+      "label": "Ping medio",
+      "icon": "wifi",
+      "value": "64 ms",
+      "color": "green"
+    },
+    {
+      "label": "Modo",
+      "icon": "flag.fill",
+      "value": "Roleplay"
+    },
+    {
+      "label": "Alex",
+      "icon": "person.fill",
+      "value": "24 ms"
+    },
+    {
+      "label": "Ines",
+      "icon": "person.fill",
+      "value": "38 ms"
+    },
+    {
+      "label": "Leo",
+      "icon": "person.fill"
+    },
+    {
+      "label": "Malo",
+      "icon": "person.fill",
+      "value": "51 ms"
+    },
+    {
+      "label": "Zoe",
+      "icon": "person.fill",
+      "value": "143 ms"
+    }
+  ],
+  "buttons": [],
+  "refresh": 60
+}
