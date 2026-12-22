@@ -708,6 +708,249 @@
       "sha256": "bee383b41d1d57c7845985a7dfdf86b9d41fdfde56da7331ec77a3197d261270"
     },
     {
+      "id": "discord",
+      "name": "Discord",
+      "author": "0xS4cha",
+      "description": "Who is online and in voice on a Discord server, without an account or a key.",
+      "icon": "gamecontroller.fill",
+      "color": "indigo",
+      "category": "Everyday",
+      "requires": [
+        "curl",
+        "jq"
+      ],
+      "contacts": [
+        "discord.com"
+      ],
+      "options": [
+        {
+          "id": "SERVER",
+          "type": "text",
+          "title": {
+            "en": "Server",
+            "fr": "Serveur",
+            "es": "Servidor"
+          },
+          "help": {
+            "en": "Its ID, or a link to one of its channels. Its widget must be on, in Server Settings.",
+            "fr": "Son identifiant, ou le lien d’un de ses salons. Son widget doit être activé dans Paramètres du serveur.",
+            "es": "Su identificador, o el enlace de uno de sus canales. Su widget debe estar activado en Ajustes del servidor."
+          },
+          "default": "81384788765712384"
+        },
+        {
+          "id": "SHOW",
+          "type": "choice",
+          "title": {
+            "en": "Show",
+            "fr": "Afficher",
+            "es": "Mostrar"
+          },
+          "default": "all",
+          "choices": [
+            {
+              "value": "all",
+              "title": {
+                "en": "Voice, then everyone online",
+                "fr": "Le vocal, puis tous les connectés",
+                "es": "La voz y luego todos los conectados"
+              }
+            },
+            {
+              "value": "voice",
+              "title": {
+                "en": "Only voice",
+                "fr": "Seulement le vocal",
+                "es": "Solo la voz"
+              }
+            }
+          ]
+        }
+      ],
+      "translations": {
+        "fr": {
+          "name": "Discord",
+          "description": "Qui est en ligne et en vocal sur un serveur Discord, sans compte ni clé."
+        },
+        "es": {
+          "name": "Discord",
+          "description": "Quién está en línea y en voz en un servidor de Discord, sin cuenta ni clave."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "The Friends",
+          "icon": "gamecontroller.fill",
+          "color": "indigo",
+          "value": 7,
+          "caption": "online · 3 in voice",
+          "rows": [
+            {
+              "label": "Lounge",
+              "icon": "speaker.wave.2.fill",
+              "color": "green",
+              "value": "Alex, Ines",
+              "url": "https://discord.com/channels/100000000000000001/11"
+            },
+            {
+              "label": "Music",
+              "icon": "speaker.wave.2.fill",
+              "color": "green",
+              "value": "Malo",
+              "url": "https://discord.com/channels/100000000000000001/12"
+            },
+            {
+              "label": "Zoe",
+              "icon": "circle.fill",
+              "color": "red",
+              "value": "Minecraft"
+            },
+            {
+              "label": "Leo",
+              "icon": "circle.fill",
+              "color": "green",
+              "value": "Celeste"
+            },
+            {
+              "label": "Noa",
+              "icon": "circle.fill",
+              "color": "green"
+            },
+            {
+              "label": "Sam",
+              "icon": "circle.fill",
+              "color": "yellow"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "Open",
+              "url": "https://discord.com/channels/100000000000000001"
+            },
+            {
+              "title": "Invite",
+              "url": "https://discord.com/invite/example"
+            }
+          ],
+          "refresh": 300
+        },
+        "es": {
+          "title": "Los amigos",
+          "icon": "gamecontroller.fill",
+          "color": "indigo",
+          "value": 7,
+          "caption": "en línea · 3 en voz",
+          "rows": [
+            {
+              "label": "Sala de voz",
+              "icon": "speaker.wave.2.fill",
+              "color": "green",
+              "value": "Alex, Ines",
+              "url": "https://discord.com/channels/100000000000000001/11"
+            },
+            {
+              "label": "Música",
+              "icon": "speaker.wave.2.fill",
+              "color": "green",
+              "value": "Malo",
+              "url": "https://discord.com/channels/100000000000000001/12"
+            },
+            {
+              "label": "Zoe",
+              "icon": "circle.fill",
+              "color": "red",
+              "value": "Minecraft"
+            },
+            {
+              "label": "Leo",
+              "icon": "circle.fill",
+              "color": "green",
+              "value": "Celeste"
+            },
+            {
+              "label": "Noa",
+              "icon": "circle.fill",
+              "color": "green"
+            },
+            {
+              "label": "Sam",
+              "icon": "circle.fill",
+              "color": "yellow"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "Abrir",
+              "url": "https://discord.com/channels/100000000000000001"
+            },
+            {
+              "title": "Invitar",
+              "url": "https://discord.com/invite/example"
+            }
+          ],
+          "refresh": 300
+        },
+        "fr": {
+          "title": "Les copains",
+          "icon": "gamecontroller.fill",
+          "color": "indigo",
+          "value": 7,
+          "caption": "en ligne · 3 en vocal",
+          "rows": [
+            {
+              "label": "Salon vocal",
+              "icon": "speaker.wave.2.fill",
+              "color": "green",
+              "value": "Alex, Ines",
+              "url": "https://discord.com/channels/100000000000000001/11"
+            },
+            {
+              "label": "Musique",
+              "icon": "speaker.wave.2.fill",
+              "color": "green",
+              "value": "Malo",
+              "url": "https://discord.com/channels/100000000000000001/12"
+            },
+            {
+              "label": "Zoe",
+              "icon": "circle.fill",
+              "color": "red",
+              "value": "Minecraft"
+            },
+            {
+              "label": "Leo",
+              "icon": "circle.fill",
+              "color": "green",
+              "value": "Celeste"
+            },
+            {
+              "label": "Noa",
+              "icon": "circle.fill",
+              "color": "green"
+            },
+            {
+              "label": "Sam",
+              "icon": "circle.fill",
+              "color": "yellow"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "Ouvrir",
+              "url": "https://discord.com/channels/100000000000000001"
+            },
+            {
+              "title": "Inviter",
+              "url": "https://discord.com/invite/example"
+            }
+          ],
+          "refresh": 300
+        }
+      },
+      "file": "discord.sh",
+      "sha256": "8bbd2c868e31d0f87c7e2c17badb18f34b222cbb7e015ed729b1cdf3d4da242d"
+    },
+    {
       "id": "docker",
       "name": "Docker",
       "author": "0xS4cha",
