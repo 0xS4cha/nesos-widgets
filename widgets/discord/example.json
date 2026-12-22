@@ -1,0 +1,56 @@
+{
+  "title": "The Friends",
+  "icon": "gamecontroller.fill",
+  "color": "indigo",
+  "value": 7,
+  "caption": "online · 3 in voice",
+  "rows": [
+    {
+      "label": "Lounge",
+      "icon": "speaker.wave.2.fill",
+      "color": "green",
+      "value": "Alex, Ines",
+      "url": "https://discord.com/channels/100000000000000001/11"
+    },
+    {
+      "label": "Music",
+      "icon": "speaker.wave.2.fill",
+      "color": "green",
+      "value": "Malo",
+      "url": "https://discord.com/channels/100000000000000001/12"
+    },
+    {
+      "label": "Zoe",
+      "icon": "circle.fill",
+      "color": "red",
+      "value": "Minecraft"
+    },
+    {
+      "label": "Leo",
+      "icon": "circle.fill",
+      "color": "green",
+      "value": "Celeste"
+    },
+    {
+      "label": "Noa",
+      "icon": "circle.fill",
+      "color": "green"
+    },
+    {
+      "label": "Sam",
+      "icon": "circle.fill",
+      "color": "yellow"
+    }
+  ],
+  "buttons": [
+    {
+      "title": "Open",
+      "url": "https://discord.com/channels/100000000000000001"
+    },
+    {
+      "title": "Invite",
+      "url": "https://discord.com/invite/example"
+    }
+  ],
+  "refresh": 300
+}

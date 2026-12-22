@@ -1,0 +1,56 @@
+{
+  "title": "Los amigos",
+  "icon": "gamecontroller.fill",
+  "color": "indigo",
+  "value": 7,
+  "caption": "en línea · 3 en voz",
+  "rows": [
+    {
+      "label": "Sala de voz",
+      "icon": "speaker.wave.2.fill",
+      "color": "green",
+      "value": "Alex, Ines",
+      "url": "https://discord.com/channels/100000000000000001/11"
+    },
+    {
+      "label": "Música",
+      "icon": "speaker.wave.2.fill",
+      "color": "green",
+      "value": "Malo",
+      "url": "https://discord.com/channels/100000000000000001/12"
+    },
+    {
+      "label": "Zoe",
+      "icon": "circle.fill",
+      "color": "red",
+      "value": "Minecraft"
+    },
+    {
+      "label": "Leo",
+      "icon": "circle.fill",
+      "color": "green",
+      "value": "Celeste"
+    },
+    {
+      "label": "Noa",
+      "icon": "circle.fill",
+      "color": "green"
+    },
+    {
+      "label": "Sam",
+      "icon": "circle.fill",
+      "color": "yellow"
+    }
+  ],
+  "buttons": [
+    {
+      "title": "Abrir",
+      "url": "https://discord.com/channels/100000000000000001"
+    },
+    {
+      "title": "Invitar",
+      "url": "https://discord.com/invite/example"
+    }
+  ],
+  "refresh": 300
+}
