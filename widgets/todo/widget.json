@@ -1,0 +1,22 @@
+{
+  "name": "To do",
+  "author": "0xS4cha",
+  "description": "A list you type in from the island. It stays on your Mac.",
+  "icon": "checklist",
+  "color": "indigo",
+  "category": "Everyday",
+  "requires": [
+    "jq"
+  ],
+  "contacts": [],
+  "translations": {
+    "fr": {
+      "name": "À faire",
+      "description": "Une liste à remplir depuis l’île. Elle reste sur ton Mac."
+    },
+    "es": {
+      "name": "Tareas",
+      "description": "Una lista que rellenas desde la isla. Se queda en tu Mac."
+    }
+  }
+}

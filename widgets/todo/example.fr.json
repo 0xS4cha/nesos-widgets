@@ -1,0 +1,36 @@
+{
+  "title": "À faire",
+  "icon": "checklist",
+  "color": "indigo",
+  "value": 2,
+  "caption": "à faire",
+  "rows": [
+    {
+      "label": "Finir les diapos",
+      "icon": "circle",
+      "action": "toggle:179796709928128"
+    },
+    {
+      "label": "Appeler la banque",
+      "icon": "circle",
+      "action": "toggle:179796709932671"
+    },
+    {
+      "label": "Réserver le train",
+      "icon": "checkmark.circle.fill",
+      "color": "green",
+      "action": "toggle:179796709923585"
+    }
+  ],
+  "input": {
+    "action": "add",
+    "placeholder": "Ajouter une tâche"
+  },
+  "buttons": [
+    {
+      "title": "Effacer les faites",
+      "action": "clear"
+    }
+  ],
+  "refresh": 3600
+}

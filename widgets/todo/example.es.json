@@ -1,0 +1,36 @@
+{
+  "title": "Tareas",
+  "icon": "checklist",
+  "color": "indigo",
+  "value": 2,
+  "caption": "por hacer",
+  "rows": [
+    {
+      "label": "Terminar las diapositivas",
+      "icon": "circle",
+      "action": "toggle:1797967099328"
+    },
+    {
+      "label": "Llamar al banco",
+      "icon": "circle",
+      "action": "toggle:17979670994871"
+    },
+    {
+      "label": "Reservar el tren",
+      "icon": "checkmark.circle.fill",
+      "color": "green",
+      "action": "toggle:179796709928553"
+    }
+  ],
+  "input": {
+    "action": "add",
+    "placeholder": "Añadir una tarea"
+  },
+  "buttons": [
+    {
+      "title": "Borrar las hechas",
+      "action": "clear"
+    }
+  ],
+  "refresh": 3600
+}
