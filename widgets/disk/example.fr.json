@@ -1,0 +1,48 @@
+{
+  "title": "Disque",
+  "icon": "internaldrive.fill",
+  "color": "teal",
+  "value": "186 Go",
+  "caption": "libres sur 494 Go",
+  "rows": [
+    {
+      "label": "Utilisé",
+      "icon": "chart.pie.fill",
+      "value": "62 %",
+      "progress": 0.62,
+      "color": "teal"
+    },
+    {
+      "label": "Xcode DerivedData",
+      "icon": "hammer.fill",
+      "value": "24,6 Go"
+    },
+    {
+      "label": "node_modules",
+      "icon": "shippingbox.fill",
+      "value": "11,3 Go"
+    },
+    {
+      "label": "Simulateurs",
+      "icon": "iphone",
+      "value": "8,2 Go"
+    },
+    {
+      "label": "Caches des apps",
+      "icon": "tray.full.fill",
+      "value": "5,7 Go"
+    },
+    {
+      "label": "npm",
+      "icon": "shippingbox.fill",
+      "value": "940 Mo"
+    }
+  ],
+  "buttons": [
+    {
+      "title": "Gérer",
+      "action": "storage"
+    }
+  ],
+  "refresh": 3600
+}

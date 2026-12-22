@@ -1,0 +1,48 @@
+{
+  "title": "Disk",
+  "icon": "internaldrive.fill",
+  "color": "teal",
+  "value": "186 GB",
+  "caption": "free of 494 GB",
+  "rows": [
+    {
+      "label": "Used",
+      "icon": "chart.pie.fill",
+      "value": "62 %",
+      "progress": 0.62,
+      "color": "teal"
+    },
+    {
+      "label": "Xcode DerivedData",
+      "icon": "hammer.fill",
+      "value": "24.6 GB"
+    },
+    {
+      "label": "node_modules",
+      "icon": "shippingbox.fill",
+      "value": "11.3 GB"
+    },
+    {
+      "label": "Simulators",
+      "icon": "iphone",
+      "value": "8.2 GB"
+    },
+    {
+      "label": "App caches",
+      "icon": "tray.full.fill",
+      "value": "5.7 GB"
+    },
+    {
+      "label": "npm",
+      "icon": "shippingbox.fill",
+      "value": "940 MB"
+    }
+  ],
+  "buttons": [
+    {
+      "title": "Manage",
+      "action": "storage"
+    }
+  ],
+  "refresh": 3600
+}

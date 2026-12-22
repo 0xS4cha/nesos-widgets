@@ -1,0 +1,39 @@
+{
+  "name": "Disk",
+  "author": "0xS4cha",
+  "description": "Free space, and the folders that grow: Xcode, simulators, caches, node_modules.",
+  "icon": "internaldrive.fill",
+  "color": "teal",
+  "category": "System",
+  "requires": [
+    "jq"
+  ],
+  "contacts": [],
+  "options": [
+    {
+      "id": "PROJECTS",
+      "type": "text",
+      "title": {
+        "en": "Folder of projects",
+        "fr": "Dossier de projets",
+        "es": "Carpeta de proyectos"
+      },
+      "help": {
+        "en": "Optional, such as ~/Dev: adds up the node_modules inside.",
+        "fr": "Facultatif, comme ~/Dev : additionne les node_modules qu’il contient.",
+        "es": "Opcional, como ~/Dev: suma los node_modules que contiene."
+      },
+      "default": ""
+    }
+  ],
+  "translations": {
+    "fr": {
+      "name": "Disque",
+      "description": "L’espace libre et les dossiers qui grossissent : Xcode, simulateurs, caches, node_modules."
+    },
+    "es": {
+      "name": "Disco",
+      "description": "El espacio libre y las carpetas que crecen: Xcode, simuladores, cachés, node_modules."
+    }
+  }
+}

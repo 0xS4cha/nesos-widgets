@@ -1,0 +1,48 @@
+{
+  "title": "Disco",
+  "icon": "internaldrive.fill",
+  "color": "teal",
+  "value": "186 GB",
+  "caption": "libres de 494 GB",
+  "rows": [
+    {
+      "label": "Usado",
+      "icon": "chart.pie.fill",
+      "value": "62 %",
+      "progress": 0.62,
+      "color": "teal"
+    },
+    {
+      "label": "Xcode DerivedData",
+      "icon": "hammer.fill",
+      "value": "24,6 GB"
+    },
+    {
+      "label": "node_modules",
+      "icon": "shippingbox.fill",
+      "value": "11,3 GB"
+    },
+    {
+      "label": "Simuladores",
+      "icon": "iphone",
+      "value": "8,2 GB"
+    },
+    {
+      "label": "Cachés de las apps",
+      "icon": "tray.full.fill",
+      "value": "5,7 GB"
+    },
+    {
+      "label": "npm",
+      "icon": "shippingbox.fill",
+      "value": "940 MB"
+    }
+  ],
+  "buttons": [
+    {
+      "title": "Gestionar",
+      "action": "storage"
+    }
+  ],
+  "refresh": 3600
+}
