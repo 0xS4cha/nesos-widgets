@@ -951,6 +951,194 @@
       "sha256": "8bbd2c868e31d0f87c7e2c17badb18f34b222cbb7e015ed729b1cdf3d4da242d"
     },
     {
+      "id": "disk",
+      "name": "Disk",
+      "author": "0xS4cha",
+      "description": "Free space, and the folders that grow: Xcode, simulators, caches, node_modules.",
+      "icon": "internaldrive.fill",
+      "color": "teal",
+      "category": "System",
+      "requires": [
+        "jq"
+      ],
+      "contacts": [],
+      "options": [
+        {
+          "id": "PROJECTS",
+          "type": "text",
+          "title": {
+            "en": "Folder of projects",
+            "fr": "Dossier de projets",
+            "es": "Carpeta de proyectos"
+          },
+          "help": {
+            "en": "Optional, such as ~/Dev: adds up the node_modules inside.",
+            "fr": "Facultatif, comme ~/Dev : additionne les node_modules qu’il contient.",
+            "es": "Opcional, como ~/Dev: suma los node_modules que contiene."
+          },
+          "default": ""
+        }
+      ],
+      "translations": {
+        "fr": {
+          "name": "Disque",
+          "description": "L’espace libre et les dossiers qui grossissent : Xcode, simulateurs, caches, node_modules."
+        },
+        "es": {
+          "name": "Disco",
+          "description": "El espacio libre y las carpetas que crecen: Xcode, simuladores, cachés, node_modules."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "Disk",
+          "icon": "internaldrive.fill",
+          "color": "teal",
+          "value": "186 GB",
+          "caption": "free of 494 GB",
+          "rows": [
+            {
+              "label": "Used",
+              "icon": "chart.pie.fill",
+              "value": "62 %",
+              "progress": 0.62,
+              "color": "teal"
+            },
+            {
+              "label": "Xcode DerivedData",
+              "icon": "hammer.fill",
+              "value": "24.6 GB"
+            },
+            {
+              "label": "node_modules",
+              "icon": "shippingbox.fill",
+              "value": "11.3 GB"
+            },
+            {
+              "label": "Simulators",
+              "icon": "iphone",
+              "value": "8.2 GB"
+            },
+            {
+              "label": "App caches",
+              "icon": "tray.full.fill",
+              "value": "5.7 GB"
+            },
+            {
+              "label": "npm",
+              "icon": "shippingbox.fill",
+              "value": "940 MB"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "Manage",
+              "action": "storage"
+            }
+          ],
+          "refresh": 3600
+        },
+        "es": {
+          "title": "Disco",
+          "icon": "internaldrive.fill",
+          "color": "teal",
+          "value": "186 GB",
+          "caption": "libres de 494 GB",
+          "rows": [
+            {
+              "label": "Usado",
+              "icon": "chart.pie.fill",
+              "value": "62 %",
+              "progress": 0.62,
+              "color": "teal"
+            },
+            {
+              "label": "Xcode DerivedData",
+              "icon": "hammer.fill",
+              "value": "24,6 GB"
+            },
+            {
+              "label": "node_modules",
+              "icon": "shippingbox.fill",
+              "value": "11,3 GB"
+            },
+            {
+              "label": "Simuladores",
+              "icon": "iphone",
+              "value": "8,2 GB"
+            },
+            {
+              "label": "Cachés de las apps",
+              "icon": "tray.full.fill",
+              "value": "5,7 GB"
+            },
+            {
+              "label": "npm",
+              "icon": "shippingbox.fill",
+              "value": "940 MB"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "Gestionar",
+              "action": "storage"
+            }
+          ],
+          "refresh": 3600
+        },
+        "fr": {
+          "title": "Disque",
+          "icon": "internaldrive.fill",
+          "color": "teal",
+          "value": "186 Go",
+          "caption": "libres sur 494 Go",
+          "rows": [
+            {
+              "label": "Utilisé",
+              "icon": "chart.pie.fill",
+              "value": "62 %",
+              "progress": 0.62,
+              "color": "teal"
+            },
+            {
+              "label": "Xcode DerivedData",
+              "icon": "hammer.fill",
+              "value": "24,6 Go"
+            },
+            {
+              "label": "node_modules",
+              "icon": "shippingbox.fill",
+              "value": "11,3 Go"
+            },
+            {
+              "label": "Simulateurs",
+              "icon": "iphone",
+              "value": "8,2 Go"
+            },
+            {
+              "label": "Caches des apps",
+              "icon": "tray.full.fill",
+              "value": "5,7 Go"
+            },
+            {
+              "label": "npm",
+              "icon": "shippingbox.fill",
+              "value": "940 Mo"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "Gérer",
+              "action": "storage"
+            }
+          ],
+          "refresh": 3600
+        }
+      },
+      "file": "disk.sh",
+      "sha256": "63c4b25a172f1bbec9f703a41b7c8805fe03793f8635ead48996860b48dd2f87"
+    },
+    {
       "id": "docker",
       "name": "Docker",
       "author": "0xS4cha",
@@ -1079,6 +1267,783 @@
       },
       "file": "docker.sh",
       "sha256": "462ea8cbd55957a56feaf5653cea423c7256054f6975e4447e1241b8aa67cbec"
+    },
+    {
+      "id": "fivem",
+      "name": "FiveM server",
+      "author": "0xS4cha",
+      "description": "Players and slots of a FiveM or RedM server, and whether it is up.",
+      "icon": "gamecontroller.fill",
+      "color": "orange",
+      "category": "Everyday",
+      "requires": [
+        "curl",
+        "jq"
+      ],
+      "contacts": [
+        "frontend.cfx-services.net"
+      ],
+      "options": [
+        {
+          "id": "SERVER",
+          "type": "text",
+          "title": {
+            "en": "Server",
+            "fr": "Serveur",
+            "es": "Servidor"
+          },
+          "help": {
+            "en": "Its cfx.re/join link or code. For a server you are working on, its address: 127.0.0.1:30120.",
+            "fr": "Son lien ou son code cfx.re/join. Pour un serveur en développement, son adresse : 127.0.0.1:30120.",
+            "es": "Su enlace o código cfx.re/join. Para un servidor en desarrollo, su dirección: 127.0.0.1:30120."
+          },
+          "default": ""
+        },
+        {
+          "id": "SHOW",
+          "type": "choice",
+          "title": {
+            "en": "Show",
+            "fr": "Afficher",
+            "es": "Mostrar"
+          },
+          "default": "players",
+          "choices": [
+            {
+              "value": "players",
+              "title": {
+                "en": "Numbers and players",
+                "fr": "Les chiffres et les joueurs",
+                "es": "Las cifras y los jugadores"
+              }
+            },
+            {
+              "value": "numbers",
+              "title": {
+                "en": "Only numbers",
+                "fr": "Seulement les chiffres",
+                "es": "Solo las cifras"
+              }
+            }
+          ],
+          "help": {
+            "en": "The public list often hides names and pings. With the address of the server, they can appear.",
+            "fr": "La liste publique masque souvent les noms et les pings. Avec l’adresse du serveur, ils peuvent apparaître.",
+            "es": "La lista pública suele ocultar los nombres y los pings. Con la dirección del servidor, pueden aparecer."
+          }
+        }
+      ],
+      "translations": {
+        "fr": {
+          "name": "Serveur FiveM",
+          "description": "Joueurs et places d’un serveur FiveM ou RedM, et s’il est en ligne."
+        },
+        "es": {
+          "name": "Servidor FiveM",
+          "description": "Jugadores y plazas de un servidor FiveM o RedM, y si está en línea."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "The Friends RP",
+          "icon": "gamecontroller.fill",
+          "color": "orange",
+          "value": 5,
+          "caption": "players of 48",
+          "rows": [
+            {
+              "label": "Slots",
+              "icon": "person.3.fill",
+              "value": "10 %",
+              "progress": 0.10416666666666667,
+              "color": "orange"
+            },
+            {
+              "label": "Average ping",
+              "icon": "wifi",
+              "value": "64 ms",
+              "color": "green"
+            },
+            {
+              "label": "Mode",
+              "icon": "flag.fill",
+              "value": "Roleplay"
+            },
+            {
+              "label": "Alex",
+              "icon": "person.fill",
+              "value": "24 ms"
+            },
+            {
+              "label": "Ines",
+              "icon": "person.fill",
+              "value": "38 ms"
+            },
+            {
+              "label": "Leo",
+              "icon": "person.fill"
+            },
+            {
+              "label": "Malo",
+              "icon": "person.fill",
+              "value": "51 ms"
+            },
+            {
+              "label": "Zoe",
+              "icon": "person.fill",
+              "value": "143 ms"
+            }
+          ],
+          "buttons": [],
+          "refresh": 60
+        },
+        "es": {
+          "title": "Los amigos RP",
+          "icon": "gamecontroller.fill",
+          "color": "orange",
+          "value": 5,
+          "caption": "jugadores de 48",
+          "rows": [
+            {
+              "label": "Plazas",
+              "icon": "person.3.fill",
+              "value": "10 %",
+              "progress": 0.10416666666666667,
+              "color": "orange"
+            },
+            {
+              "label": "Ping medio",
+              "icon": "wifi",
+              "value": "64 ms",
+              "color": "green"
+            },
+            {
+              "label": "Modo",
+              "icon": "flag.fill",
+              "value": "Roleplay"
+            },
+            {
+              "label": "Alex",
+              "icon": "person.fill",
+              "value": "24 ms"
+            },
+            {
+              "label": "Ines",
+              "icon": "person.fill",
+              "value": "38 ms"
+            },
+            {
+              "label": "Leo",
+              "icon": "person.fill"
+            },
+            {
+              "label": "Malo",
+              "icon": "person.fill",
+              "value": "51 ms"
+            },
+            {
+              "label": "Zoe",
+              "icon": "person.fill",
+              "value": "143 ms"
+            }
+          ],
+          "buttons": [],
+          "refresh": 60
+        },
+        "fr": {
+          "title": "Les copains RP",
+          "icon": "gamecontroller.fill",
+          "color": "orange",
+          "value": 5,
+          "caption": "joueurs sur 48",
+          "rows": [
+            {
+              "label": "Places",
+              "icon": "person.3.fill",
+              "value": "10 %",
+              "progress": 0.10416666666666667,
+              "color": "orange"
+            },
+            {
+              "label": "Ping moyen",
+              "icon": "wifi",
+              "value": "64 ms",
+              "color": "green"
+            },
+            {
+              "label": "Mode",
+              "icon": "flag.fill",
+              "value": "Roleplay"
+            },
+            {
+              "label": "Alex",
+              "icon": "person.fill",
+              "value": "24 ms"
+            },
+            {
+              "label": "Ines",
+              "icon": "person.fill",
+              "value": "38 ms"
+            },
+            {
+              "label": "Leo",
+              "icon": "person.fill"
+            },
+            {
+              "label": "Malo",
+              "icon": "person.fill",
+              "value": "51 ms"
+            },
+            {
+              "label": "Zoe",
+              "icon": "person.fill",
+              "value": "143 ms"
+            }
+          ],
+          "buttons": [],
+          "refresh": 60
+        }
+      },
+      "file": "fivem.sh",
+      "sha256": "bb75d9cad1b93e293fa4298d3aaf9b95f69c63f7d4bc671670215fddc5b4f650"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "author": "0xS4cha",
+      "description": "Pull requests to review, your issues, your stars and the downloads of a project.",
+      "icon": "chevron.left.forwardslash.chevron.right",
+      "color": "purple",
+      "category": "Developer",
+      "requires": [
+        "curl",
+        "jq"
+      ],
+      "contacts": [
+        "api.github.com"
+      ],
+      "options": [
+        {
+          "id": "LOGIN",
+          "type": "text",
+          "title": {
+            "en": "GitHub name",
+            "fr": "Nom GitHub",
+            "es": "Nombre de GitHub"
+          },
+          "help": {
+            "en": "Yours, as in github.com/name.",
+            "fr": "Le tien, comme dans github.com/nom.",
+            "es": "El tuyo, como en github.com/nombre."
+          },
+          "default": ""
+        },
+        {
+          "id": "REPO",
+          "type": "text",
+          "title": {
+            "en": "Project to follow",
+            "fr": "Projet à suivre",
+            "es": "Proyecto a seguir"
+          },
+          "help": {
+            "en": "Optional: owner/project, for its downloads.",
+            "fr": "Facultatif : propriétaire/projet, pour ses téléchargements.",
+            "es": "Opcional: propietario/proyecto, para sus descargas."
+          },
+          "default": ""
+        },
+        {
+          "id": "TOKEN",
+          "type": "secret",
+          "title": {
+            "en": "Token",
+            "fr": "Jeton",
+            "es": "Token"
+          },
+          "help": {
+            "en": "Optional: to see private projects too. Create a read-only one in github.com/settings/tokens.",
+            "fr": "Facultatif : pour voir aussi le privé. Crée-en un en lecture seule sur github.com/settings/tokens.",
+            "es": "Opcional: para ver también lo privado. Crea uno de solo lectura en github.com/settings/tokens."
+          },
+          "default": ""
+        }
+      ],
+      "translations": {
+        "fr": {
+          "name": "GitHub",
+          "description": "Les PR à relire, tes issues, tes étoiles et les téléchargements d’un projet."
+        },
+        "es": {
+          "name": "GitHub",
+          "description": "Las PR por revisar, tus issues, tus estrellas y las descargas de un proyecto."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "GitHub",
+          "icon": "chevron.left.forwardslash.chevron.right",
+          "color": "purple",
+          "value": 164,
+          "caption": "stars",
+          "rows": [
+            {
+              "label": "To review",
+              "icon": "eye.fill",
+              "value": 1,
+              "color": "orange",
+              "url": "https://github.com/pulls/review-requested"
+            },
+            {
+              "label": "Faster start",
+              "icon": "arrow.triangle.pull",
+              "color": "orange",
+              "value": "island",
+              "url": "https://github.com/alex/island/pull/12"
+            },
+            {
+              "label": "My open PRs",
+              "icon": "arrow.triangle.pull",
+              "value": 1,
+              "url": "https://github.com/pulls"
+            },
+            {
+              "label": "Sort notes by date",
+              "icon": "arrow.turn.down.right",
+              "color": "white",
+              "value": "notes",
+              "url": "https://github.com/alex/notes/pull/4"
+            },
+            {
+              "label": "Open issues",
+              "icon": "smallcircle.filled.circle",
+              "value": 6,
+              "url": "https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Aalex"
+            },
+            {
+              "label": "Downloads",
+              "icon": "arrow.down.circle.fill",
+              "color": "green",
+              "value": 1285,
+              "url": "https://github.com/alex/island/releases"
+            },
+            {
+              "label": "Latest release",
+              "icon": "tag.fill",
+              "value": "v1.4.0 · 412",
+              "url": "https://github.com/alex/island/releases/tag/v1.4.0"
+            },
+            {
+              "label": "island",
+              "icon": "star.fill",
+              "color": "yellow",
+              "value": 128,
+              "url": "https://github.com/alex/island"
+            },
+            {
+              "label": "notes",
+              "icon": "star.fill",
+              "color": "yellow",
+              "value": 36,
+              "url": "https://github.com/alex/notes"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "GitHub",
+              "url": "https://github.com/alex"
+            }
+          ],
+          "refresh": 900
+        },
+        "es": {
+          "title": "GitHub",
+          "icon": "chevron.left.forwardslash.chevron.right",
+          "color": "purple",
+          "value": 164,
+          "caption": "estrellas",
+          "rows": [
+            {
+              "label": "Por revisar",
+              "icon": "eye.fill",
+              "value": 1,
+              "color": "orange",
+              "url": "https://github.com/pulls/review-requested"
+            },
+            {
+              "label": "Inicio más rápido",
+              "icon": "arrow.triangle.pull",
+              "color": "orange",
+              "value": "island",
+              "url": "https://github.com/alex/island/pull/12"
+            },
+            {
+              "label": "Mis PR abiertas",
+              "icon": "arrow.triangle.pull",
+              "value": 1,
+              "url": "https://github.com/pulls"
+            },
+            {
+              "label": "Ordenar las notas por fecha",
+              "icon": "arrow.turn.down.right",
+              "color": "white",
+              "value": "notes",
+              "url": "https://github.com/alex/notes/pull/4"
+            },
+            {
+              "label": "Issues abiertas",
+              "icon": "smallcircle.filled.circle",
+              "value": 6,
+              "url": "https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Aalex"
+            },
+            {
+              "label": "Descargas",
+              "icon": "arrow.down.circle.fill",
+              "color": "green",
+              "value": 1285,
+              "url": "https://github.com/alex/island/releases"
+            },
+            {
+              "label": "Última versión",
+              "icon": "tag.fill",
+              "value": "v1.4.0 · 412",
+              "url": "https://github.com/alex/island/releases/tag/v1.4.0"
+            },
+            {
+              "label": "island",
+              "icon": "star.fill",
+              "color": "yellow",
+              "value": 128,
+              "url": "https://github.com/alex/island"
+            },
+            {
+              "label": "notes",
+              "icon": "star.fill",
+              "color": "yellow",
+              "value": 36,
+              "url": "https://github.com/alex/notes"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "GitHub",
+              "url": "https://github.com/alex"
+            }
+          ],
+          "refresh": 900
+        },
+        "fr": {
+          "title": "GitHub",
+          "icon": "chevron.left.forwardslash.chevron.right",
+          "color": "purple",
+          "value": 164,
+          "caption": "étoiles",
+          "rows": [
+            {
+              "label": "À relire",
+              "icon": "eye.fill",
+              "value": 1,
+              "color": "orange",
+              "url": "https://github.com/pulls/review-requested"
+            },
+            {
+              "label": "Démarrage plus rapide",
+              "icon": "arrow.triangle.pull",
+              "color": "orange",
+              "value": "island",
+              "url": "https://github.com/alex/island/pull/12"
+            },
+            {
+              "label": "Mes PR ouvertes",
+              "icon": "arrow.triangle.pull",
+              "value": 1,
+              "url": "https://github.com/pulls"
+            },
+            {
+              "label": "Trier les notes par date",
+              "icon": "arrow.turn.down.right",
+              "color": "white",
+              "value": "notes",
+              "url": "https://github.com/alex/notes/pull/4"
+            },
+            {
+              "label": "Issues ouvertes",
+              "icon": "smallcircle.filled.circle",
+              "value": 6,
+              "url": "https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Aalex"
+            },
+            {
+              "label": "Téléchargements",
+              "icon": "arrow.down.circle.fill",
+              "color": "green",
+              "value": 1285,
+              "url": "https://github.com/alex/island/releases"
+            },
+            {
+              "label": "Dernière version",
+              "icon": "tag.fill",
+              "value": "v1.4.0 · 412",
+              "url": "https://github.com/alex/island/releases/tag/v1.4.0"
+            },
+            {
+              "label": "island",
+              "icon": "star.fill",
+              "color": "yellow",
+              "value": 128,
+              "url": "https://github.com/alex/island"
+            },
+            {
+              "label": "notes",
+              "icon": "star.fill",
+              "color": "yellow",
+              "value": 36,
+              "url": "https://github.com/alex/notes"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "GitHub",
+              "url": "https://github.com/alex"
+            }
+          ],
+          "refresh": 900
+        }
+      },
+      "file": "github.sh",
+      "sha256": "cbd401fd3f4122dfd8f91eed3f69d52728dad4e83f4090c2872f2a06d39103fe"
+    },
+    {
+      "id": "services",
+      "name": "Service status",
+      "author": "0xS4cha",
+      "description": "Whether GitHub, Discord, Claude, Cfx.re and others work, and what is going on.",
+      "icon": "antenna.radiowaves.left.and.right",
+      "color": "green",
+      "category": "Developer",
+      "requires": [
+        "curl",
+        "jq"
+      ],
+      "contacts": [
+        "www.githubstatus.com",
+        "discordstatus.com",
+        "status.claude.com",
+        "frontend.cfx-services.net",
+        "status.openai.com",
+        "www.cloudflarestatus.com",
+        "status.npmjs.org",
+        "www.dockerstatus.com",
+        "www.vercel-status.com",
+        "www.netlifystatus.com",
+        "status.supabase.com",
+        "status.figma.com",
+        "status.twitch.com",
+        "www.redditstatus.com"
+      ],
+      "options": [
+        {
+          "id": "SERVICES",
+          "type": "list",
+          "title": {
+            "en": "Services",
+            "fr": "Services",
+            "es": "Servicios"
+          },
+          "help": {
+            "en": "Pick them from the suggestions.",
+            "fr": "Choisis-les dans les suggestions.",
+            "es": "Elígelos entre las sugerencias."
+          },
+          "default": "GitHub\nDiscord\nClaude\nCfx.re",
+          "choices": [
+            {
+              "value": "GitHub"
+            },
+            {
+              "value": "Discord"
+            },
+            {
+              "value": "Claude"
+            },
+            {
+              "value": "Cfx.re"
+            },
+            {
+              "value": "OpenAI"
+            },
+            {
+              "value": "Cloudflare"
+            },
+            {
+              "value": "npm"
+            },
+            {
+              "value": "Docker"
+            },
+            {
+              "value": "Vercel"
+            },
+            {
+              "value": "Netlify"
+            },
+            {
+              "value": "Supabase"
+            },
+            {
+              "value": "Figma"
+            },
+            {
+              "value": "Twitch"
+            },
+            {
+              "value": "Reddit"
+            }
+          ]
+        }
+      ],
+      "translations": {
+        "fr": {
+          "name": "État des services",
+          "description": "Si GitHub, Discord, Claude, Cfx.re et d’autres marchent, et ce qui se passe."
+        },
+        "es": {
+          "name": "Estado de los servicios",
+          "description": "Si GitHub, Discord, Claude, Cfx.re y otros funcionan, y qué ocurre."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "Services",
+          "icon": "antenna.radiowaves.left.and.right",
+          "color": "orange",
+          "value": "3/4",
+          "caption": "1 in trouble",
+          "rows": [
+            {
+              "label": "Discord",
+              "icon": "circle.fill",
+              "color": "orange",
+              "value": "Disrupted",
+              "url": "https://discordstatus.com"
+            },
+            {
+              "label": "Messages arrive late in some regions",
+              "icon": "exclamationmark.bubble.fill",
+              "url": "https://discordstatus.com"
+            },
+            {
+              "label": "GitHub",
+              "icon": "circle.fill",
+              "color": "green",
+              "value": "OK",
+              "url": "https://www.githubstatus.com"
+            },
+            {
+              "label": "Claude",
+              "icon": "circle.fill",
+              "color": "green",
+              "value": "OK",
+              "url": "https://status.claude.com"
+            },
+            {
+              "label": "Cfx.re",
+              "icon": "circle.fill",
+              "color": "green",
+              "value": "OK",
+              "url": "https://support.rockstargames.com/servicestatus"
+            }
+          ],
+          "refresh": 120
+        },
+        "es": {
+          "title": "Services",
+          "icon": "antenna.radiowaves.left.and.right",
+          "color": "orange",
+          "value": "3/4",
+          "caption": "1 con problemas",
+          "rows": [
+            {
+              "label": "Discord",
+              "icon": "circle.fill",
+              "color": "orange",
+              "value": "Alterado",
+              "url": "https://discordstatus.com"
+            },
+            {
+              "label": "Los mensajes llegan tarde en algunas regiones",
+              "icon": "exclamationmark.bubble.fill",
+              "url": "https://discordstatus.com"
+            },
+            {
+              "label": "GitHub",
+              "icon": "circle.fill",
+              "color": "green",
+              "value": "OK",
+              "url": "https://www.githubstatus.com"
+            },
+            {
+              "label": "Claude",
+              "icon": "circle.fill",
+              "color": "green",
+              "value": "OK",
+              "url": "https://status.claude.com"
+            },
+            {
+              "label": "Cfx.re",
+              "icon": "circle.fill",
+              "color": "green",
+              "value": "OK",
+              "url": "https://support.rockstargames.com/servicestatus"
+            }
+          ],
+          "refresh": 120
+        },
+        "fr": {
+          "title": "Services",
+          "icon": "antenna.radiowaves.left.and.right",
+          "color": "orange",
+          "value": "3/4",
+          "caption": "1 avec un souci",
+          "rows": [
+            {
+              "label": "Discord",
+              "icon": "circle.fill",
+              "color": "orange",
+              "value": "Perturbé",
+              "url": "https://discordstatus.com"
+            },
+            {
+              "label": "Des messages arrivent en retard dans certaines régions",
+              "icon": "exclamationmark.bubble.fill",
+              "url": "https://discordstatus.com"
+            },
+            {
+              "label": "GitHub",
+              "icon": "circle.fill",
+              "color": "green",
+              "value": "OK",
+              "url": "https://www.githubstatus.com"
+            },
+            {
+              "label": "Claude",
+              "icon": "circle.fill",
+              "color": "green",
+              "value": "OK",
+              "url": "https://status.claude.com"
+            },
+            {
+              "label": "Cfx.re",
+              "icon": "circle.fill",
+              "color": "green",
+              "value": "OK",
+              "url": "https://support.rockstargames.com/servicestatus"
+            }
+          ],
+          "refresh": 120
+        }
+      },
+      "file": "services.sh",
+      "sha256": "929139c2aacd9699f5721e5d4fde527122873668d470bb6c26880a477694f6aa"
     },
     {
       "id": "top-apps",
