@@ -1,0 +1,99 @@
+{
+  "name": "Service status",
+  "author": "0xS4cha",
+  "description": "Whether GitHub, Discord, Claude, Cfx.re and others work, and what is going on.",
+  "icon": "antenna.radiowaves.left.and.right",
+  "color": "green",
+  "category": "Developer",
+  "requires": [
+    "curl",
+    "jq"
+  ],
+  "contacts": [
+    "www.githubstatus.com",
+    "discordstatus.com",
+    "status.claude.com",
+    "frontend.cfx-services.net",
+    "status.openai.com",
+    "www.cloudflarestatus.com",
+    "status.npmjs.org",
+    "www.dockerstatus.com",
+    "www.vercel-status.com",
+    "www.netlifystatus.com",
+    "status.supabase.com",
+    "status.figma.com",
+    "status.twitch.com",
+    "www.redditstatus.com"
+  ],
+  "options": [
+    {
+      "id": "SERVICES",
+      "type": "list",
+      "title": {
+        "en": "Services",
+        "fr": "Services",
+        "es": "Servicios"
+      },
+      "help": {
+        "en": "Pick them from the suggestions.",
+        "fr": "Choisis-les dans les suggestions.",
+        "es": "Elígelos entre las sugerencias."
+      },
+      "default": "GitHub\nDiscord\nClaude\nCfx.re",
+      "choices": [
+        {
+          "value": "GitHub"
+        },
+        {
+          "value": "Discord"
+        },
+        {
+          "value": "Claude"
+        },
+        {
+          "value": "Cfx.re"
+        },
+        {
+          "value": "OpenAI"
+        },
+        {
+          "value": "Cloudflare"
+        },
+        {
+          "value": "npm"
+        },
+        {
+          "value": "Docker"
+        },
+        {
+          "value": "Vercel"
+        },
+        {
+          "value": "Netlify"
+        },
+        {
+          "value": "Supabase"
+        },
+        {
+          "value": "Figma"
+        },
+        {
+          "value": "Twitch"
+        },
+        {
+          "value": "Reddit"
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "fr": {
+      "name": "État des services",
+      "description": "Si GitHub, Discord, Claude, Cfx.re et d’autres marchent, et ce qui se passe."
+    },
+    "es": {
+      "name": "Estado de los servicios",
+      "description": "Si GitHub, Discord, Claude, Cfx.re y otros funcionan, y qué ocurre."
+    }
+  }
+}

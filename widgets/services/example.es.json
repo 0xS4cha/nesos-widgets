@@ -1,0 +1,43 @@
+{
+  "title": "Services",
+  "icon": "antenna.radiowaves.left.and.right",
+  "color": "orange",
+  "value": "3/4",
+  "caption": "1 con problemas",
+  "rows": [
+    {
+      "label": "Discord",
+      "icon": "circle.fill",
+      "color": "orange",
+      "value": "Alterado",
+      "url": "https://discordstatus.com"
+    },
+    {
+      "label": "Los mensajes llegan tarde en algunas regiones",
+      "icon": "exclamationmark.bubble.fill",
+      "url": "https://discordstatus.com"
+    },
+    {
+      "label": "GitHub",
+      "icon": "circle.fill",
+      "color": "green",
+      "value": "OK",
+      "url": "https://www.githubstatus.com"
+    },
+    {
+      "label": "Claude",
+      "icon": "circle.fill",
+      "color": "green",
+      "value": "OK",
+      "url": "https://status.claude.com"
+    },
+    {
+      "label": "Cfx.re",
+      "icon": "circle.fill",
+      "color": "green",
+      "value": "OK",
+      "url": "https://support.rockstargames.com/servicestatus"
+    }
+  ],
+  "refresh": 120
+}
