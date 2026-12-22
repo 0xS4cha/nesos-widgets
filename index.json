@@ -2046,6 +2046,141 @@
       "sha256": "929139c2aacd9699f5721e5d4fde527122873668d470bb6c26880a477694f6aa"
     },
     {
+      "id": "todo",
+      "name": "To do",
+      "author": "0xS4cha",
+      "description": "A list you type in from the island. It stays on your Mac.",
+      "icon": "checklist",
+      "color": "indigo",
+      "category": "Everyday",
+      "requires": [
+        "jq"
+      ],
+      "contacts": [],
+      "translations": {
+        "fr": {
+          "name": "À faire",
+          "description": "Une liste à remplir depuis l’île. Elle reste sur ton Mac."
+        },
+        "es": {
+          "name": "Tareas",
+          "description": "Una lista que rellenas desde la isla. Se queda en tu Mac."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "To do",
+          "icon": "checklist",
+          "color": "indigo",
+          "value": 2,
+          "caption": "to do",
+          "rows": [
+            {
+              "label": "Finish the slides",
+              "icon": "circle",
+              "action": "toggle:179796709923160"
+            },
+            {
+              "label": "Call the bank",
+              "icon": "circle",
+              "action": "toggle:179796709927703"
+            },
+            {
+              "label": "Book the train",
+              "icon": "checkmark.circle.fill",
+              "color": "green",
+              "action": "toggle:179796709918616"
+            }
+          ],
+          "input": {
+            "action": "add",
+            "placeholder": "Add a task"
+          },
+          "buttons": [
+            {
+              "title": "Clear the done ones",
+              "action": "clear"
+            }
+          ],
+          "refresh": 3600
+        },
+        "es": {
+          "title": "Tareas",
+          "icon": "checklist",
+          "color": "indigo",
+          "value": 2,
+          "caption": "por hacer",
+          "rows": [
+            {
+              "label": "Terminar las diapositivas",
+              "icon": "circle",
+              "action": "toggle:1797967099328"
+            },
+            {
+              "label": "Llamar al banco",
+              "icon": "circle",
+              "action": "toggle:17979670994871"
+            },
+            {
+              "label": "Reservar el tren",
+              "icon": "checkmark.circle.fill",
+              "color": "green",
+              "action": "toggle:179796709928553"
+            }
+          ],
+          "input": {
+            "action": "add",
+            "placeholder": "Añadir una tarea"
+          },
+          "buttons": [
+            {
+              "title": "Borrar las hechas",
+              "action": "clear"
+            }
+          ],
+          "refresh": 3600
+        },
+        "fr": {
+          "title": "À faire",
+          "icon": "checklist",
+          "color": "indigo",
+          "value": 2,
+          "caption": "à faire",
+          "rows": [
+            {
+              "label": "Finir les diapos",
+              "icon": "circle",
+              "action": "toggle:179796709928128"
+            },
+            {
+              "label": "Appeler la banque",
+              "icon": "circle",
+              "action": "toggle:179796709932671"
+            },
+            {
+              "label": "Réserver le train",
+              "icon": "checkmark.circle.fill",
+              "color": "green",
+              "action": "toggle:179796709923585"
+            }
+          ],
+          "input": {
+            "action": "add",
+            "placeholder": "Ajouter une tâche"
+          },
+          "buttons": [
+            {
+              "title": "Effacer les faites",
+              "action": "clear"
+            }
+          ],
+          "refresh": 3600
+        }
+      },
+      "file": "todo.sh",
+      "sha256": "c5988f6a249c9c5da1b06d81ec7fb79f1d5eda6edcd30b350d5ffa9527d5bd67"
+    },
+    {
       "id": "top-apps",
       "name": "Busiest programs",
       "author": "0xS4cha",
