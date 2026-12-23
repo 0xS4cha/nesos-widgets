@@ -334,6 +334,333 @@
       "sha256": "36e13dd9458b351fa86f20af7d659cdd5759296be1af8209cde08139e559c19f"
     },
     {
+      "id": "converter",
+      "name": "Currency converter",
+      "author": "0xS4cha",
+      "description": "Type an amount, such as 120 usd, and read it in your currencies. Daily rates from Frankfurter.",
+      "icon": "arrow.left.arrow.right.circle.fill",
+      "color": "green",
+      "category": "Everyday",
+      "requires": [
+        "curl",
+        "jq"
+      ],
+      "contacts": [
+        "api.frankfurter.dev"
+      ],
+      "options": [
+        {
+          "id": "FROM",
+          "type": "choice",
+          "title": {
+            "en": "From",
+            "fr": "De",
+            "es": "De"
+          },
+          "help": {
+            "en": "The currency of an amount typed alone.",
+            "fr": "La devise d'un montant tapé seul.",
+            "es": "La divisa de una cantidad escrita sola."
+          },
+          "default": "USD",
+          "choices": [
+            {
+              "value": "USD"
+            },
+            {
+              "value": "EUR"
+            },
+            {
+              "value": "GBP"
+            },
+            {
+              "value": "CHF"
+            },
+            {
+              "value": "CAD"
+            },
+            {
+              "value": "JPY"
+            },
+            {
+              "value": "AUD"
+            },
+            {
+              "value": "CNY"
+            },
+            {
+              "value": "SEK"
+            },
+            {
+              "value": "NOK"
+            },
+            {
+              "value": "DKK"
+            },
+            {
+              "value": "PLN"
+            },
+            {
+              "value": "CZK"
+            },
+            {
+              "value": "BRL"
+            },
+            {
+              "value": "MXN"
+            },
+            {
+              "value": "INR"
+            },
+            {
+              "value": "KRW"
+            },
+            {
+              "value": "TRY"
+            },
+            {
+              "value": "THB"
+            },
+            {
+              "value": "SGD"
+            }
+          ]
+        },
+        {
+          "id": "TO",
+          "type": "list",
+          "title": {
+            "en": "To",
+            "fr": "Vers",
+            "es": "A"
+          },
+          "help": {
+            "en": "Three letters each. The first one is shown large.",
+            "fr": "Trois lettres chacune. La première s'affiche en grand.",
+            "es": "Tres letras cada una. La primera se muestra en grande."
+          },
+          "default": "EUR\nGBP\nCHF\nJPY",
+          "choices": [
+            {
+              "value": "USD"
+            },
+            {
+              "value": "EUR"
+            },
+            {
+              "value": "GBP"
+            },
+            {
+              "value": "CHF"
+            },
+            {
+              "value": "CAD"
+            },
+            {
+              "value": "JPY"
+            },
+            {
+              "value": "AUD"
+            },
+            {
+              "value": "CNY"
+            },
+            {
+              "value": "SEK"
+            },
+            {
+              "value": "NOK"
+            },
+            {
+              "value": "DKK"
+            },
+            {
+              "value": "PLN"
+            },
+            {
+              "value": "CZK"
+            },
+            {
+              "value": "BRL"
+            },
+            {
+              "value": "MXN"
+            },
+            {
+              "value": "INR"
+            },
+            {
+              "value": "KRW"
+            },
+            {
+              "value": "TRY"
+            },
+            {
+              "value": "THB"
+            },
+            {
+              "value": "SGD"
+            }
+          ]
+        }
+      ],
+      "translations": {
+        "fr": {
+          "name": "Convertisseur de devises",
+          "description": "Tape un montant, comme 120 usd, et lis-le dans tes devises. Taux du jour depuis Frankfurter."
+        },
+        "es": {
+          "name": "Conversor de divisas",
+          "description": "Escribe una cantidad, como 120 usd, y léela en tus divisas. Tipos del día desde Frankfurter."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "Converter",
+          "icon": "arrow.left.arrow.right.circle.fill",
+          "input": {
+            "action": "convert",
+            "placeholder": "120 usd, 50 € chf…"
+          },
+          "refresh": 21600,
+          "color": "green",
+          "value": "110.40 EUR",
+          "compact": "110.40",
+          "caption": "for 120 USD · 2027-03-12",
+          "chart": [
+            0.905,
+            0.908,
+            0.906,
+            0.911,
+            0.913,
+            0.91,
+            0.914,
+            0.918,
+            0.915,
+            0.917,
+            0.921,
+            0.919,
+            0.916,
+            0.918,
+            0.92
+          ],
+          "rows": [
+            {
+              "label": "GBP",
+              "value": "92.60",
+              "icon": "banknote.fill"
+            },
+            {
+              "label": "CHF",
+              "value": "103.10",
+              "icon": "banknote.fill"
+            },
+            {
+              "label": "JPY",
+              "value": "18,240",
+              "icon": "banknote.fill"
+            }
+          ]
+        },
+        "es": {
+          "title": "Conversor",
+          "icon": "arrow.left.arrow.right.circle.fill",
+          "input": {
+            "action": "convert",
+            "placeholder": "120 usd, 50 € chf…"
+          },
+          "refresh": 21600,
+          "color": "green",
+          "value": "110,40 EUR",
+          "compact": "110,40",
+          "caption": "por 120 USD · 2027-03-12",
+          "chart": [
+            0.905,
+            0.908,
+            0.906,
+            0.911,
+            0.913,
+            0.91,
+            0.914,
+            0.918,
+            0.915,
+            0.917,
+            0.921,
+            0.919,
+            0.916,
+            0.918,
+            0.92
+          ],
+          "rows": [
+            {
+              "label": "GBP",
+              "value": "92,60",
+              "icon": "banknote.fill"
+            },
+            {
+              "label": "CHF",
+              "value": "103,10",
+              "icon": "banknote.fill"
+            },
+            {
+              "label": "JPY",
+              "value": "18.240",
+              "icon": "banknote.fill"
+            }
+          ]
+        },
+        "fr": {
+          "title": "Convertisseur",
+          "icon": "arrow.left.arrow.right.circle.fill",
+          "input": {
+            "action": "convert",
+            "placeholder": "120 usd, 50 € chf…"
+          },
+          "refresh": 21600,
+          "color": "green",
+          "value": "110,40 EUR",
+          "compact": "110,40",
+          "caption": "pour 120 USD · 2027-03-12",
+          "chart": [
+            0.905,
+            0.908,
+            0.906,
+            0.911,
+            0.913,
+            0.91,
+            0.914,
+            0.918,
+            0.915,
+            0.917,
+            0.921,
+            0.919,
+            0.916,
+            0.918,
+            0.92
+          ],
+          "rows": [
+            {
+              "label": "GBP",
+              "value": "92,60",
+              "icon": "banknote.fill"
+            },
+            {
+              "label": "CHF",
+              "value": "103,10",
+              "icon": "banknote.fill"
+            },
+            {
+              "label": "JPY",
+              "value": "18 240",
+              "icon": "banknote.fill"
+            }
+          ]
+        }
+      },
+      "file": "converter.sh",
+      "sha256": "ee1f25ee5cda45a9b9d181c1a9c4e3a664174f8eaace43a2575d9cd5efa2ff84"
+    },
+    {
       "id": "countdown",
       "name": "Countdown",
       "author": "0xS4cha",
@@ -1813,6 +2140,607 @@
       "sha256": "cbd401fd3f4122dfd8f91eed3f69d52728dad4e83f4090c2872f2a06d39103fe"
     },
     {
+      "id": "habits",
+      "name": "Habits",
+      "author": "0xS4cha",
+      "description": "What you want to do every day, ticked in a click, and the days in a row. It stays on your Mac.",
+      "icon": "flame.fill",
+      "color": "orange",
+      "category": "Everyday",
+      "requires": [
+        "jq"
+      ],
+      "contacts": [],
+      "options": [
+        {
+          "id": "HABITS",
+          "type": "list",
+          "title": {
+            "en": "Habits",
+            "fr": "Habitudes",
+            "es": "Hábitos"
+          },
+          "help": {
+            "en": "A number at the end is how many times a day, as in Water 8.",
+            "fr": "Un nombre à la fin : combien de fois par jour, comme Eau 8.",
+            "es": "Un número al final: cuántas veces al día, como Agua 8."
+          },
+          "default": "Water 8\nExercise\nRead"
+        }
+      ],
+      "translations": {
+        "fr": {
+          "name": "Habitudes",
+          "description": "Ce que tu veux faire chaque jour, coché en un clic, et les jours d’affilée. Tout reste sur ton Mac."
+        },
+        "es": {
+          "name": "Hábitos",
+          "description": "Lo que quieres hacer cada día, marcado con un clic, y los días seguidos. Se queda en tu Mac."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "Habits",
+          "icon": "flame.fill",
+          "color": "orange",
+          "value": "2 / 4",
+          "compact": "2/4",
+          "caption": "done today",
+          "progress": 0.65625,
+          "rows": [
+            {
+              "label": "Water",
+              "action": "tick:Water",
+              "icon": "circle",
+              "color": "orange",
+              "value": "5/8 · 4 d",
+              "progress": 0.625
+            },
+            {
+              "label": "Exercise",
+              "action": "tick:Exercise",
+              "icon": "checkmark.circle.fill",
+              "color": "green",
+              "value": "12 d"
+            },
+            {
+              "label": "Read",
+              "action": "tick:Read",
+              "icon": "checkmark.circle.fill",
+              "color": "green",
+              "value": "31 d"
+            },
+            {
+              "label": "Spanish",
+              "action": "tick:Spanish",
+              "icon": "circle",
+              "color": "orange",
+              "value": "2 d"
+            }
+          ],
+          "refresh": 3600
+        },
+        "es": {
+          "title": "Hábitos",
+          "icon": "flame.fill",
+          "color": "orange",
+          "value": "2 / 4",
+          "compact": "2/4",
+          "caption": "hechos hoy",
+          "progress": 0.65625,
+          "rows": [
+            {
+              "label": "Agua",
+              "action": "tick:Agua",
+              "icon": "circle",
+              "color": "orange",
+              "value": "5/8 · 4 d",
+              "progress": 0.625
+            },
+            {
+              "label": "Ejercicio",
+              "action": "tick:Ejercicio",
+              "icon": "checkmark.circle.fill",
+              "color": "green",
+              "value": "12 d"
+            },
+            {
+              "label": "Leer",
+              "action": "tick:Leer",
+              "icon": "checkmark.circle.fill",
+              "color": "green",
+              "value": "31 d"
+            },
+            {
+              "label": "Inglés",
+              "action": "tick:Inglés",
+              "icon": "circle",
+              "color": "orange",
+              "value": "2 d"
+            }
+          ],
+          "refresh": 3600
+        },
+        "fr": {
+          "title": "Habitudes",
+          "icon": "flame.fill",
+          "color": "orange",
+          "value": "2 / 4",
+          "compact": "2/4",
+          "caption": "faites aujourd’hui",
+          "progress": 0.65625,
+          "rows": [
+            {
+              "label": "Eau",
+              "action": "tick:Eau",
+              "icon": "circle",
+              "color": "orange",
+              "value": "5/8 · 4 j",
+              "progress": 0.625
+            },
+            {
+              "label": "Sport",
+              "action": "tick:Sport",
+              "icon": "checkmark.circle.fill",
+              "color": "green",
+              "value": "12 j"
+            },
+            {
+              "label": "Lire",
+              "action": "tick:Lire",
+              "icon": "checkmark.circle.fill",
+              "color": "green",
+              "value": "31 j"
+            },
+            {
+              "label": "Anglais",
+              "action": "tick:Anglais",
+              "icon": "circle",
+              "color": "orange",
+              "value": "2 j"
+            }
+          ],
+          "refresh": 3600
+        }
+      },
+      "file": "habits.sh",
+      "sha256": "e9d8f8404ec25f605e15391f8b07e78e993fcda8857ffa67c8b05fcd22793362"
+    },
+    {
+      "id": "home-assistant",
+      "name": "Home Assistant",
+      "author": "0xS4cha",
+      "description": "Your lights and sensors, from your own Home Assistant. A click turns a light on or off.",
+      "icon": "house.fill",
+      "color": "cyan",
+      "category": "Home",
+      "requires": [
+        "curl",
+        "jq"
+      ],
+      "contacts": [
+        "homeassistant.local"
+      ],
+      "options": [
+        {
+          "id": "ADDRESS",
+          "type": "text",
+          "title": {
+            "en": "Address",
+            "fr": "Adresse",
+            "es": "Dirección"
+          },
+          "help": {
+            "en": "The one you open in your browser. The widget calls it, and nothing else.",
+            "fr": "Celle que tu ouvres dans ton navigateur. Le widget l'appelle, et rien d'autre.",
+            "es": "La que abres en tu navegador. El widget la llama, y nada más."
+          },
+          "default": "http://homeassistant.local:8123"
+        },
+        {
+          "id": "TOKEN",
+          "type": "secret",
+          "title": {
+            "en": "Token",
+            "fr": "Jeton",
+            "es": "Token"
+          },
+          "help": {
+            "en": "In Home Assistant: your profile, Security, Long-lived access tokens.",
+            "fr": "Dans Home Assistant : ton profil, Sécurité, Jetons d'accès longue durée.",
+            "es": "En Home Assistant: tu perfil, Seguridad, Tokens de acceso de larga duración."
+          },
+          "default": ""
+        },
+        {
+          "id": "ENTITIES",
+          "type": "list",
+          "title": {
+            "en": "Entities",
+            "fr": "Entités",
+            "es": "Entidades"
+          },
+          "help": {
+            "en": "Such as light.desk or sensor.bedroom_temperature. Empty: all your lights.",
+            "fr": "Comme light.desk ou sensor.bedroom_temperature. Vide : toutes tes lampes.",
+            "es": "Como light.desk o sensor.bedroom_temperature. Vacío: todas tus luces."
+          },
+          "default": ""
+        }
+      ],
+      "translations": {
+        "fr": {
+          "name": "Home Assistant",
+          "description": "Tes lampes et tes capteurs, depuis ton propre Home Assistant. Un clic allume ou éteint une lampe."
+        },
+        "es": {
+          "name": "Home Assistant",
+          "description": "Tus luces y sensores, desde tu propio Home Assistant. Un clic enciende o apaga una luz."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "Home Assistant",
+          "icon": "house.fill",
+          "color": "cyan",
+          "value": 2,
+          "caption": "turned on",
+          "rows": [
+            {
+              "label": "Living room",
+              "icon": "lightbulb.fill",
+              "value": "On",
+              "color": "yellow",
+              "action": "toggle:light.living_room"
+            },
+            {
+              "label": "Desk",
+              "icon": "lightbulb.fill",
+              "value": "On",
+              "color": "yellow",
+              "action": "toggle:light.desk"
+            },
+            {
+              "label": "Kitchen",
+              "icon": "lightbulb.fill",
+              "value": "Off",
+              "color": "white",
+              "action": "toggle:light.kitchen"
+            },
+            {
+              "label": "Bedroom",
+              "icon": "thermometer.medium",
+              "value": "20.5 °C",
+              "color": "white"
+            },
+            {
+              "label": "Front door",
+              "icon": "door.left.hand.closed",
+              "value": "Closed",
+              "color": "white"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "Home Assistant",
+              "url": "http://homeassistant.local:8123"
+            }
+          ],
+          "refresh": 30
+        },
+        "es": {
+          "title": "Home Assistant",
+          "icon": "house.fill",
+          "color": "cyan",
+          "value": 2,
+          "caption": "encendidos",
+          "rows": [
+            {
+              "label": "Salón",
+              "icon": "lightbulb.fill",
+              "value": "Encendido",
+              "color": "yellow",
+              "action": "toggle:light.living_room"
+            },
+            {
+              "label": "Escritorio",
+              "icon": "lightbulb.fill",
+              "value": "Encendido",
+              "color": "yellow",
+              "action": "toggle:light.desk"
+            },
+            {
+              "label": "Cocina",
+              "icon": "lightbulb.fill",
+              "value": "Apagado",
+              "color": "white",
+              "action": "toggle:light.kitchen"
+            },
+            {
+              "label": "Dormitorio",
+              "icon": "thermometer.medium",
+              "value": "20.5 °C",
+              "color": "white"
+            },
+            {
+              "label": "Puerta principal",
+              "icon": "door.left.hand.closed",
+              "value": "Cerrado",
+              "color": "white"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "Home Assistant",
+              "url": "http://homeassistant.local:8123"
+            }
+          ],
+          "refresh": 30
+        },
+        "fr": {
+          "title": "Home Assistant",
+          "icon": "house.fill",
+          "color": "cyan",
+          "value": 2,
+          "caption": "allumés",
+          "rows": [
+            {
+              "label": "Salon",
+              "icon": "lightbulb.fill",
+              "value": "Allumé",
+              "color": "yellow",
+              "action": "toggle:light.living_room"
+            },
+            {
+              "label": "Bureau",
+              "icon": "lightbulb.fill",
+              "value": "Allumé",
+              "color": "yellow",
+              "action": "toggle:light.desk"
+            },
+            {
+              "label": "Cuisine",
+              "icon": "lightbulb.fill",
+              "value": "Éteint",
+              "color": "white",
+              "action": "toggle:light.kitchen"
+            },
+            {
+              "label": "Chambre",
+              "icon": "thermometer.medium",
+              "value": "20.5 °C",
+              "color": "white"
+            },
+            {
+              "label": "Porte d’entrée",
+              "icon": "door.left.hand.closed",
+              "value": "Fermé",
+              "color": "white"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "Home Assistant",
+              "url": "http://homeassistant.local:8123"
+            }
+          ],
+          "refresh": 30
+        }
+      },
+      "file": "home-assistant.sh",
+      "sha256": "dfb8c4a55438daf149ceeaa07852fad1ba6a13efd623b337b0d17072daff06c1"
+    },
+    {
+      "id": "ports",
+      "name": "Local ports",
+      "author": "0xS4cha",
+      "description": "The servers that run on your Mac, such as localhost:3000. Open one in a click, or stop it.",
+      "icon": "point.3.connected.trianglepath.dotted",
+      "color": "teal",
+      "category": "Developer",
+      "requires": [
+        "jq",
+        "lsof"
+      ],
+      "contacts": [],
+      "options": [
+        {
+          "id": "SHOW",
+          "type": "choice",
+          "title": {
+            "en": "Show",
+            "fr": "Afficher",
+            "es": "Mostrar"
+          },
+          "help": {
+            "en": "Everything adds the ports that apps and macOS open for themselves.",
+            "fr": "Tout ajoute les ports que les apps et macOS ouvrent pour eux.",
+            "es": "Todo añade los puertos que las apps y macOS abren para sí."
+          },
+          "default": "dev",
+          "choices": [
+            {
+              "value": "dev",
+              "title": {
+                "en": "My servers",
+                "fr": "Mes serveurs",
+                "es": "Mis servidores"
+              }
+            },
+            {
+              "value": "all",
+              "title": {
+                "en": "Everything",
+                "fr": "Tout",
+                "es": "Todo"
+              }
+            }
+          ]
+        }
+      ],
+      "translations": {
+        "fr": {
+          "name": "Ports locaux",
+          "description": "Les serveurs qui tournent sur ton Mac, comme localhost:3000. Ouvre-les en un clic, ou arrête-les."
+        },
+        "es": {
+          "name": "Puertos locales",
+          "description": "Los servidores activos en tu Mac, como localhost:3000. Ábrelos con un clic, o páralos."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "Ports",
+          "icon": "point.3.connected.trianglepath.dotted",
+          "color": "teal",
+          "value": 5,
+          "caption": "open ports",
+          "rows": [
+            {
+              "label": "3000  my-shop",
+              "value": "node",
+              "icon": "circle.fill",
+              "color": "green",
+              "url": "http://localhost:3000"
+            },
+            {
+              "label": "5173  portfolio",
+              "value": "node",
+              "icon": "circle.fill",
+              "color": "green",
+              "url": "http://localhost:5173"
+            },
+            {
+              "label": "5432  postgres",
+              "value": "postgres",
+              "icon": "cylinder.fill",
+              "color": "blue"
+            },
+            {
+              "label": "6379  redis-server",
+              "value": "redis-server",
+              "icon": "cylinder.fill",
+              "color": "blue"
+            },
+            {
+              "label": "8000  api",
+              "value": "Python",
+              "icon": "circle.fill",
+              "color": "green",
+              "url": "http://localhost:8000"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "Stop…",
+              "action": "choose"
+            }
+          ],
+          "refresh": 15
+        },
+        "es": {
+          "title": "Ports",
+          "icon": "point.3.connected.trianglepath.dotted",
+          "color": "teal",
+          "value": 5,
+          "caption": "puertos abiertos",
+          "rows": [
+            {
+              "label": "3000  my-shop",
+              "value": "node",
+              "icon": "circle.fill",
+              "color": "green",
+              "url": "http://localhost:3000"
+            },
+            {
+              "label": "5173  portfolio",
+              "value": "node",
+              "icon": "circle.fill",
+              "color": "green",
+              "url": "http://localhost:5173"
+            },
+            {
+              "label": "5432  postgres",
+              "value": "postgres",
+              "icon": "cylinder.fill",
+              "color": "blue"
+            },
+            {
+              "label": "6379  redis-server",
+              "value": "redis-server",
+              "icon": "cylinder.fill",
+              "color": "blue"
+            },
+            {
+              "label": "8000  api",
+              "value": "Python",
+              "icon": "circle.fill",
+              "color": "green",
+              "url": "http://localhost:8000"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "Parar…",
+              "action": "choose"
+            }
+          ],
+          "refresh": 15
+        },
+        "fr": {
+          "title": "Ports",
+          "icon": "point.3.connected.trianglepath.dotted",
+          "color": "teal",
+          "value": 5,
+          "caption": "ports ouverts",
+          "rows": [
+            {
+              "label": "3000  my-shop",
+              "value": "node",
+              "icon": "circle.fill",
+              "color": "green",
+              "url": "http://localhost:3000"
+            },
+            {
+              "label": "5173  portfolio",
+              "value": "node",
+              "icon": "circle.fill",
+              "color": "green",
+              "url": "http://localhost:5173"
+            },
+            {
+              "label": "5432  postgres",
+              "value": "postgres",
+              "icon": "cylinder.fill",
+              "color": "blue"
+            },
+            {
+              "label": "6379  redis-server",
+              "value": "redis-server",
+              "icon": "cylinder.fill",
+              "color": "blue"
+            },
+            {
+              "label": "8000  api",
+              "value": "Python",
+              "icon": "circle.fill",
+              "color": "green",
+              "url": "http://localhost:8000"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "Arrêter…",
+              "action": "choose"
+            }
+          ],
+          "refresh": 15
+        }
+      },
+      "file": "ports.sh",
+      "sha256": "a5c61a7b86003cdf2f8a22fdd83fe1a5644f1eb1835a72cb548c6470e1531c4c"
+    },
+    {
       "id": "services",
       "name": "Service status",
       "author": "0xS4cha",
@@ -2305,6 +3233,214 @@
       },
       "file": "top-apps.sh",
       "sha256": "c5f50d5712717a8a12d0b3f84cec177c58abcebaf9a4f2b5d46477ef0c221e65"
+    },
+    {
+      "id": "tv-shows",
+      "name": "TV shows",
+      "author": "0xS4cha",
+      "description": "The next episode of the shows you follow, and the days left before it, from TVmaze.",
+      "icon": "tv.fill",
+      "color": "purple",
+      "category": "Media",
+      "requires": [
+        "curl",
+        "jq"
+      ],
+      "contacts": [
+        "api.tvmaze.com"
+      ],
+      "options": [
+        {
+          "id": "SHOWS",
+          "type": "list",
+          "title": {
+            "en": "Shows",
+            "fr": "Séries",
+            "es": "Series"
+          },
+          "help": {
+            "en": "Up to 15. If it finds the wrong one, paste the address of its page on tvmaze.com.",
+            "fr": "15 au plus. Si ce n'est pas la bonne, colle l'adresse de sa page sur tvmaze.com.",
+            "es": "15 como máximo. Si no es la correcta, pega la dirección de su página en tvmaze.com."
+          },
+          "default": "The Simpsons\nSeverance\nSilo",
+          "choices": [
+            {
+              "value": "The Simpsons"
+            },
+            {
+              "value": "Severance"
+            },
+            {
+              "value": "Silo"
+            },
+            {
+              "value": "The Last of Us"
+            },
+            {
+              "value": "House of the Dragon"
+            },
+            {
+              "value": "One Piece"
+            },
+            {
+              "value": "Slow Horses"
+            },
+            {
+              "value": "South Park"
+            }
+          ]
+        }
+      ],
+      "translations": {
+        "fr": {
+          "name": "Séries",
+          "description": "Le prochain épisode des séries que tu suis, et les jours qui restent, depuis TVmaze."
+        },
+        "es": {
+          "name": "Series",
+          "description": "El próximo episodio de las series que sigues, y los días que faltan, desde TVmaze."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "TV shows",
+          "icon": "tv.fill",
+          "color": "purple",
+          "value": 3,
+          "caption": "days until Northern Lights",
+          "compact": "3 d",
+          "rows": [
+            {
+              "label": "Northern Lights",
+              "icon": "play.circle.fill",
+              "value": "S02E05 · 3 d",
+              "color": "purple",
+              "url": "https://www.tvmaze.com"
+            },
+            {
+              "label": "The Lighthouse",
+              "icon": "play.circle.fill",
+              "value": "S01E08 · 6 d",
+              "color": "purple",
+              "url": "https://www.tvmaze.com"
+            },
+            {
+              "label": "Harbour",
+              "icon": "play.circle.fill",
+              "value": "S04E01 · 41 d",
+              "color": "purple",
+              "url": "https://www.tvmaze.com"
+            },
+            {
+              "label": "Night Train",
+              "icon": "moon.zzz.fill",
+              "color": "white",
+              "value": "No date",
+              "url": "https://www.tvmaze.com"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "TVmaze",
+              "url": "https://www.tvmaze.com"
+            }
+          ],
+          "refresh": 3600
+        },
+        "es": {
+          "title": "Series",
+          "icon": "tv.fill",
+          "color": "purple",
+          "value": 3,
+          "caption": "días para Northern Lights",
+          "compact": "3 d",
+          "rows": [
+            {
+              "label": "Northern Lights",
+              "icon": "play.circle.fill",
+              "value": "S02E05 · 3 d",
+              "color": "purple",
+              "url": "https://www.tvmaze.com"
+            },
+            {
+              "label": "The Lighthouse",
+              "icon": "play.circle.fill",
+              "value": "S01E08 · 6 d",
+              "color": "purple",
+              "url": "https://www.tvmaze.com"
+            },
+            {
+              "label": "Harbour",
+              "icon": "play.circle.fill",
+              "value": "S04E01 · 41 d",
+              "color": "purple",
+              "url": "https://www.tvmaze.com"
+            },
+            {
+              "label": "Night Train",
+              "icon": "moon.zzz.fill",
+              "color": "white",
+              "value": "Sin fecha",
+              "url": "https://www.tvmaze.com"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "TVmaze",
+              "url": "https://www.tvmaze.com"
+            }
+          ],
+          "refresh": 3600
+        },
+        "fr": {
+          "title": "Séries",
+          "icon": "tv.fill",
+          "color": "purple",
+          "value": 3,
+          "caption": "jours avant Northern Lights",
+          "compact": "3 j",
+          "rows": [
+            {
+              "label": "Northern Lights",
+              "icon": "play.circle.fill",
+              "value": "S02E05 · 3 j",
+              "color": "purple",
+              "url": "https://www.tvmaze.com"
+            },
+            {
+              "label": "The Lighthouse",
+              "icon": "play.circle.fill",
+              "value": "S01E08 · 6 j",
+              "color": "purple",
+              "url": "https://www.tvmaze.com"
+            },
+            {
+              "label": "Harbour",
+              "icon": "play.circle.fill",
+              "value": "S04E01 · 41 j",
+              "color": "purple",
+              "url": "https://www.tvmaze.com"
+            },
+            {
+              "label": "Night Train",
+              "icon": "moon.zzz.fill",
+              "color": "white",
+              "value": "Pas de date",
+              "url": "https://www.tvmaze.com"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "TVmaze",
+              "url": "https://www.tvmaze.com"
+            }
+          ],
+          "refresh": 3600
+        }
+      },
+      "file": "tv-shows.sh",
+      "sha256": "87ec21333904dc6c24a47e12d02385ffa82d705b949668532e2ff0b077ffb2ca"
     },
     {
       "id": "weather",
