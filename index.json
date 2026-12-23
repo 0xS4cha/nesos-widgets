@@ -2531,6 +2531,307 @@
       "sha256": "dfb8c4a55438daf149ceeaa07852fad1ba6a13efd623b337b0d17072daff06c1"
     },
     {
+      "id": "minecraft",
+      "name": "Minecraft servers",
+      "author": "0xS4cha",
+      "description": "Players online on the Minecraft servers you follow, and the last 24 hours of the first one, from mc-stats.fr.",
+      "icon": "cube.fill",
+      "color": "green",
+      "category": "Everyday",
+      "requires": [
+        "curl",
+        "jq"
+      ],
+      "contacts": [
+        "api.mc-stats.fr"
+      ],
+      "options": [
+        {
+          "id": "SERVERS",
+          "type": "list",
+          "title": {
+            "en": "Servers",
+            "fr": "Serveurs",
+            "es": "Servidores"
+          },
+          "help": {
+            "en": "The name or the address of a server listed on mc-stats.fr. The first one has the chart.",
+            "fr": "Le nom ou l'adresse d'un serveur présent sur mc-stats.fr. Le premier a la courbe.",
+            "es": "El nombre o la dirección de un servidor que esté en mc-stats.fr. El primero tiene el gráfico."
+          },
+          "default": "Hypixel\nDonutSMP\nThe Hive\nHugoSMP",
+          "choices": [
+            {
+              "value": "Hypixel"
+            },
+            {
+              "value": "DonutSMP"
+            },
+            {
+              "value": "Rapy"
+            },
+            {
+              "value": "Anarchia"
+            },
+            {
+              "value": "The Hive (Bedrock)"
+            },
+            {
+              "value": "CubeCraft (Bedrock)"
+            },
+            {
+              "value": "HugoSMP"
+            },
+            {
+              "value": "Life boat (Bedrock)"
+            },
+            {
+              "value": "PVPHQ"
+            },
+            {
+              "value": "FjordWars"
+            },
+            {
+              "value": "MC PvP"
+            },
+            {
+              "value": "Minemen EU"
+            },
+            {
+              "value": "Minehut"
+            },
+            {
+              "value": "Mega SMP (Bedrock)"
+            },
+            {
+              "value": "Mineville (Bedrock)"
+            },
+            {
+              "value": "Fun Time"
+            },
+            {
+              "value": "MCHub"
+            },
+            {
+              "value": "FadeCloud"
+            },
+            {
+              "value": "KoksCraft"
+            },
+            {
+              "value": "SpoonyTime"
+            },
+            {
+              "value": "CraftPlay"
+            },
+            {
+              "value": "Universo Craft"
+            },
+            {
+              "value": "FreshSMP"
+            },
+            {
+              "value": "EnchantedMC"
+            }
+          ]
+        }
+      ],
+      "translations": {
+        "es": {
+          "name": "Servidores de Minecraft",
+          "description": "Jugadores conectados en los servidores de Minecraft que sigues, y las últimas 24 horas del primero, desde mc-stats.fr."
+        },
+        "fr": {
+          "name": "Serveurs Minecraft",
+          "description": "Joueurs connectés sur les serveurs Minecraft que tu suis, et les dernières 24 heures du premier, depuis mc-stats.fr."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "Minecraft",
+          "icon": "cube.fill",
+          "color": "green",
+          "value": "30,500",
+          "caption": "Players on Hypixel, 24 h",
+          "chart": [
+            27100,
+            25400,
+            23200,
+            20800,
+            18900,
+            17300,
+            16400,
+            16200,
+            16900,
+            18100,
+            19600,
+            21300,
+            22900,
+            24200,
+            25800,
+            27500,
+            29300,
+            31200,
+            32600,
+            33300,
+            32800,
+            31900,
+            31100,
+            30500
+          ],
+          "rows": [
+            {
+              "label": "Hypixel",
+              "value": "30,500",
+              "color": "green",
+              "url": "https://mc-stats.fr/server/2"
+            },
+            {
+              "label": "DonutSMP",
+              "value": "25,100",
+              "color": "green",
+              "url": "https://mc-stats.fr/server/3"
+            },
+            {
+              "label": "The Hive (Bedrock)",
+              "value": "15,400",
+              "color": "green",
+              "url": "https://mc-stats.fr/server/68"
+            },
+            {
+              "label": "HugoSMP",
+              "value": "8,800",
+              "color": "green",
+              "url": "https://mc-stats.fr/server/189"
+            }
+          ],
+          "refresh": 120
+        },
+        "es": {
+          "title": "Minecraft",
+          "icon": "cube.fill",
+          "color": "green",
+          "value": "30.500",
+          "caption": "Jugadores en Hypixel, 24 h",
+          "chart": [
+            27100,
+            25400,
+            23200,
+            20800,
+            18900,
+            17300,
+            16400,
+            16200,
+            16900,
+            18100,
+            19600,
+            21300,
+            22900,
+            24200,
+            25800,
+            27500,
+            29300,
+            31200,
+            32600,
+            33300,
+            32800,
+            31900,
+            31100,
+            30500
+          ],
+          "rows": [
+            {
+              "label": "Hypixel",
+              "value": "30.500",
+              "color": "green",
+              "url": "https://mc-stats.fr/server/2"
+            },
+            {
+              "label": "DonutSMP",
+              "value": "25.100",
+              "color": "green",
+              "url": "https://mc-stats.fr/server/3"
+            },
+            {
+              "label": "The Hive (Bedrock)",
+              "value": "15.400",
+              "color": "green",
+              "url": "https://mc-stats.fr/server/68"
+            },
+            {
+              "label": "HugoSMP",
+              "value": "8.800",
+              "color": "green",
+              "url": "https://mc-stats.fr/server/189"
+            }
+          ],
+          "refresh": 120
+        },
+        "fr": {
+          "title": "Minecraft",
+          "icon": "cube.fill",
+          "color": "green",
+          "value": "30 500",
+          "caption": "Joueurs sur Hypixel, 24 h",
+          "chart": [
+            27100,
+            25400,
+            23200,
+            20800,
+            18900,
+            17300,
+            16400,
+            16200,
+            16900,
+            18100,
+            19600,
+            21300,
+            22900,
+            24200,
+            25800,
+            27500,
+            29300,
+            31200,
+            32600,
+            33300,
+            32800,
+            31900,
+            31100,
+            30500
+          ],
+          "rows": [
+            {
+              "label": "Hypixel",
+              "value": "30 500",
+              "color": "green",
+              "url": "https://mc-stats.fr/server/2"
+            },
+            {
+              "label": "DonutSMP",
+              "value": "25 100",
+              "color": "green",
+              "url": "https://mc-stats.fr/server/3"
+            },
+            {
+              "label": "The Hive (Bedrock)",
+              "value": "15 400",
+              "color": "green",
+              "url": "https://mc-stats.fr/server/68"
+            },
+            {
+              "label": "HugoSMP",
+              "value": "8 800",
+              "color": "green",
+              "url": "https://mc-stats.fr/server/189"
+            }
+          ],
+          "refresh": 120
+        }
+      },
+      "file": "minecraft.sh",
+      "sha256": "fa597e5f442369da2d5df9f22ae62e84323f2bdefd05f2e197561cfe92798dfb"
+    },
+    {
       "id": "ports",
       "name": "Local ports",
       "author": "0xS4cha",
