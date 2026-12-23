@@ -3235,6 +3235,263 @@
       "sha256": "c5f50d5712717a8a12d0b3f84cec177c58abcebaf9a4f2b5d46477ef0c221e65"
     },
     {
+      "id": "tradingview",
+      "name": "Markets from TradingView",
+      "author": "0xS4cha",
+      "description": "Nasdaq, S&P 500, stocks, currencies: the price of one symbol, and the change of the day for all those you follow.",
+      "icon": "chart.line.uptrend.xyaxis",
+      "color": "green",
+      "category": "Everyday",
+      "requires": [
+        "curl",
+        "jq"
+      ],
+      "contacts": [
+        "scanner.tradingview.com"
+      ],
+      "options": [
+        {
+          "id": "SYMBOLS",
+          "type": "list",
+          "title": {
+            "en": "Symbols",
+            "fr": "Symboles",
+            "es": "Símbolos"
+          },
+          "help": {
+            "en": "As on tradingview.com, with the exchange: NASDAQ:AAPL. The first one is the big number.",
+            "fr": "Comme sur tradingview.com, avec la place boursière : NASDAQ:AAPL. Le premier est affiché en grand.",
+            "es": "Como en tradingview.com, con la bolsa: NASDAQ:AAPL. El primero se muestra en grande."
+          },
+          "default": "NASDAQ:IXIC\nSP:SPX\nEURONEXT:PX1\nNASDAQ:AAPL",
+          "choices": [
+            {
+              "value": "NASDAQ:IXIC",
+              "title": "Nasdaq Composite"
+            },
+            {
+              "value": "NASDAQ:NDX",
+              "title": "Nasdaq 100"
+            },
+            {
+              "value": "SP:SPX",
+              "title": "S&P 500"
+            },
+            {
+              "value": "DJ:DJI",
+              "title": "Dow Jones"
+            },
+            {
+              "value": "EURONEXT:PX1",
+              "title": "CAC 40"
+            },
+            {
+              "value": "XETR:DAX",
+              "title": "DAX"
+            },
+            {
+              "value": "NASDAQ:AAPL",
+              "title": "Apple"
+            },
+            {
+              "value": "NASDAQ:NVDA",
+              "title": "Nvidia"
+            },
+            {
+              "value": "NASDAQ:TSLA",
+              "title": "Tesla"
+            },
+            {
+              "value": "BITSTAMP:BTCUSD",
+              "title": "Bitcoin"
+            },
+            {
+              "value": "FX:EURUSD",
+              "title": "EUR/USD"
+            },
+            {
+              "value": "TVC:GOLD",
+              "title": {
+                "en": "Gold",
+                "fr": "Or",
+                "es": "Oro"
+              }
+            }
+          ]
+        }
+      ],
+      "translations": {
+        "es": {
+          "name": "Bolsa con TradingView",
+          "description": "Nasdaq, S&P 500, acciones, divisas: el precio de un símbolo y la variación del día de todos los que sigues."
+        },
+        "fr": {
+          "name": "Bourse avec TradingView",
+          "description": "Nasdaq, S&P 500, actions, devises : le cours d'un symbole, et la variation du jour de tous ceux que tu suis."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "TradingView",
+          "icon": "chart.line.uptrend.xyaxis",
+          "color": "green",
+          "value": "25,010",
+          "caption": "NASDAQ  +1.07%",
+          "chart": [
+            24720,
+            24690,
+            24735,
+            24780,
+            24760,
+            24810,
+            24850,
+            24835,
+            24890,
+            24870,
+            24920,
+            24905,
+            24950,
+            24980,
+            24960,
+            25010
+          ],
+          "rows": [
+            {
+              "label": "NASDAQ",
+              "value": "+1.07%",
+              "color": "green",
+              "url": "https://www.tradingview.com/symbols/NASDAQ-IXIC/"
+            },
+            {
+              "label": "S&P 500",
+              "value": "+0.82%",
+              "color": "green",
+              "url": "https://www.tradingview.com/symbols/SP-SPX/"
+            },
+            {
+              "label": "CAC 40",
+              "value": "-0.31%",
+              "color": "red",
+              "url": "https://www.tradingview.com/symbols/EURONEXT-PX1/"
+            },
+            {
+              "label": "Apple",
+              "value": "+0.26%",
+              "color": "green",
+              "url": "https://www.tradingview.com/symbols/NASDAQ-AAPL/"
+            }
+          ],
+          "refresh": 300
+        },
+        "es": {
+          "title": "TradingView",
+          "icon": "chart.line.uptrend.xyaxis",
+          "color": "green",
+          "value": "25.010",
+          "caption": "NASDAQ  +1,07%",
+          "chart": [
+            24720,
+            24690,
+            24735,
+            24780,
+            24760,
+            24810,
+            24850,
+            24835,
+            24890,
+            24870,
+            24920,
+            24905,
+            24950,
+            24980,
+            24960,
+            25010
+          ],
+          "rows": [
+            {
+              "label": "NASDAQ",
+              "value": "+1,07%",
+              "color": "green",
+              "url": "https://www.tradingview.com/symbols/NASDAQ-IXIC/"
+            },
+            {
+              "label": "S&P 500",
+              "value": "+0,82%",
+              "color": "green",
+              "url": "https://www.tradingview.com/symbols/SP-SPX/"
+            },
+            {
+              "label": "CAC 40",
+              "value": "-0,31%",
+              "color": "red",
+              "url": "https://www.tradingview.com/symbols/EURONEXT-PX1/"
+            },
+            {
+              "label": "Apple",
+              "value": "+0,26%",
+              "color": "green",
+              "url": "https://www.tradingview.com/symbols/NASDAQ-AAPL/"
+            }
+          ],
+          "refresh": 300
+        },
+        "fr": {
+          "title": "TradingView",
+          "icon": "chart.line.uptrend.xyaxis",
+          "color": "green",
+          "value": "25 010",
+          "caption": "NASDAQ  +1,07%",
+          "chart": [
+            24720,
+            24690,
+            24735,
+            24780,
+            24760,
+            24810,
+            24850,
+            24835,
+            24890,
+            24870,
+            24920,
+            24905,
+            24950,
+            24980,
+            24960,
+            25010
+          ],
+          "rows": [
+            {
+              "label": "NASDAQ",
+              "value": "+1,07%",
+              "color": "green",
+              "url": "https://www.tradingview.com/symbols/NASDAQ-IXIC/"
+            },
+            {
+              "label": "S&P 500",
+              "value": "+0,82%",
+              "color": "green",
+              "url": "https://www.tradingview.com/symbols/SP-SPX/"
+            },
+            {
+              "label": "CAC 40",
+              "value": "-0,31%",
+              "color": "red",
+              "url": "https://www.tradingview.com/symbols/EURONEXT-PX1/"
+            },
+            {
+              "label": "Apple",
+              "value": "+0,26%",
+              "color": "green",
+              "url": "https://www.tradingview.com/symbols/NASDAQ-AAPL/"
+            }
+          ],
+          "refresh": 300
+        }
+      },
+      "file": "tradingview.sh",
+      "sha256": "d56d31a82864342c383f0305bfbf0110462a934f05f546d81fc20b3d7dbc8414"
+    },
+    {
       "id": "tv-shows",
       "name": "TV shows",
       "author": "0xS4cha",
