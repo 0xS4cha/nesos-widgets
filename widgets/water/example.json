@@ -1,0 +1,20 @@
+{
+  "title": "Water",
+  "icon": "drop.fill",
+  "color": "cyan",
+  "value": "5 / 8",
+  "compact": "5/8",
+  "caption": "glasses today, 4 days in a row",
+  "progress": 0.625,
+  "buttons": [
+    {
+      "title": "+1 glass",
+      "action": "add"
+    },
+    {
+      "title": "−1",
+      "action": "undo"
+    }
+  ],
+  "refresh": 3600
+}

@@ -1,0 +1,79 @@
+{
+  "name": "Site status",
+  "author": "0xS4cha",
+  "description": "Whether your own sites answer, and how fast. It opens each address you give, and nothing else.",
+  "icon": "globe",
+  "color": "green",
+  "category": "Developer",
+  "requires": [
+    "curl",
+    "jq"
+  ],
+  "contacts": [
+    "wikipedia.org",
+    "github.com"
+  ],
+  "options": [
+    {
+      "id": "SITES",
+      "type": "list",
+      "title": {
+        "en": "Sites",
+        "fr": "Sites",
+        "es": "Sitios"
+      },
+      "help": {
+        "en": "Addresses such as example.com or http://localhost:3000. 12 at most.",
+        "fr": "Des adresses comme example.com ou http://localhost:3000. 12 au maximum.",
+        "es": "Direcciones como example.com o http://localhost:3000. 12 como máximo."
+      },
+      "default": "wikipedia.org\ngithub.com"
+    },
+    {
+      "id": "EVERY",
+      "type": "choice",
+      "title": {
+        "en": "Check every",
+        "fr": "Vérifier toutes les",
+        "es": "Comprobar cada"
+      },
+      "default": "5",
+      "choices": [
+        {
+          "value": "1",
+          "title": {
+            "en": "Minute",
+            "fr": "Minutes",
+            "es": "Minuto"
+          }
+        },
+        {
+          "value": "5",
+          "title": {
+            "en": "5 minutes",
+            "fr": "5 minutes",
+            "es": "5 minutos"
+          }
+        },
+        {
+          "value": "15",
+          "title": {
+            "en": "15 minutes",
+            "fr": "15 minutes",
+            "es": "15 minutos"
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "es": {
+      "name": "Estado de mis sitios",
+      "description": "Si tus propios sitios responden, y en cuánto tiempo. Abre cada dirección que pones, y nada más."
+    },
+    "fr": {
+      "name": "État de mes sites",
+      "description": "Si tes propres sites répondent, et en combien de temps. Il ouvre chaque adresse que tu donnes, et rien d’autre."
+    }
+  }
+}

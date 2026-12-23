@@ -1,0 +1,34 @@
+{
+  "title": "My sites",
+  "icon": "globe",
+  "color": "orange",
+  "value": "3/4",
+  "caption": "1 in trouble",
+  "rows": [
+    {
+      "label": "shop.example.com",
+      "color": "orange",
+      "value": "404",
+      "url": "https://shop.example.com"
+    },
+    {
+      "label": "example.com",
+      "color": "green",
+      "value": "99 ms",
+      "url": "https://example.com"
+    },
+    {
+      "label": "blog.example.com",
+      "color": "green",
+      "value": "142 ms",
+      "url": "https://blog.example.com"
+    },
+    {
+      "label": "api.example.com",
+      "color": "green",
+      "value": "61 ms",
+      "url": "https://api.example.com"
+    }
+  ],
+  "refresh": 300
+}

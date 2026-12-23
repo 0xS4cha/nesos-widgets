@@ -1,0 +1,20 @@
+{
+  "title": "Eau",
+  "icon": "drop.fill",
+  "color": "cyan",
+  "value": "5 / 8",
+  "compact": "5/8",
+  "caption": "verres aujourd’hui, 4 jours d’affilée",
+  "progress": 0.625,
+  "buttons": [
+    {
+      "title": "+1 verre",
+      "action": "add"
+    },
+    {
+      "title": "−1",
+      "action": "undo"
+    }
+  ],
+  "refresh": 3600
+}

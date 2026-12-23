@@ -1,0 +1,27 @@
+{
+  "title": "Jeux gratuits",
+  "icon": "gift.fill",
+  "color": "purple",
+  "value": "3 j",
+  "caption": "pour prendre Paper Castles",
+  "rows": [
+    {
+      "label": "Paper Castles",
+      "value": "3 j",
+      "color": "green",
+      "url": "https://store.epicgames.com/free-games"
+    },
+    {
+      "label": "Night Ferry",
+      "value": "3 j",
+      "color": "green",
+      "url": "https://store.epicgames.com/free-games"
+    },
+    {
+      "label": "Orbit Garden",
+      "value": "+3 j",
+      "url": "https://store.epicgames.com/free-games"
+    }
+  ],
+  "refresh": 3600
+}

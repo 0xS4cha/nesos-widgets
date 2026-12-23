@@ -1,0 +1,35 @@
+{
+  "title": "Steam",
+  "icon": "gamecontroller.fill",
+  "color": "blue",
+  "value": "756 800",
+  "compact": "756k",
+  "caption": "joueurs sur Counter-Strike 2",
+  "rows": [
+    {
+      "label": "Counter-Strike 2",
+      "value": "756k",
+      "color": "blue",
+      "url": "https://store.steampowered.com/app/730/"
+    },
+    {
+      "label": "ELDEN RING",
+      "value": "-35%",
+      "color": "green",
+      "url": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "label": "Baldur's Gate 3",
+      "value": "39k",
+      "color": "blue",
+      "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "label": "Stardew Valley",
+      "value": "-40%",
+      "color": "green",
+      "url": "https://store.steampowered.com/app/413150/"
+    }
+  ],
+  "refresh": 600
+}

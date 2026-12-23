@@ -1,0 +1,140 @@
+{
+  "name": "Free games on Epic",
+  "author": "0xS4cha",
+  "description": "The games to get for free on the Epic Games Store, how long is left, and the next ones.",
+  "icon": "gift.fill",
+  "color": "purple",
+  "category": "Media",
+  "requires": [
+    "curl",
+    "jq"
+  ],
+  "contacts": [
+    "store-site-backend-static.ak.epicgames.com"
+  ],
+  "options": [
+    {
+      "id": "COUNTRY",
+      "type": "choice",
+      "title": {
+        "en": "Country of the store",
+        "fr": "Pays de la boutique",
+        "es": "País de la tienda"
+      },
+      "help": {
+        "en": "Automatic takes the region of this Mac.",
+        "fr": "Automatique prend la région de ce Mac.",
+        "es": "Automático usa la región de este Mac."
+      },
+      "default": "auto",
+      "choices": [
+        {
+          "value": "auto",
+          "title": {
+            "en": "Automatic",
+            "fr": "Automatique",
+            "es": "Automático"
+          }
+        },
+        {
+          "value": "FR",
+          "title": "France"
+        },
+        {
+          "value": "BE",
+          "title": {
+            "en": "Belgium",
+            "fr": "Belgique",
+            "es": "Bélgica"
+          }
+        },
+        {
+          "value": "CH",
+          "title": {
+            "en": "Switzerland",
+            "fr": "Suisse",
+            "es": "Suiza"
+          }
+        },
+        {
+          "value": "CA",
+          "title": "Canada"
+        },
+        {
+          "value": "US",
+          "title": {
+            "en": "United States",
+            "fr": "États-Unis",
+            "es": "Estados Unidos"
+          }
+        },
+        {
+          "value": "GB",
+          "title": {
+            "en": "United Kingdom",
+            "fr": "Royaume-Uni",
+            "es": "Reino Unido"
+          }
+        },
+        {
+          "value": "ES",
+          "title": {
+            "en": "Spain",
+            "fr": "Espagne",
+            "es": "España"
+          }
+        },
+        {
+          "value": "MX",
+          "title": {
+            "en": "Mexico",
+            "fr": "Mexique",
+            "es": "México"
+          }
+        },
+        {
+          "value": "AR",
+          "title": {
+            "en": "Argentina",
+            "fr": "Argentine",
+            "es": "Argentina"
+          }
+        },
+        {
+          "value": "DE",
+          "title": {
+            "en": "Germany",
+            "fr": "Allemagne",
+            "es": "Alemania"
+          }
+        },
+        {
+          "value": "IT",
+          "title": {
+            "en": "Italy",
+            "fr": "Italie",
+            "es": "Italia"
+          }
+        },
+        {
+          "value": "BR",
+          "title": {
+            "en": "Brazil",
+            "fr": "Brésil",
+            "es": "Brasil"
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "es": {
+      "name": "Juegos gratis de Epic",
+      "description": "Los juegos que puedes conseguir gratis en la Epic Games Store, el tiempo que queda y los próximos."
+    },
+    "fr": {
+      "name": "Jeux gratuits Epic",
+      "description": "Les jeux à prendre gratuitement sur l’Epic Games Store, le temps qu’il reste, et les prochains."
+    }
+  }
+}

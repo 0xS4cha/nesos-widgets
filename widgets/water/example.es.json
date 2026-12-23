@@ -1,0 +1,20 @@
+{
+  "title": "Agua",
+  "icon": "drop.fill",
+  "color": "cyan",
+  "value": "5 / 8",
+  "compact": "5/8",
+  "caption": "vasos hoy, 4 días seguidos",
+  "progress": 0.625,
+  "buttons": [
+    {
+      "title": "+1 vaso",
+      "action": "add"
+    },
+    {
+      "title": "−1",
+      "action": "undo"
+    }
+  ],
+  "refresh": 3600
+}

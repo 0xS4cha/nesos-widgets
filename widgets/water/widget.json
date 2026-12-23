@@ -1,0 +1,63 @@
+{
+  "name": "Water",
+  "author": "0xS4cha",
+  "description": "A click for each glass of water, a gauge to your goal, and the days in a row. It stays on your Mac.",
+  "icon": "drop.fill",
+  "color": "cyan",
+  "category": "Everyday",
+  "requires": [
+    "jq"
+  ],
+  "contacts": [],
+  "options": [
+    {
+      "id": "GOAL",
+      "type": "choice",
+      "title": {
+        "en": "Glasses a day",
+        "fr": "Verres par jour",
+        "es": "Vasos al día"
+      },
+      "default": "8",
+      "choices": [
+        {
+          "value": "4"
+        },
+        {
+          "value": "5"
+        },
+        {
+          "value": "6"
+        },
+        {
+          "value": "7"
+        },
+        {
+          "value": "8"
+        },
+        {
+          "value": "9"
+        },
+        {
+          "value": "10"
+        },
+        {
+          "value": "11"
+        },
+        {
+          "value": "12"
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "es": {
+      "name": "Agua",
+      "description": "Un clic por cada vaso de agua, un indicador hacia tu objetivo y los días seguidos. Se queda en tu Mac."
+    },
+    "fr": {
+      "name": "Eau",
+      "description": "Un clic par verre d’eau, une jauge vers ton objectif et les jours d’affilée. Tout reste sur ton Mac."
+    }
+  }
+}
