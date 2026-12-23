@@ -79,5 +79,6 @@ def short: if . >= 1000000 then "\(. / 1000000 | tenth)M" elif . >= 10000 then "
         value: (if .off > 0 then "-\(.off)%" elif .players then .players | short else "–" end),
         color: (if .off > 0 then "green" else "blue" end)
     } end)),
+    alerts: [$all[] | select(.off > 0) | { id: "\(.id) \(.off)", title: "\(.name) -\(.off)%", text: .price.final_formatted, icon: "tag.fill", color: "green" }],
     refresh: 600
 }'

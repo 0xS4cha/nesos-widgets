@@ -51,5 +51,7 @@ def color: if . < 0 then "red" else "green" end;
     label: .name, value: (.change | change), color: (.change | color),
     url: "https://www.tradingview.com/symbols/\(.symbol | sub(":"; "-") | @uri)/"
   }),
-  refresh: 300
+  refresh: 300,
+  # The chart needs a point now and then, seen or not.
+  background: true
 } + (if ($history.prices | length) > 1 then { chart: $history.prices } else {} end)'

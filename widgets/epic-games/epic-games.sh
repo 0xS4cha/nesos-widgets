@@ -5,9 +5,9 @@ COUNTRY=${NESOS_OPTION_COUNTRY:-auto}
 
 export LC_ALL=C
 case $NESOS_LANGUAGE in
-    fr) locale=fr words='{"title":"Jeux gratuits","get":"pour prendre","next":"avant","none":"Aucun jeu gratuit en ce moment","d":"j","mystery":"Jeu mystère"}' ;;
-    es) locale=es-ES words='{"title":"Juegos gratis","get":"para conseguir","next":"para","none":"Ningún juego gratis ahora","d":"d","mystery":"Juego misterioso"}' ;;
-    *)  locale=en-US words='{"title":"Free games","get":"left to get","next":"until","none":"No free game right now","d":"d","mystery":"Mystery game"}' ;;
+    fr) locale=fr words='{"title":"Jeux gratuits","get":"pour prendre","next":"avant","none":"Aucun jeu gratuit en ce moment","d":"j","new":"Gratuit sur Epic","mystery":"Jeu mystère"}' ;;
+    es) locale=es-ES words='{"title":"Juegos gratis","get":"para conseguir","next":"para","none":"Ningún juego gratis ahora","d":"d","new":"Gratis en Epic","mystery":"Juego misterioso"}' ;;
+    *)  locale=en-US words='{"title":"Free games","get":"left to get","next":"until","none":"No free game right now","d":"d","new":"Free on Epic","mystery":"Mystery game"}' ;;
 esac
 # "fr_FR" gives FR: the region of this Mac.
 [ "$COUNTRY" = auto ] && COUNTRY=$(defaults read -g AppleLocale 2>/dev/null | sed -nE 's/^[A-Za-z-]+_([A-Z]{2}).*/\1/p')
@@ -33,8 +33,9 @@ def name: if .title | test("mystery"; "i") then $w.mystery else .title end;
     title: $w.title, icon: "gift.fill", color: "purple",
     caption: (if $free[0] then "\($w.get) \($free[0].name)" elif $next[0] then "\($w.next) \($next[0].name)" else $w.none end),
     rows: ([
-        ($free[] | { label: .name, value: (.end | left), color: "green", url }),
+        ($free[] | { label: .name, value: (.end | left), until: .end, color: "green", url }),
         ($next[] | { label: .name, value: "+\(.start | left)", url })
     ] | .[:20]),
+    alerts: ($free | map({ id: "\(.name) \(.start)", title: .name, text: $w.new })),
     refresh: (if $change then [[$change - now + 60, 60] | max, 3600] | min | floor else 3600 end)
-} + (if $change then { value: ($change | left) } else {} end)' <<< "$data"
+} + (if $change then { value: ($change | left), until: $change } else {} end)' <<< "$data"
