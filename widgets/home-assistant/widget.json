@@ -1,0 +1,72 @@
+{
+  "name": "Home Assistant",
+  "author": "0xS4cha",
+  "description": "Your lights and sensors, from your own Home Assistant. A click turns a light on or off.",
+  "icon": "house.fill",
+  "color": "cyan",
+  "category": "Home",
+  "requires": [
+    "curl",
+    "jq"
+  ],
+  "contacts": [
+    "homeassistant.local"
+  ],
+  "options": [
+    {
+      "id": "ADDRESS",
+      "type": "text",
+      "title": {
+        "en": "Address",
+        "fr": "Adresse",
+        "es": "Dirección"
+      },
+      "help": {
+        "en": "The one you open in your browser. The widget calls it, and nothing else.",
+        "fr": "Celle que tu ouvres dans ton navigateur. Le widget l'appelle, et rien d'autre.",
+        "es": "La que abres en tu navegador. El widget la llama, y nada más."
+      },
+      "default": "http://homeassistant.local:8123"
+    },
+    {
+      "id": "TOKEN",
+      "type": "secret",
+      "title": {
+        "en": "Token",
+        "fr": "Jeton",
+        "es": "Token"
+      },
+      "help": {
+        "en": "In Home Assistant: your profile, Security, Long-lived access tokens.",
+        "fr": "Dans Home Assistant : ton profil, Sécurité, Jetons d'accès longue durée.",
+        "es": "En Home Assistant: tu perfil, Seguridad, Tokens de acceso de larga duración."
+      },
+      "default": ""
+    },
+    {
+      "id": "ENTITIES",
+      "type": "list",
+      "title": {
+        "en": "Entities",
+        "fr": "Entités",
+        "es": "Entidades"
+      },
+      "help": {
+        "en": "Such as light.desk or sensor.bedroom_temperature. Empty: all your lights.",
+        "fr": "Comme light.desk ou sensor.bedroom_temperature. Vide : toutes tes lampes.",
+        "es": "Como light.desk o sensor.bedroom_temperature. Vacío: todas tus luces."
+      },
+      "default": ""
+    }
+  ],
+  "translations": {
+    "fr": {
+      "name": "Home Assistant",
+      "description": "Tes lampes et tes capteurs, depuis ton propre Home Assistant. Un clic allume ou éteint une lampe."
+    },
+    "es": {
+      "name": "Home Assistant",
+      "description": "Tus luces y sensores, desde tu propio Home Assistant. Un clic enciende o apaga una luz."
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Home Assistant",
+  "icon": "house.fill",
+  "color": "cyan",
+  "value": 2,
+  "caption": "turned on",
+  "rows": [
+    {
+      "label": "Living room",
+      "icon": "lightbulb.fill",
+      "value": "On",
+      "color": "yellow",
+      "action": "toggle:light.living_room"
+    },
+    {
+      "label": "Desk",
+      "icon": "lightbulb.fill",
+      "value": "On",
+      "color": "yellow",
+      "action": "toggle:light.desk"
+    },
+    {
+      "label": "Kitchen",
+      "icon": "lightbulb.fill",
+      "value": "Off",
+      "color": "white",
+      "action": "toggle:light.kitchen"
+    },
+    {
+      "label": "Bedroom",
+      "icon": "thermometer.medium",
+      "value": "20.5 °C",
+      "color": "white"
+    },
+    {
+      "label": "Front door",
+      "icon": "door.left.hand.closed",
+      "value": "Closed",
+      "color": "white"
+    }
+  ],
+  "buttons": [
+    {
+      "title": "Home Assistant",
+      "url": "http://homeassistant.local:8123"
+    }
+  ],
+  "refresh": 30
+}
