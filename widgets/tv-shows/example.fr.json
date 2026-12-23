@@ -1,0 +1,45 @@
+{
+  "title": "Séries",
+  "icon": "tv.fill",
+  "color": "purple",
+  "value": 3,
+  "caption": "jours avant Northern Lights",
+  "compact": "3 j",
+  "rows": [
+    {
+      "label": "Northern Lights",
+      "icon": "play.circle.fill",
+      "value": "S02E05 · 3 j",
+      "color": "purple",
+      "url": "https://www.tvmaze.com"
+    },
+    {
+      "label": "The Lighthouse",
+      "icon": "play.circle.fill",
+      "value": "S01E08 · 6 j",
+      "color": "purple",
+      "url": "https://www.tvmaze.com"
+    },
+    {
+      "label": "Harbour",
+      "icon": "play.circle.fill",
+      "value": "S04E01 · 41 j",
+      "color": "purple",
+      "url": "https://www.tvmaze.com"
+    },
+    {
+      "label": "Night Train",
+      "icon": "moon.zzz.fill",
+      "color": "white",
+      "value": "Pas de date",
+      "url": "https://www.tvmaze.com"
+    }
+  ],
+  "buttons": [
+    {
+      "title": "TVmaze",
+      "url": "https://www.tvmaze.com"
+    }
+  ],
+  "refresh": 3600
+}

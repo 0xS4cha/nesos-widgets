@@ -1,0 +1,45 @@
+{
+  "title": "TV shows",
+  "icon": "tv.fill",
+  "color": "purple",
+  "value": 3,
+  "caption": "days until Northern Lights",
+  "compact": "3 d",
+  "rows": [
+    {
+      "label": "Northern Lights",
+      "icon": "play.circle.fill",
+      "value": "S02E05 · 3 d",
+      "color": "purple",
+      "url": "https://www.tvmaze.com"
+    },
+    {
+      "label": "The Lighthouse",
+      "icon": "play.circle.fill",
+      "value": "S01E08 · 6 d",
+      "color": "purple",
+      "url": "https://www.tvmaze.com"
+    },
+    {
+      "label": "Harbour",
+      "icon": "play.circle.fill",
+      "value": "S04E01 · 41 d",
+      "color": "purple",
+      "url": "https://www.tvmaze.com"
+    },
+    {
+      "label": "Night Train",
+      "icon": "moon.zzz.fill",
+      "color": "white",
+      "value": "No date",
+      "url": "https://www.tvmaze.com"
+    }
+  ],
+  "buttons": [
+    {
+      "title": "TVmaze",
+      "url": "https://www.tvmaze.com"
+    }
+  ],
+  "refresh": 3600
+}

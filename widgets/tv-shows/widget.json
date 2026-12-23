@@ -1,0 +1,68 @@
+{
+  "name": "TV shows",
+  "author": "0xS4cha",
+  "description": "The next episode of the shows you follow, and the days left before it, from TVmaze.",
+  "icon": "tv.fill",
+  "color": "purple",
+  "category": "Media",
+  "requires": [
+    "curl",
+    "jq"
+  ],
+  "contacts": [
+    "api.tvmaze.com"
+  ],
+  "options": [
+    {
+      "id": "SHOWS",
+      "type": "list",
+      "title": {
+        "en": "Shows",
+        "fr": "Séries",
+        "es": "Series"
+      },
+      "help": {
+        "en": "Up to 15. If it finds the wrong one, paste the address of its page on tvmaze.com.",
+        "fr": "15 au plus. Si ce n'est pas la bonne, colle l'adresse de sa page sur tvmaze.com.",
+        "es": "15 como máximo. Si no es la correcta, pega la dirección de su página en tvmaze.com."
+      },
+      "default": "The Simpsons\nSeverance\nSilo",
+      "choices": [
+        {
+          "value": "The Simpsons"
+        },
+        {
+          "value": "Severance"
+        },
+        {
+          "value": "Silo"
+        },
+        {
+          "value": "The Last of Us"
+        },
+        {
+          "value": "House of the Dragon"
+        },
+        {
+          "value": "One Piece"
+        },
+        {
+          "value": "Slow Horses"
+        },
+        {
+          "value": "South Park"
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "fr": {
+      "name": "Séries",
+      "description": "Le prochain épisode des séries que tu suis, et les jours qui restent, depuis TVmaze."
+    },
+    "es": {
+      "name": "Series",
+      "description": "El próximo episodio de las series que sigues, y los días que faltan, desde TVmaze."
+    }
+  }
+}
