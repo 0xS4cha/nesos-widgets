@@ -1,0 +1,96 @@
+{
+  "name": "Markets from TradingView",
+  "author": "0xS4cha",
+  "description": "Nasdaq, S&P 500, stocks, currencies: the price of one symbol, and the change of the day for all those you follow.",
+  "icon": "chart.line.uptrend.xyaxis",
+  "color": "green",
+  "category": "Everyday",
+  "requires": [
+    "curl",
+    "jq"
+  ],
+  "contacts": [
+    "scanner.tradingview.com"
+  ],
+  "options": [
+    {
+      "id": "SYMBOLS",
+      "type": "list",
+      "title": {
+        "en": "Symbols",
+        "fr": "Symboles",
+        "es": "Símbolos"
+      },
+      "help": {
+        "en": "As on tradingview.com, with the exchange: NASDAQ:AAPL. The first one is the big number.",
+        "fr": "Comme sur tradingview.com, avec la place boursière : NASDAQ:AAPL. Le premier est affiché en grand.",
+        "es": "Como en tradingview.com, con la bolsa: NASDAQ:AAPL. El primero se muestra en grande."
+      },
+      "default": "NASDAQ:IXIC\nSP:SPX\nEURONEXT:PX1\nNASDAQ:AAPL",
+      "choices": [
+        {
+          "value": "NASDAQ:IXIC",
+          "title": "Nasdaq Composite"
+        },
+        {
+          "value": "NASDAQ:NDX",
+          "title": "Nasdaq 100"
+        },
+        {
+          "value": "SP:SPX",
+          "title": "S&P 500"
+        },
+        {
+          "value": "DJ:DJI",
+          "title": "Dow Jones"
+        },
+        {
+          "value": "EURONEXT:PX1",
+          "title": "CAC 40"
+        },
+        {
+          "value": "XETR:DAX",
+          "title": "DAX"
+        },
+        {
+          "value": "NASDAQ:AAPL",
+          "title": "Apple"
+        },
+        {
+          "value": "NASDAQ:NVDA",
+          "title": "Nvidia"
+        },
+        {
+          "value": "NASDAQ:TSLA",
+          "title": "Tesla"
+        },
+        {
+          "value": "BITSTAMP:BTCUSD",
+          "title": "Bitcoin"
+        },
+        {
+          "value": "FX:EURUSD",
+          "title": "EUR/USD"
+        },
+        {
+          "value": "TVC:GOLD",
+          "title": {
+            "en": "Gold",
+            "fr": "Or",
+            "es": "Oro"
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "es": {
+      "name": "Bolsa con TradingView",
+      "description": "Nasdaq, S&P 500, acciones, divisas: el precio de un símbolo y la variación del día de todos los que sigues."
+    },
+    "fr": {
+      "name": "Bourse avec TradingView",
+      "description": "Nasdaq, S&P 500, actions, devises : le cours d'un symbole, et la variation du jour de tous ceux que tu suis."
+    }
+  }
+}

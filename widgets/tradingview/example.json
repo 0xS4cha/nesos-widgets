@@ -1,0 +1,52 @@
+{
+  "title": "TradingView",
+  "icon": "chart.line.uptrend.xyaxis",
+  "color": "green",
+  "value": "25,010",
+  "caption": "NASDAQ  +1.07%",
+  "chart": [
+    24720,
+    24690,
+    24735,
+    24780,
+    24760,
+    24810,
+    24850,
+    24835,
+    24890,
+    24870,
+    24920,
+    24905,
+    24950,
+    24980,
+    24960,
+    25010
+  ],
+  "rows": [
+    {
+      "label": "NASDAQ",
+      "value": "+1.07%",
+      "color": "green",
+      "url": "https://www.tradingview.com/symbols/NASDAQ-IXIC/"
+    },
+    {
+      "label": "S&P 500",
+      "value": "+0.82%",
+      "color": "green",
+      "url": "https://www.tradingview.com/symbols/SP-SPX/"
+    },
+    {
+      "label": "CAC 40",
+      "value": "-0.31%",
+      "color": "red",
+      "url": "https://www.tradingview.com/symbols/EURONEXT-PX1/"
+    },
+    {
+      "label": "Apple",
+      "value": "+0.26%",
+      "color": "green",
+      "url": "https://www.tradingview.com/symbols/NASDAQ-AAPL/"
+    }
+  ],
+  "refresh": 300
+}
