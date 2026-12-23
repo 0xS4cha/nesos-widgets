@@ -1,0 +1,41 @@
+{
+  "title": "Hábitos",
+  "icon": "flame.fill",
+  "color": "orange",
+  "value": "2 / 4",
+  "compact": "2/4",
+  "caption": "hechos hoy",
+  "progress": 0.65625,
+  "rows": [
+    {
+      "label": "Agua",
+      "action": "tick:Agua",
+      "icon": "circle",
+      "color": "orange",
+      "value": "5/8 · 4 d",
+      "progress": 0.625
+    },
+    {
+      "label": "Ejercicio",
+      "action": "tick:Ejercicio",
+      "icon": "checkmark.circle.fill",
+      "color": "green",
+      "value": "12 d"
+    },
+    {
+      "label": "Leer",
+      "action": "tick:Leer",
+      "icon": "checkmark.circle.fill",
+      "color": "green",
+      "value": "31 d"
+    },
+    {
+      "label": "Inglés",
+      "action": "tick:Inglés",
+      "icon": "circle",
+      "color": "orange",
+      "value": "2 d"
+    }
+  ],
+  "refresh": 3600
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Habits",
+  "author": "0xS4cha",
+  "description": "What you want to do every day, ticked in a click, and the days in a row. It stays on your Mac.",
+  "icon": "flame.fill",
+  "color": "orange",
+  "category": "Everyday",
+  "requires": [
+    "jq"
+  ],
+  "contacts": [],
+  "options": [
+    {
+      "id": "HABITS",
+      "type": "list",
+      "title": {
+        "en": "Habits",
+        "fr": "Habitudes",
+        "es": "Hábitos"
+      },
+      "help": {
+        "en": "A number at the end is how many times a day, as in Water 8.",
+        "fr": "Un nombre à la fin : combien de fois par jour, comme Eau 8.",
+        "es": "Un número al final: cuántas veces al día, como Agua 8."
+      },
+      "default": "Water 8\nExercise\nRead"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "name": "Habitudes",
+      "description": "Ce que tu veux faire chaque jour, coché en un clic, et les jours d’affilée. Tout reste sur ton Mac."
+    },
+    "es": {
+      "name": "Hábitos",
+      "description": "Lo que quieres hacer cada día, marcado con un clic, y los días seguidos. Se queda en tu Mac."
+    }
+  }
+}

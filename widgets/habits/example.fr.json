@@ -1,0 +1,41 @@
+{
+  "title": "Habitudes",
+  "icon": "flame.fill",
+  "color": "orange",
+  "value": "2 / 4",
+  "compact": "2/4",
+  "caption": "faites aujourd’hui",
+  "progress": 0.65625,
+  "rows": [
+    {
+      "label": "Eau",
+      "action": "tick:Eau",
+      "icon": "circle",
+      "color": "orange",
+      "value": "5/8 · 4 j",
+      "progress": 0.625
+    },
+    {
+      "label": "Sport",
+      "action": "tick:Sport",
+      "icon": "checkmark.circle.fill",
+      "color": "green",
+      "value": "12 j"
+    },
+    {
+      "label": "Lire",
+      "action": "tick:Lire",
+      "icon": "checkmark.circle.fill",
+      "color": "green",
+      "value": "31 j"
+    },
+    {
+      "label": "Anglais",
+      "action": "tick:Anglais",
+      "icon": "circle",
+      "color": "orange",
+      "value": "2 j"
+    }
+  ],
+  "refresh": 3600
+}
