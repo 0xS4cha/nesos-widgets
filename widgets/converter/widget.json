@@ -1,0 +1,181 @@
+{
+  "name": "Currency converter",
+  "author": "0xS4cha",
+  "description": "Type an amount, such as 120 usd, and read it in your currencies. Daily rates from Frankfurter.",
+  "icon": "arrow.left.arrow.right.circle.fill",
+  "color": "green",
+  "category": "Everyday",
+  "requires": [
+    "curl",
+    "jq"
+  ],
+  "contacts": [
+    "api.frankfurter.dev"
+  ],
+  "options": [
+    {
+      "id": "FROM",
+      "type": "choice",
+      "title": {
+        "en": "From",
+        "fr": "De",
+        "es": "De"
+      },
+      "help": {
+        "en": "The currency of an amount typed alone.",
+        "fr": "La devise d'un montant tapé seul.",
+        "es": "La divisa de una cantidad escrita sola."
+      },
+      "default": "USD",
+      "choices": [
+        {
+          "value": "USD"
+        },
+        {
+          "value": "EUR"
+        },
+        {
+          "value": "GBP"
+        },
+        {
+          "value": "CHF"
+        },
+        {
+          "value": "CAD"
+        },
+        {
+          "value": "JPY"
+        },
+        {
+          "value": "AUD"
+        },
+        {
+          "value": "CNY"
+        },
+        {
+          "value": "SEK"
+        },
+        {
+          "value": "NOK"
+        },
+        {
+          "value": "DKK"
+        },
+        {
+          "value": "PLN"
+        },
+        {
+          "value": "CZK"
+        },
+        {
+          "value": "BRL"
+        },
+        {
+          "value": "MXN"
+        },
+        {
+          "value": "INR"
+        },
+        {
+          "value": "KRW"
+        },
+        {
+          "value": "TRY"
+        },
+        {
+          "value": "THB"
+        },
+        {
+          "value": "SGD"
+        }
+      ]
+    },
+    {
+      "id": "TO",
+      "type": "list",
+      "title": {
+        "en": "To",
+        "fr": "Vers",
+        "es": "A"
+      },
+      "help": {
+        "en": "Three letters each. The first one is shown large.",
+        "fr": "Trois lettres chacune. La première s'affiche en grand.",
+        "es": "Tres letras cada una. La primera se muestra en grande."
+      },
+      "default": "EUR\nGBP\nCHF\nJPY",
+      "choices": [
+        {
+          "value": "USD"
+        },
+        {
+          "value": "EUR"
+        },
+        {
+          "value": "GBP"
+        },
+        {
+          "value": "CHF"
+        },
+        {
+          "value": "CAD"
+        },
+        {
+          "value": "JPY"
+        },
+        {
+          "value": "AUD"
+        },
+        {
+          "value": "CNY"
+        },
+        {
+          "value": "SEK"
+        },
+        {
+          "value": "NOK"
+        },
+        {
+          "value": "DKK"
+        },
+        {
+          "value": "PLN"
+        },
+        {
+          "value": "CZK"
+        },
+        {
+          "value": "BRL"
+        },
+        {
+          "value": "MXN"
+        },
+        {
+          "value": "INR"
+        },
+        {
+          "value": "KRW"
+        },
+        {
+          "value": "TRY"
+        },
+        {
+          "value": "THB"
+        },
+        {
+          "value": "SGD"
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "fr": {
+      "name": "Convertisseur de devises",
+      "description": "Tape un montant, comme 120 usd, et lis-le dans tes devises. Taux du jour depuis Frankfurter."
+    },
+    "es": {
+      "name": "Conversor de divisas",
+      "description": "Escribe una cantidad, como 120 usd, y léela en tus divisas. Tipos del día desde Frankfurter."
+    }
+  }
+}
