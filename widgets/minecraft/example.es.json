@@ -1,0 +1,60 @@
+{
+  "title": "Minecraft",
+  "icon": "cube.fill",
+  "color": "green",
+  "value": "30.500",
+  "caption": "Jugadores en Hypixel, 24 h",
+  "chart": [
+    27100,
+    25400,
+    23200,
+    20800,
+    18900,
+    17300,
+    16400,
+    16200,
+    16900,
+    18100,
+    19600,
+    21300,
+    22900,
+    24200,
+    25800,
+    27500,
+    29300,
+    31200,
+    32600,
+    33300,
+    32800,
+    31900,
+    31100,
+    30500
+  ],
+  "rows": [
+    {
+      "label": "Hypixel",
+      "value": "30.500",
+      "color": "green",
+      "url": "https://mc-stats.fr/server/2"
+    },
+    {
+      "label": "DonutSMP",
+      "value": "25.100",
+      "color": "green",
+      "url": "https://mc-stats.fr/server/3"
+    },
+    {
+      "label": "The Hive (Bedrock)",
+      "value": "15.400",
+      "color": "green",
+      "url": "https://mc-stats.fr/server/68"
+    },
+    {
+      "label": "HugoSMP",
+      "value": "8.800",
+      "color": "green",
+      "url": "https://mc-stats.fr/server/189"
+    }
+  ],
+  "refresh": 120
+}

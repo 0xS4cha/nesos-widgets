@@ -1,0 +1,116 @@
+{
+  "name": "Minecraft servers",
+  "author": "0xS4cha",
+  "description": "Players online on the Minecraft servers you follow, and the last 24 hours of the first one, from mc-stats.fr.",
+  "icon": "cube.fill",
+  "color": "green",
+  "category": "Everyday",
+  "requires": [
+    "curl",
+    "jq"
+  ],
+  "contacts": [
+    "api.mc-stats.fr"
+  ],
+  "options": [
+    {
+      "id": "SERVERS",
+      "type": "list",
+      "title": {
+        "en": "Servers",
+        "fr": "Serveurs",
+        "es": "Servidores"
+      },
+      "help": {
+        "en": "The name or the address of a server listed on mc-stats.fr. The first one has the chart.",
+        "fr": "Le nom ou l'adresse d'un serveur présent sur mc-stats.fr. Le premier a la courbe.",
+        "es": "El nombre o la dirección de un servidor que esté en mc-stats.fr. El primero tiene el gráfico."
+      },
+      "default": "Hypixel\nDonutSMP\nThe Hive\nHugoSMP",
+      "choices": [
+        {
+          "value": "Hypixel"
+        },
+        {
+          "value": "DonutSMP"
+        },
+        {
+          "value": "Rapy"
+        },
+        {
+          "value": "Anarchia"
+        },
+        {
+          "value": "The Hive (Bedrock)"
+        },
+        {
+          "value": "CubeCraft (Bedrock)"
+        },
+        {
+          "value": "HugoSMP"
+        },
+        {
+          "value": "Life boat (Bedrock)"
+        },
+        {
+          "value": "PVPHQ"
+        },
+        {
+          "value": "FjordWars"
+        },
+        {
+          "value": "MC PvP"
+        },
+        {
+          "value": "Minemen EU"
+        },
+        {
+          "value": "Minehut"
+        },
+        {
+          "value": "Mega SMP (Bedrock)"
+        },
+        {
+          "value": "Mineville (Bedrock)"
+        },
+        {
+          "value": "Fun Time"
+        },
+        {
+          "value": "MCHub"
+        },
+        {
+          "value": "FadeCloud"
+        },
+        {
+          "value": "KoksCraft"
+        },
+        {
+          "value": "SpoonyTime"
+        },
+        {
+          "value": "CraftPlay"
+        },
+        {
+          "value": "Universo Craft"
+        },
+        {
+          "value": "FreshSMP"
+        },
+        {
+          "value": "EnchantedMC"
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "es": {
+      "name": "Servidores de Minecraft",
+      "description": "Jugadores conectados en los servidores de Minecraft que sigues, y las últimas 24 horas del primero, desde mc-stats.fr."
+    },
+    "fr": {
+      "name": "Serveurs Minecraft",
+      "description": "Joueurs connectés sur les serveurs Minecraft que tu suis, et les dernières 24 heures du premier, depuis mc-stats.fr."
+    }
+  }
+}
