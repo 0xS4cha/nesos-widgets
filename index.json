@@ -1819,7 +1819,7 @@
         }
       },
       "file": "epic-games.sh",
-      "sha256": "98a275bae17184e2bb201451069d941d7127ece9f0c8a0a630707231194154da"
+      "sha256": "0fd70574f7c999fe18e1e99484b661fe39a63f935428cb923d33851e14b23e43"
     },
     {
       "id": "fivem",
@@ -3802,7 +3802,7 @@
         }
       },
       "file": "steam.sh",
-      "sha256": "f23a127be545f0a9d9744c8350becc3705b0833e715d038b1c6f331eb1f79a1d"
+      "sha256": "cb3566d51f799c36ec40fb483236f3f8b7443309204cd2b1ec2b13b56ee05d33"
     },
     {
       "id": "todo",
@@ -4320,7 +4320,7 @@
         }
       },
       "file": "tradingview.sh",
-      "sha256": "d56d31a82864342c383f0305bfbf0110462a934f05f546d81fc20b3d7dbc8414"
+      "sha256": "707b6608a687a38c4436a7aea1fc59066c4d01f1fb0dee1f324d2ba3d638d06f"
     },
     {
       "id": "tv-shows",
@@ -4714,7 +4714,7 @@
         }
       },
       "file": "uptime.sh",
-      "sha256": "83bf7b1268735817aa6560858680f1e4534fb0e3bca65188ac50dfb66e3f69ea"
+      "sha256": "d6ec6d3679ec460a1f6a058923ea571ccee8af7afd434244a91a8b234fdbf6a9"
     },
     {
       "id": "water",
