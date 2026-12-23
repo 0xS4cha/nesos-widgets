@@ -1,0 +1,58 @@
+{
+  "name": "Local ports",
+  "author": "0xS4cha",
+  "description": "The servers that run on your Mac, such as localhost:3000. Open one in a click, or stop it.",
+  "icon": "point.3.connected.trianglepath.dotted",
+  "color": "teal",
+  "category": "Developer",
+  "requires": [
+    "jq",
+    "lsof"
+  ],
+  "contacts": [],
+  "options": [
+    {
+      "id": "SHOW",
+      "type": "choice",
+      "title": {
+        "en": "Show",
+        "fr": "Afficher",
+        "es": "Mostrar"
+      },
+      "help": {
+        "en": "Everything adds the ports that apps and macOS open for themselves.",
+        "fr": "Tout ajoute les ports que les apps et macOS ouvrent pour eux.",
+        "es": "Todo añade los puertos que las apps y macOS abren para sí."
+      },
+      "default": "dev",
+      "choices": [
+        {
+          "value": "dev",
+          "title": {
+            "en": "My servers",
+            "fr": "Mes serveurs",
+            "es": "Mis servidores"
+          }
+        },
+        {
+          "value": "all",
+          "title": {
+            "en": "Everything",
+            "fr": "Tout",
+            "es": "Todo"
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "fr": {
+      "name": "Ports locaux",
+      "description": "Les serveurs qui tournent sur ton Mac, comme localhost:3000. Ouvre-les en un clic, ou arrête-les."
+    },
+    "es": {
+      "name": "Puertos locales",
+      "description": "Los servidores activos en tu Mac, como localhost:3000. Ábrelos con un clic, o páralos."
+    }
+  }
+}

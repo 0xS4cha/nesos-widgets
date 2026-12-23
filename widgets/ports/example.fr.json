@@ -1,0 +1,49 @@
+{
+  "title": "Ports",
+  "icon": "point.3.connected.trianglepath.dotted",
+  "color": "teal",
+  "value": 5,
+  "caption": "ports ouverts",
+  "rows": [
+    {
+      "label": "3000  my-shop",
+      "value": "node",
+      "icon": "circle.fill",
+      "color": "green",
+      "url": "http://localhost:3000"
+    },
+    {
+      "label": "5173  portfolio",
+      "value": "node",
+      "icon": "circle.fill",
+      "color": "green",
+      "url": "http://localhost:5173"
+    },
+    {
+      "label": "5432  postgres",
+      "value": "postgres",
+      "icon": "cylinder.fill",
+      "color": "blue"
+    },
+    {
+      "label": "6379  redis-server",
+      "value": "redis-server",
+      "icon": "cylinder.fill",
+      "color": "blue"
+    },
+    {
+      "label": "8000  api",
+      "value": "Python",
+      "icon": "circle.fill",
+      "color": "green",
+      "url": "http://localhost:8000"
+    }
+  ],
+  "buttons": [
+    {
+      "title": "Arrêter…",
+      "action": "choose"
+    }
+  ],
+  "refresh": 15
+}
