@@ -1596,6 +1596,232 @@
       "sha256": "462ea8cbd55957a56feaf5653cea423c7256054f6975e4447e1241b8aa67cbec"
     },
     {
+      "id": "epic-games",
+      "name": "Free games on Epic",
+      "author": "0xS4cha",
+      "description": "The games to get for free on the Epic Games Store, how long is left, and the next ones.",
+      "icon": "gift.fill",
+      "color": "purple",
+      "category": "Media",
+      "requires": [
+        "curl",
+        "jq"
+      ],
+      "contacts": [
+        "store-site-backend-static.ak.epicgames.com"
+      ],
+      "options": [
+        {
+          "id": "COUNTRY",
+          "type": "choice",
+          "title": {
+            "en": "Country of the store",
+            "fr": "Pays de la boutique",
+            "es": "País de la tienda"
+          },
+          "help": {
+            "en": "Automatic takes the region of this Mac.",
+            "fr": "Automatique prend la région de ce Mac.",
+            "es": "Automático usa la región de este Mac."
+          },
+          "default": "auto",
+          "choices": [
+            {
+              "value": "auto",
+              "title": {
+                "en": "Automatic",
+                "fr": "Automatique",
+                "es": "Automático"
+              }
+            },
+            {
+              "value": "FR",
+              "title": "France"
+            },
+            {
+              "value": "BE",
+              "title": {
+                "en": "Belgium",
+                "fr": "Belgique",
+                "es": "Bélgica"
+              }
+            },
+            {
+              "value": "CH",
+              "title": {
+                "en": "Switzerland",
+                "fr": "Suisse",
+                "es": "Suiza"
+              }
+            },
+            {
+              "value": "CA",
+              "title": "Canada"
+            },
+            {
+              "value": "US",
+              "title": {
+                "en": "United States",
+                "fr": "États-Unis",
+                "es": "Estados Unidos"
+              }
+            },
+            {
+              "value": "GB",
+              "title": {
+                "en": "United Kingdom",
+                "fr": "Royaume-Uni",
+                "es": "Reino Unido"
+              }
+            },
+            {
+              "value": "ES",
+              "title": {
+                "en": "Spain",
+                "fr": "Espagne",
+                "es": "España"
+              }
+            },
+            {
+              "value": "MX",
+              "title": {
+                "en": "Mexico",
+                "fr": "Mexique",
+                "es": "México"
+              }
+            },
+            {
+              "value": "AR",
+              "title": {
+                "en": "Argentina",
+                "fr": "Argentine",
+                "es": "Argentina"
+              }
+            },
+            {
+              "value": "DE",
+              "title": {
+                "en": "Germany",
+                "fr": "Allemagne",
+                "es": "Alemania"
+              }
+            },
+            {
+              "value": "IT",
+              "title": {
+                "en": "Italy",
+                "fr": "Italie",
+                "es": "Italia"
+              }
+            },
+            {
+              "value": "BR",
+              "title": {
+                "en": "Brazil",
+                "fr": "Brésil",
+                "es": "Brasil"
+              }
+            }
+          ]
+        }
+      ],
+      "translations": {
+        "es": {
+          "name": "Juegos gratis de Epic",
+          "description": "Los juegos que puedes conseguir gratis en la Epic Games Store, el tiempo que queda y los próximos."
+        },
+        "fr": {
+          "name": "Jeux gratuits Epic",
+          "description": "Les jeux à prendre gratuitement sur l’Epic Games Store, le temps qu’il reste, et les prochains."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "Free games",
+          "icon": "gift.fill",
+          "color": "purple",
+          "value": "3 d",
+          "caption": "left to get Paper Castles",
+          "rows": [
+            {
+              "label": "Paper Castles",
+              "value": "3 d",
+              "color": "green",
+              "url": "https://store.epicgames.com/free-games"
+            },
+            {
+              "label": "Night Ferry",
+              "value": "3 d",
+              "color": "green",
+              "url": "https://store.epicgames.com/free-games"
+            },
+            {
+              "label": "Orbit Garden",
+              "value": "+3 d",
+              "url": "https://store.epicgames.com/free-games"
+            }
+          ],
+          "refresh": 3600
+        },
+        "es": {
+          "title": "Juegos gratis",
+          "icon": "gift.fill",
+          "color": "purple",
+          "value": "3 d",
+          "caption": "para conseguir Paper Castles",
+          "rows": [
+            {
+              "label": "Paper Castles",
+              "value": "3 d",
+              "color": "green",
+              "url": "https://store.epicgames.com/free-games"
+            },
+            {
+              "label": "Night Ferry",
+              "value": "3 d",
+              "color": "green",
+              "url": "https://store.epicgames.com/free-games"
+            },
+            {
+              "label": "Orbit Garden",
+              "value": "+3 d",
+              "url": "https://store.epicgames.com/free-games"
+            }
+          ],
+          "refresh": 3600
+        },
+        "fr": {
+          "title": "Jeux gratuits",
+          "icon": "gift.fill",
+          "color": "purple",
+          "value": "3 j",
+          "caption": "pour prendre Paper Castles",
+          "rows": [
+            {
+              "label": "Paper Castles",
+              "value": "3 j",
+              "color": "green",
+              "url": "https://store.epicgames.com/free-games"
+            },
+            {
+              "label": "Night Ferry",
+              "value": "3 j",
+              "color": "green",
+              "url": "https://store.epicgames.com/free-games"
+            },
+            {
+              "label": "Orbit Garden",
+              "value": "+3 j",
+              "url": "https://store.epicgames.com/free-games"
+            }
+          ],
+          "refresh": 3600
+        }
+      },
+      "file": "epic-games.sh",
+      "sha256": "98a275bae17184e2bb201451069d941d7127ece9f0c8a0a630707231194154da"
+    },
+    {
       "id": "fivem",
       "name": "FiveM server",
       "author": "0xS4cha",
@@ -3275,6 +3501,310 @@
       "sha256": "929139c2aacd9699f5721e5d4fde527122873668d470bb6c26880a477694f6aa"
     },
     {
+      "id": "steam",
+      "name": "Steam games",
+      "author": "0xS4cha",
+      "description": "How many people play the games you follow right now, and which ones are on sale.",
+      "icon": "gamecontroller.fill",
+      "color": "blue",
+      "category": "Media",
+      "requires": [
+        "curl",
+        "jq"
+      ],
+      "contacts": [
+        "store.steampowered.com",
+        "api.steampowered.com"
+      ],
+      "options": [
+        {
+          "id": "GAMES",
+          "type": "list",
+          "title": {
+            "en": "Games",
+            "fr": "Jeux",
+            "es": "Juegos"
+          },
+          "help": {
+            "en": "The name on Steam, or the address of its page. 8 at most.",
+            "fr": "Le nom sur Steam, ou l’adresse de sa page. 8 au maximum.",
+            "es": "El nombre en Steam, o la dirección de su página. 8 como máximo."
+          },
+          "default": "Counter-Strike 2\nELDEN RING\nBaldur's Gate 3\nStardew Valley",
+          "choices": [
+            {
+              "value": "Counter-Strike 2"
+            },
+            {
+              "value": "Dota 2"
+            },
+            {
+              "value": "PUBG: BATTLEGROUNDS"
+            },
+            {
+              "value": "ELDEN RING"
+            },
+            {
+              "value": "Baldur's Gate 3"
+            },
+            {
+              "value": "Stardew Valley"
+            },
+            {
+              "value": "Hades II"
+            },
+            {
+              "value": "Terraria"
+            },
+            {
+              "value": "Rust"
+            },
+            {
+              "value": "Grand Theft Auto V Enhanced"
+            },
+            {
+              "value": "Cyberpunk 2077"
+            },
+            {
+              "value": "Hollow Knight: Silksong"
+            }
+          ]
+        },
+        {
+          "id": "COUNTRY",
+          "type": "choice",
+          "title": {
+            "en": "Country of the store",
+            "fr": "Pays de la boutique",
+            "es": "País de la tienda"
+          },
+          "help": {
+            "en": "Automatic takes the region of this Mac.",
+            "fr": "Automatique prend la région de ce Mac.",
+            "es": "Automático usa la región de este Mac."
+          },
+          "default": "auto",
+          "choices": [
+            {
+              "value": "auto",
+              "title": {
+                "en": "Automatic",
+                "fr": "Automatique",
+                "es": "Automático"
+              }
+            },
+            {
+              "value": "FR",
+              "title": "France"
+            },
+            {
+              "value": "BE",
+              "title": {
+                "en": "Belgium",
+                "fr": "Belgique",
+                "es": "Bélgica"
+              }
+            },
+            {
+              "value": "CH",
+              "title": {
+                "en": "Switzerland",
+                "fr": "Suisse",
+                "es": "Suiza"
+              }
+            },
+            {
+              "value": "CA",
+              "title": "Canada"
+            },
+            {
+              "value": "US",
+              "title": {
+                "en": "United States",
+                "fr": "États-Unis",
+                "es": "Estados Unidos"
+              }
+            },
+            {
+              "value": "GB",
+              "title": {
+                "en": "United Kingdom",
+                "fr": "Royaume-Uni",
+                "es": "Reino Unido"
+              }
+            },
+            {
+              "value": "ES",
+              "title": {
+                "en": "Spain",
+                "fr": "Espagne",
+                "es": "España"
+              }
+            },
+            {
+              "value": "MX",
+              "title": {
+                "en": "Mexico",
+                "fr": "Mexique",
+                "es": "México"
+              }
+            },
+            {
+              "value": "AR",
+              "title": {
+                "en": "Argentina",
+                "fr": "Argentine",
+                "es": "Argentina"
+              }
+            },
+            {
+              "value": "DE",
+              "title": {
+                "en": "Germany",
+                "fr": "Allemagne",
+                "es": "Alemania"
+              }
+            },
+            {
+              "value": "IT",
+              "title": {
+                "en": "Italy",
+                "fr": "Italie",
+                "es": "Italia"
+              }
+            },
+            {
+              "value": "BR",
+              "title": {
+                "en": "Brazil",
+                "fr": "Brésil",
+                "es": "Brasil"
+              }
+            }
+          ]
+        }
+      ],
+      "translations": {
+        "es": {
+          "name": "Juegos de Steam",
+          "description": "Cuántas personas juegan ahora a los juegos que sigues, y cuáles están de oferta."
+        },
+        "fr": {
+          "name": "Jeux Steam",
+          "description": "Combien de personnes jouent en ce moment aux jeux que tu suis, et lesquels sont en promo."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "Steam",
+          "icon": "gamecontroller.fill",
+          "color": "blue",
+          "value": "756,800",
+          "compact": "756k",
+          "caption": "players on Counter-Strike 2",
+          "rows": [
+            {
+              "label": "Counter-Strike 2",
+              "value": "756k",
+              "color": "blue",
+              "url": "https://store.steampowered.com/app/730/"
+            },
+            {
+              "label": "ELDEN RING",
+              "value": "-35%",
+              "color": "green",
+              "url": "https://store.steampowered.com/app/1245620/"
+            },
+            {
+              "label": "Baldur's Gate 3",
+              "value": "39k",
+              "color": "blue",
+              "url": "https://store.steampowered.com/app/1086940/"
+            },
+            {
+              "label": "Stardew Valley",
+              "value": "-40%",
+              "color": "green",
+              "url": "https://store.steampowered.com/app/413150/"
+            }
+          ],
+          "refresh": 600
+        },
+        "es": {
+          "title": "Steam",
+          "icon": "gamecontroller.fill",
+          "color": "blue",
+          "value": "756.800",
+          "compact": "756k",
+          "caption": "jugadores en Counter-Strike 2",
+          "rows": [
+            {
+              "label": "Counter-Strike 2",
+              "value": "756k",
+              "color": "blue",
+              "url": "https://store.steampowered.com/app/730/"
+            },
+            {
+              "label": "ELDEN RING",
+              "value": "-35%",
+              "color": "green",
+              "url": "https://store.steampowered.com/app/1245620/"
+            },
+            {
+              "label": "Baldur's Gate 3",
+              "value": "39k",
+              "color": "blue",
+              "url": "https://store.steampowered.com/app/1086940/"
+            },
+            {
+              "label": "Stardew Valley",
+              "value": "-40%",
+              "color": "green",
+              "url": "https://store.steampowered.com/app/413150/"
+            }
+          ],
+          "refresh": 600
+        },
+        "fr": {
+          "title": "Steam",
+          "icon": "gamecontroller.fill",
+          "color": "blue",
+          "value": "756 800",
+          "compact": "756k",
+          "caption": "joueurs sur Counter-Strike 2",
+          "rows": [
+            {
+              "label": "Counter-Strike 2",
+              "value": "756k",
+              "color": "blue",
+              "url": "https://store.steampowered.com/app/730/"
+            },
+            {
+              "label": "ELDEN RING",
+              "value": "-35%",
+              "color": "green",
+              "url": "https://store.steampowered.com/app/1245620/"
+            },
+            {
+              "label": "Baldur's Gate 3",
+              "value": "39k",
+              "color": "blue",
+              "url": "https://store.steampowered.com/app/1086940/"
+            },
+            {
+              "label": "Stardew Valley",
+              "value": "-40%",
+              "color": "green",
+              "url": "https://store.steampowered.com/app/413150/"
+            }
+          ],
+          "refresh": 600
+        }
+      },
+      "file": "steam.sh",
+      "sha256": "f23a127be545f0a9d9744c8350becc3705b0833e715d038b1c6f331eb1f79a1d"
+    },
+    {
       "id": "todo",
       "name": "To do",
       "author": "0xS4cha",
@@ -3999,6 +4529,320 @@
       },
       "file": "tv-shows.sh",
       "sha256": "87ec21333904dc6c24a47e12d02385ffa82d705b949668532e2ff0b077ffb2ca"
+    },
+    {
+      "id": "uptime",
+      "name": "Site status",
+      "author": "0xS4cha",
+      "description": "Whether your own sites answer, and how fast. It opens each address you give, and nothing else.",
+      "icon": "globe",
+      "color": "green",
+      "category": "Developer",
+      "requires": [
+        "curl",
+        "jq"
+      ],
+      "contacts": [
+        "wikipedia.org",
+        "github.com"
+      ],
+      "options": [
+        {
+          "id": "SITES",
+          "type": "list",
+          "title": {
+            "en": "Sites",
+            "fr": "Sites",
+            "es": "Sitios"
+          },
+          "help": {
+            "en": "Addresses such as example.com or http://localhost:3000. 12 at most.",
+            "fr": "Des adresses comme example.com ou http://localhost:3000. 12 au maximum.",
+            "es": "Direcciones como example.com o http://localhost:3000. 12 como máximo."
+          },
+          "default": "wikipedia.org\ngithub.com"
+        },
+        {
+          "id": "EVERY",
+          "type": "choice",
+          "title": {
+            "en": "Check every",
+            "fr": "Vérifier toutes les",
+            "es": "Comprobar cada"
+          },
+          "default": "5",
+          "choices": [
+            {
+              "value": "1",
+              "title": {
+                "en": "Minute",
+                "fr": "Minutes",
+                "es": "Minuto"
+              }
+            },
+            {
+              "value": "5",
+              "title": {
+                "en": "5 minutes",
+                "fr": "5 minutes",
+                "es": "5 minutos"
+              }
+            },
+            {
+              "value": "15",
+              "title": {
+                "en": "15 minutes",
+                "fr": "15 minutes",
+                "es": "15 minutos"
+              }
+            }
+          ]
+        }
+      ],
+      "translations": {
+        "es": {
+          "name": "Estado de mis sitios",
+          "description": "Si tus propios sitios responden, y en cuánto tiempo. Abre cada dirección que pones, y nada más."
+        },
+        "fr": {
+          "name": "État de mes sites",
+          "description": "Si tes propres sites répondent, et en combien de temps. Il ouvre chaque adresse que tu donnes, et rien d’autre."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "My sites",
+          "icon": "globe",
+          "color": "orange",
+          "value": "3/4",
+          "caption": "1 in trouble",
+          "rows": [
+            {
+              "label": "shop.example.com",
+              "color": "orange",
+              "value": "404",
+              "url": "https://shop.example.com"
+            },
+            {
+              "label": "example.com",
+              "color": "green",
+              "value": "99 ms",
+              "url": "https://example.com"
+            },
+            {
+              "label": "blog.example.com",
+              "color": "green",
+              "value": "142 ms",
+              "url": "https://blog.example.com"
+            },
+            {
+              "label": "api.example.com",
+              "color": "green",
+              "value": "61 ms",
+              "url": "https://api.example.com"
+            }
+          ],
+          "refresh": 300
+        },
+        "es": {
+          "title": "Mis sitios",
+          "icon": "globe",
+          "color": "orange",
+          "value": "3/4",
+          "caption": "1 con problemas",
+          "rows": [
+            {
+              "label": "shop.example.com",
+              "color": "orange",
+              "value": "404",
+              "url": "https://shop.example.com"
+            },
+            {
+              "label": "example.com",
+              "color": "green",
+              "value": "99 ms",
+              "url": "https://example.com"
+            },
+            {
+              "label": "blog.example.com",
+              "color": "green",
+              "value": "142 ms",
+              "url": "https://blog.example.com"
+            },
+            {
+              "label": "api.example.com",
+              "color": "green",
+              "value": "61 ms",
+              "url": "https://api.example.com"
+            }
+          ],
+          "refresh": 300
+        },
+        "fr": {
+          "title": "Mes sites",
+          "icon": "globe",
+          "color": "orange",
+          "value": "3/4",
+          "caption": "1 avec un souci",
+          "rows": [
+            {
+              "label": "shop.example.com",
+              "color": "orange",
+              "value": "404",
+              "url": "https://shop.example.com"
+            },
+            {
+              "label": "example.com",
+              "color": "green",
+              "value": "99 ms",
+              "url": "https://example.com"
+            },
+            {
+              "label": "blog.example.com",
+              "color": "green",
+              "value": "142 ms",
+              "url": "https://blog.example.com"
+            },
+            {
+              "label": "api.example.com",
+              "color": "green",
+              "value": "61 ms",
+              "url": "https://api.example.com"
+            }
+          ],
+          "refresh": 300
+        }
+      },
+      "file": "uptime.sh",
+      "sha256": "83bf7b1268735817aa6560858680f1e4534fb0e3bca65188ac50dfb66e3f69ea"
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "author": "0xS4cha",
+      "description": "A click for each glass of water, a gauge to your goal, and the days in a row. It stays on your Mac.",
+      "icon": "drop.fill",
+      "color": "cyan",
+      "category": "Everyday",
+      "requires": [
+        "jq"
+      ],
+      "contacts": [],
+      "options": [
+        {
+          "id": "GOAL",
+          "type": "choice",
+          "title": {
+            "en": "Glasses a day",
+            "fr": "Verres par jour",
+            "es": "Vasos al día"
+          },
+          "default": "8",
+          "choices": [
+            {
+              "value": "4"
+            },
+            {
+              "value": "5"
+            },
+            {
+              "value": "6"
+            },
+            {
+              "value": "7"
+            },
+            {
+              "value": "8"
+            },
+            {
+              "value": "9"
+            },
+            {
+              "value": "10"
+            },
+            {
+              "value": "11"
+            },
+            {
+              "value": "12"
+            }
+          ]
+        }
+      ],
+      "translations": {
+        "es": {
+          "name": "Agua",
+          "description": "Un clic por cada vaso de agua, un indicador hacia tu objetivo y los días seguidos. Se queda en tu Mac."
+        },
+        "fr": {
+          "name": "Eau",
+          "description": "Un clic par verre d’eau, une jauge vers ton objectif et les jours d’affilée. Tout reste sur ton Mac."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "Water",
+          "icon": "drop.fill",
+          "color": "cyan",
+          "value": "5 / 8",
+          "compact": "5/8",
+          "caption": "glasses today, 4 days in a row",
+          "progress": 0.625,
+          "buttons": [
+            {
+              "title": "+1 glass",
+              "action": "add"
+            },
+            {
+              "title": "−1",
+              "action": "undo"
+            }
+          ],
+          "refresh": 3600
+        },
+        "es": {
+          "title": "Agua",
+          "icon": "drop.fill",
+          "color": "cyan",
+          "value": "5 / 8",
+          "compact": "5/8",
+          "caption": "vasos hoy, 4 días seguidos",
+          "progress": 0.625,
+          "buttons": [
+            {
+              "title": "+1 vaso",
+              "action": "add"
+            },
+            {
+              "title": "−1",
+              "action": "undo"
+            }
+          ],
+          "refresh": 3600
+        },
+        "fr": {
+          "title": "Eau",
+          "icon": "drop.fill",
+          "color": "cyan",
+          "value": "5 / 8",
+          "compact": "5/8",
+          "caption": "verres aujourd’hui, 4 jours d’affilée",
+          "progress": 0.625,
+          "buttons": [
+            {
+              "title": "+1 verre",
+              "action": "add"
+            },
+            {
+              "title": "−1",
+              "action": "undo"
+            }
+          ],
+          "refresh": 3600
+        }
+      },
+      "file": "water.sh",
+      "sha256": "8dd30de780a4ecc17945b4d2341f0402a10fd92cb1a5c61c20e91e6b22c6eaa9"
     },
     {
       "id": "weather",
