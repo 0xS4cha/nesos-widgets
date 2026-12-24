@@ -10,7 +10,8 @@
     "jq"
   ],
   "contacts": [
-    "api.track.toggl.com"
+    "api.track.toggl.com",
+    "focus.toggl.com"
   ],
   "options": [
     {
@@ -22,9 +23,9 @@
         "es": "Token de API"
       },
       "help": {
-        "en": "In Toggl Track: Profile settings, API Token, at the bottom of the page.",
-        "fr": "Dans Toggl Track : Profile settings, API Token, en bas de la page.",
-        "es": "En Toggl Track: Profile settings, API Token, al final de la página."
+        "en": "In Toggl Track or Toggl 2.0: Profile settings, API Token. Both kinds of key work.",
+        "fr": "Dans Toggl Track ou Toggl 2.0 : Profile settings, API Token. Les deux sortes de clé marchent.",
+        "es": "En Toggl Track o Toggl 2.0: Profile settings, API Token. Sirven los dos tipos de clave."
       },
       "default": ""
     },
