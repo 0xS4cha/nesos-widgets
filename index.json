@@ -1608,7 +1608,8 @@
         "jq"
       ],
       "contacts": [
-        "store-site-backend-static.ak.epicgames.com"
+        "store-site-backend-static.ak.epicgames.com",
+        "cdn1.epicgames.com"
       ],
       "options": [
         {
@@ -1819,7 +1820,7 @@
         }
       },
       "file": "epic-games.sh",
-      "sha256": "0fd70574f7c999fe18e1e99484b661fe39a63f935428cb923d33851e14b23e43"
+      "sha256": "b4373b8b2227db49efd1d582612ddb5b07bff3b9a27867491448c9e3364dbed0"
     },
     {
       "id": "fivem",
@@ -3514,7 +3515,8 @@
       ],
       "contacts": [
         "store.steampowered.com",
-        "api.steampowered.com"
+        "api.steampowered.com",
+        "shared.akamai.steamstatic.com"
       ],
       "options": [
         {
@@ -3802,7 +3804,7 @@
         }
       },
       "file": "steam.sh",
-      "sha256": "cb3566d51f799c36ec40fb483236f3f8b7443309204cd2b1ec2b13b56ee05d33"
+      "sha256": "dcdecdd0a1ea97ce4955c52a4603aca42b988ef6895dd38a7e5b231c14de970e"
     },
     {
       "id": "todo",
