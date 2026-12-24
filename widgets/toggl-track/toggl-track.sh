@@ -10,20 +10,28 @@ API="https://api.track.toggl.com/api/v9"
 export LC_ALL=en_US.UTF-8
 case $NESOS_LANGUAGE in
     fr) setup="Ajoute ton jeton Toggl Track dans les options du widget" refused="Toggl refuse ce jeton, ou cette action"
+        shape="Ce jeton n'a pas la bonne forme : recopie-le depuis ton profil Toggl Track"
+        other="C'est une clé de Toggl 2.0 : il faut celle de Toggl Track, en bas de track.toggl.com/profile"
         limit="Trop de demandes à Toggl cette heure-ci : réessaie un peu plus tard" busy="Toggl ne répond pas pour le moment"
         words='{"today":"aujourd’hui","week":"sem.","none":"Sans description","stop":"Arrêter","ask":"Sur quoi travailles-tu ?"}' ;;
     es) setup="Añade tu token de Toggl Track en las opciones del widget" refused="Toggl rechaza este token, o esta acción"
+        shape="Este token no tiene la forma correcta: cópialo de nuevo desde tu perfil de Toggl Track"
+        other="Es una clave de Toggl 2.0: hace falta la de Toggl Track, al final de track.toggl.com/profile"
         limit="Demasiadas peticiones a Toggl esta hora: inténtalo más tarde" busy="Toggl no responde por ahora"
         words='{"today":"hoy","week":"semana","none":"Sin descripción","stop":"Parar","ask":"¿En qué trabajas?"}' ;;
     *)  setup="Add your Toggl Track token in the options of the widget" refused="Toggl refused this token, or this action"
+        shape="This token does not look right: copy it again from your Toggl Track profile"
+        other="This is a Toggl 2.0 key: the one of Toggl Track is needed, at the bottom of track.toggl.com/profile"
         limit="Too many requests to Toggl this hour: try again a little later" busy="Toggl does not answer for now"
         words='{"today":"today","week":"week","none":"No description","stop":"Stop","ask":"What are you working on?"}' ;;
 esac
 
 fail() { echo "$1" >&2; exit 1; }
 
+TOKEN=${TOKEN//[[:space:]]/}
 [[ -n $TOKEN ]] || fail "$setup"
-[[ $TOKEN =~ ^[A-Za-z0-9_-]+$ ]] || fail "$refused"
+[[ $TOKEN != toggl_sk_* ]] || fail "$other"
+[[ $TOKEN =~ ^[A-Za-z0-9_-]+$ ]] || fail "$shape"
 GOAL=${GOAL/,/.}
 [[ $GOAL =~ ^[0-9]{1,2}([.][0-9]{1,2})?$ ]] || GOAL=0
 
