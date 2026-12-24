@@ -4004,9 +4004,8 @@
           "title": "Toggl Track",
           "icon": "stopwatch.fill",
           "color": "pink",
-          "value": "4 h 25",
-          "caption": "today · week 21 h 40",
-          "compact": "0:48",
+          "value": "48 min",
+          "caption": "today 4 h 25 · week 21 h 40",
           "chart": [
             5.2,
             0,
@@ -4067,9 +4066,8 @@
           "title": "Toggl Track",
           "icon": "stopwatch.fill",
           "color": "pink",
-          "value": "4 h 25",
-          "caption": "hoy · semana 21 h 40",
-          "compact": "0:48",
+          "value": "48 min",
+          "caption": "hoy 4 h 25 · semana 21 h 40",
           "chart": [
             5.2,
             0,
@@ -4130,9 +4128,8 @@
           "title": "Toggl Track",
           "icon": "stopwatch.fill",
           "color": "pink",
-          "value": "4 h 25",
-          "caption": "aujourd’hui · sem. 21 h 40",
-          "compact": "0:48",
+          "value": "48 min",
+          "caption": "auj. 4 h 25 · sem. 21 h 40",
           "chart": [
             5.2,
             0,
@@ -4191,7 +4188,7 @@
         }
       },
       "file": "toggl-track.sh",
-      "sha256": "84b38009691e976928222b37ed67abbc1ad1a284c12fbea65b9fa3eaed5df98c"
+      "sha256": "d0e5449339884fcc4c5ceb47d2b85ed2b90a4e314819ef93141d88805dead8af"
     },
     {
       "id": "top-apps",
