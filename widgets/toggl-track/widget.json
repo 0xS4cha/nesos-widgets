@@ -1,0 +1,57 @@
+{
+  "name": "Toggl Track",
+  "author": "0xS4cha",
+  "description": "Your time today and this week. Start, stop or resume a timer from the notch.",
+  "icon": "stopwatch.fill",
+  "color": "pink",
+  "category": "Everyday",
+  "requires": [
+    "curl",
+    "jq"
+  ],
+  "contacts": [
+    "api.track.toggl.com"
+  ],
+  "options": [
+    {
+      "id": "TOKEN",
+      "type": "secret",
+      "title": {
+        "en": "API token",
+        "fr": "Jeton d'API",
+        "es": "Token de API"
+      },
+      "help": {
+        "en": "In Toggl Track: Profile settings, API Token, at the bottom of the page.",
+        "fr": "Dans Toggl Track : Profile settings, API Token, en bas de la page.",
+        "es": "En Toggl Track: Profile settings, API Token, al final de la página."
+      },
+      "default": ""
+    },
+    {
+      "id": "GOAL",
+      "type": "text",
+      "title": {
+        "en": "Hours a day",
+        "fr": "Heures par jour",
+        "es": "Horas al día"
+      },
+      "help": {
+        "en": "Optional: your goal, such as 7 or 7.5. It fills a gauge.",
+        "fr": "Facultatif : ton objectif, comme 7 ou 7,5. Il remplit une jauge.",
+        "es": "Opcional: tu objetivo, como 7 o 7,5. Llena un indicador."
+      },
+      "default": ""
+    }
+  ],
+  "translations": {
+    "fr": {
+      "name": "Toggl Track",
+      "description": "Ton temps du jour et de la semaine. Lance, arrête ou reprends un chrono depuis l’encoche."
+    },
+    "es": {
+      "name": "Toggl Track",
+      "description": "Tu tiempo de hoy y de la semana. Inicia, para o retoma un cronómetro desde el notch."
+    }
+  }
+}
