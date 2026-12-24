@@ -1,0 +1,63 @@
+{
+  "title": "Toggl Track",
+  "icon": "stopwatch.fill",
+  "color": "pink",
+  "value": "4 h 25",
+  "caption": "today · week 21 h 40",
+  "compact": "0:48",
+  "chart": [
+    5.2,
+    0,
+    0,
+    6.1,
+    7.25,
+    3.9,
+    4.42
+  ],
+  "progress": 0.63,
+  "rows": [
+    {
+      "label": "Home page",
+      "icon": "stop.circle.fill",
+      "color": "red",
+      "value": "48 min",
+      "action": "stop"
+    },
+    {
+      "label": "Weekly meeting",
+      "icon": "play.circle.fill",
+      "color": "pink",
+      "action": "start:1",
+      "value": "Studio · 1 h 00"
+    },
+    {
+      "label": "Invoices",
+      "icon": "play.circle.fill",
+      "color": "pink",
+      "action": "start:2",
+      "value": "Admin · 35 min"
+    },
+    {
+      "label": "Emails",
+      "icon": "play.circle.fill",
+      "color": "pink",
+      "action": "start:3",
+      "value": "2 h 02"
+    }
+  ],
+  "input": {
+    "action": "new",
+    "placeholder": "What are you working on?"
+  },
+  "buttons": [
+    {
+      "title": "Stop",
+      "action": "stop"
+    },
+    {
+      "title": "Toggl",
+      "url": "https://track.toggl.com/timer"
+    }
+  ],
+  "refresh": 60
+}
