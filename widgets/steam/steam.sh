@@ -1,7 +1,7 @@
 #!/bin/bash
 # Players right now on the games you follow, or their discount when they are on sale, from Steam. Not made by Valve.
 # It sends Steam the names below, and your country for the prices, and nothing else.
-# The number of each game, once found, is kept in ~/Library/Caches.
+# The number and the cover of each game, once found, are kept in ~/Library/Caches.
 GAMES=${NESOS_OPTION_GAMES-"Counter-Strike 2
 ELDEN RING
 Baldur's Gate 3
@@ -24,16 +24,16 @@ ask() { curl -fsS --compressed --max-time 4 --get "$@"; }
 # A name, or the address of its page, gives { asked, id, name }. Without an id, Steam does not know it.
 find_game() {
     local known
-    known=$(jq -c --arg asked "$1" '.[$asked] // empty' "$FOUND" 2>/dev/null)
+    known=$(jq -c --arg asked "$1" '.[$asked] // empty | select(has("image"))' "$FOUND" 2>/dev/null)
     if [ -z "$known" ]; then
         if [[ $1 =~ ^https://store\.steampowered\.com/app/([0-9]+) ]]; then
             known=$(ask "https://store.steampowered.com/api/appdetails" -d "appids=${BASH_REMATCH[1]}" -d "filters=basic" |
-                jq -c --arg asked "$1" '.[] | { asked: $asked, id: .data.steam_appid, name: .data.name }')
+                jq -c --arg asked "$1" '.[] | { asked: $asked, id: .data.steam_appid, name: .data.name, image: .data.capsule_image }')
         else
             # The exact name first: the search also gives add-ons and other games.
             known=$(ask "https://store.steampowered.com/api/storesearch/" --data-urlencode "term=$1" -d "cc=$COUNTRY" -d "l=$language" |
                 jq -c --arg asked "$1" '[.items[] | select(.type == "app")] as $all
-                    | ([$all[] | select((.name | ascii_downcase) == ($asked | ascii_downcase))] + $all)[0] | { asked: $asked, id, name }')
+                    | ([$all[] | select((.name | ascii_downcase) == ($asked | ascii_downcase))] + $all)[0] | { asked: $asked, id, name, image: .tiny_image }')
         fi
     fi
     # Steam did not answer: nothing is known yet, and nothing is kept.
@@ -74,11 +74,11 @@ def short: if . >= 1000000 then "\(. / 1000000 | tenth)M" elif . >= 10000 then "
     value: (if $main.players then $main.players | full else "–" end), compact: (if $main.players then $main.players | short else "–" end),
     caption: ("\($w.on) \($main.name)" + (if $main.off > 0 then ", \($main.price.final_formatted) (-\($main.off)%)" else "" end)),
     rows: ($all | map(if .id == null then { label: .asked, value: $w.unknown, color: "orange" } else {
-        label: .name, url: "https://store.steampowered.com/app/\(.id)/",
+        label: .name, url: "https://store.steampowered.com/app/\(.id)/", image,
         # One of the two: both would be cut in a small place.
         value: (if .off > 0 then "-\(.off)%" elif .players then .players | short else "–" end),
         color: (if .off > 0 then "green" else "blue" end)
-    } end)),
+    } | if .image then . else del(.image) end end)),
     alerts: [$all[] | select(.off > 0) | { id: "\(.id) \(.off)", title: "\(.name) -\(.off)%", text: .price.final_formatted, icon: "tag.fill", color: "green" }],
     refresh: 600
 }'

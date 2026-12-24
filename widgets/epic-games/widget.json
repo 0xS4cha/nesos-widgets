@@ -10,7 +10,8 @@
     "jq"
   ],
   "contacts": [
-    "store-site-backend-static.ak.epicgames.com"
+    "store-site-backend-static.ak.epicgames.com",
+    "cdn1.epicgames.com"
   ],
   "options": [
     {

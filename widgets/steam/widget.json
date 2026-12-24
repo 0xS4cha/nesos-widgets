@@ -11,7 +11,8 @@
   ],
   "contacts": [
     "store.steampowered.com",
-    "api.steampowered.com"
+    "api.steampowered.com",
+    "shared.akamai.steamstatic.com"
   ],
   "options": [
     {
