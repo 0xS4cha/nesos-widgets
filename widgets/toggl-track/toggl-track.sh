@@ -13,15 +13,15 @@ case $NESOS_LANGUAGE in
     fr) setup="Ajoute ton jeton Toggl dans les options du widget" refused="Toggl refuse ce jeton, ou cette action"
         shape="Ce jeton n'a pas la bonne forme : recopie-le depuis ton profil Toggl"
         limit="Trop de demandes à Toggl cette heure-ci : réessaie un peu plus tard" busy="Toggl ne répond pas pour le moment"
-        words='{"today":"aujourd’hui","week":"sem.","none":"Sans description","stop":"Arrêter","ask":"Sur quoi travailles-tu ?"}' ;;
+        words='{"today":"aujourd’hui","short":"auj.","week":"sem.","none":"Sans description","stop":"Arrêter","ask":"Sur quoi travailles-tu ?"}' ;;
     es) setup="Añade tu token de Toggl en las opciones del widget" refused="Toggl rechaza este token, o esta acción"
         shape="Este token no tiene la forma correcta: cópialo de nuevo desde tu perfil de Toggl"
         limit="Demasiadas peticiones a Toggl esta hora: inténtalo más tarde" busy="Toggl no responde por ahora"
-        words='{"today":"hoy","week":"semana","none":"Sin descripción","stop":"Parar","ask":"¿En qué trabajas?"}' ;;
+        words='{"today":"hoy","short":"hoy","week":"semana","none":"Sin descripción","stop":"Parar","ask":"¿En qué trabajas?"}' ;;
     *)  setup="Add your Toggl token in the options of the widget" refused="Toggl refused this token, or this action"
         shape="This token does not look right: copy it again from your Toggl profile"
         limit="Too many requests to Toggl this hour: try again a little later" busy="Toggl does not answer for now"
-        words='{"today":"today","week":"week","none":"No description","stop":"Stop","ask":"What are you working on?"}' ;;
+        words='{"today":"today","short":"today","week":"week","none":"No description","stop":"Stop","ask":"What are you working on?"}' ;;
 esac
 
 fail() { echo "$1" >&2; exit 1; }
@@ -166,11 +166,12 @@ def task: [.description // "", .project_id, .task_id, .workspace_id];
 | [range(7) as $i | $all | within($days[$i]; $days[$i + 1])] as $spent
 | {
     title: "Toggl Track", icon: "stopwatch.fill", color: "pink",
-    value: ($spent[6] | clock), caption: "\($w.today) · \($w.week) \($spent[$monday:] | add | clock)",
-    compact: ((if $running then $now - $running.start else $spent[6] end) | [., 0] | max | "\(. / 3600 | floor):\(. / 60 % 60 | if . < 10 then "0\(.)" else . end)"),
+    # The running timer comes first, and Nesos counts it by itself. Before 0.18.0, it shows its value.
+    value: ((if $running then [$now - $running.start, 0] | max else $spent[6] end) | clock),
+    caption: "\(if $running then "\($w.short) \($spent[6] | clock)" else $w.today end) · \($w.week) \($spent[$monday:] | add | clock)",
     chart: ($spent | map(. / 36 | round / 100)),
     rows: ([
-        ($running // empty | { label: (name | .[:80]), icon: "stop.circle.fill", color: "red", value: ([$now - .start, 0] | max | clock), action: "stop" }),
+        ($running // empty | { label: (name | .[:80]), icon: "stop.circle.fill", color: "red", value: ([$now - .start, 0] | max | clock), since: .start, action: "stop" }),
         # What was done lately, once each, to start it again.
         ([$all | sort_by(-.start)[] | select(.duration >= 0 and ($running == null or task != ($running | task)))]
             | reduce .[] as $e ([]; if any(.[]; task == ($e | task)) then . else . + [$e] end) | .[:6][]
@@ -182,4 +183,4 @@ def task: [.description // "", .project_id, .task_id, .workspace_id];
     input: { action: "new", placeholder: $w.ask },
     buttons: [(if $running then { title: $w.stop, action: "stop" } else empty end), (if $two != "" then { title: "Toggl", url: "https://focus.toggl.com" } else { title: "Toggl", url: "https://track.toggl.com/timer" } end)],
     refresh: 60
-} + (if $goal > 0 then { progress: ([$spent[6] / $goal / 3600, 1] | min) } else {} end)' <<< "$cache"
+} + (if $running then { since: $running.start } else {} end) + (if $goal > 0 then { progress: ([$spent[6] / $goal / 3600, 1] | min) } else {} end)' <<< "$cache"

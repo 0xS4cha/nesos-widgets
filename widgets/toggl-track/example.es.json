@@ -2,9 +2,8 @@
   "title": "Toggl Track",
   "icon": "stopwatch.fill",
   "color": "pink",
-  "value": "4 h 25",
-  "caption": "hoy · semana 21 h 40",
-  "compact": "0:48",
+  "value": "48 min",
+  "caption": "hoy 4 h 25 · semana 21 h 40",
   "chart": [
     5.2,
     0,
