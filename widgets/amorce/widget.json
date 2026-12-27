@@ -1,0 +1,22 @@
+{
+  "name": "Amorce",
+  "author": "0xS4cha",
+  "description": "The next step of Amorce, the to-do app: start it, pause, tick it, or note a task. Needs Amorce 1.6.",
+  "icon": "line.3.horizontal.decrease",
+  "color": "yellow",
+  "category": "Everyday",
+  "requires": [
+    "jq"
+  ],
+  "contacts": [],
+  "translations": {
+    "fr": {
+      "name": "Amorce",
+      "description": "La prochaine étape d’Amorce, l’app de tâches : commence, mets en pause, coche ou note. Demande Amorce 1.6."
+    },
+    "es": {
+      "name": "Amorce",
+      "description": "El siguiente paso de Amorce, la app de tareas: empieza, pausa, marca o anota. Necesita Amorce 1.6."
+    }
+  }
+}
