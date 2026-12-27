@@ -1,0 +1,36 @@
+{
+  "title": "Amorce",
+  "icon": "line.3.horizontal.decrease",
+  "color": "yellow",
+  "refresh": 10,
+  "input": {
+    "action": "add",
+    "placeholder": "Note a task"
+  },
+  "text": "Write the outline of part two",
+  "rows": [
+    {
+      "label": "Find the contract number",
+      "icon": "circle.dotted",
+      "value": "Start",
+      "action": "start/00000001-0000-0000-0000-000000000000"
+    },
+    {
+      "label": "Learn the bass line",
+      "icon": "circle.dotted"
+    }
+  ],
+  "value": "18:42",
+  "caption": "Finish the slides",
+  "progress": 0.2521267232894897,
+  "buttons": [
+    {
+      "title": "Pause",
+      "action": "toggle"
+    },
+    {
+      "title": "Step done",
+      "action": "done"
+    }
+  ]
+}

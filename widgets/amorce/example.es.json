@@ -1,0 +1,36 @@
+{
+  "title": "Amorce",
+  "icon": "line.3.horizontal.decrease",
+  "color": "yellow",
+  "refresh": 10,
+  "input": {
+    "action": "add",
+    "placeholder": "Anotar una tarea"
+  },
+  "text": "Escribir el plan de la segunda parte",
+  "rows": [
+    {
+      "label": "Buscar el número de contrato",
+      "icon": "circle.dotted",
+      "value": "Empezar",
+      "action": "start/00000001-0000-0000-0000-000000000000"
+    },
+    {
+      "label": "Aprender la línea de bajo",
+      "icon": "circle.dotted"
+    }
+  ],
+  "value": "18:42",
+  "caption": "Terminar las diapositivas",
+  "progress": 0.2521770480473836,
+  "buttons": [
+    {
+      "title": "Pausa",
+      "action": "toggle"
+    },
+    {
+      "title": "Paso hecho",
+      "action": "done"
+    }
+  ]
+}

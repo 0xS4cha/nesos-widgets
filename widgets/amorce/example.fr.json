@@ -1,0 +1,36 @@
+{
+  "title": "Amorce",
+  "icon": "line.3.horizontal.decrease",
+  "color": "yellow",
+  "refresh": 10,
+  "input": {
+    "action": "add",
+    "placeholder": "Noter une tâche"
+  },
+  "text": "Écrire le plan de la partie deux",
+  "rows": [
+    {
+      "label": "Trouver le numéro de contrat",
+      "icon": "circle.dotted",
+      "value": "Commencer",
+      "action": "start/00000001-0000-0000-0000-000000000000"
+    },
+    {
+      "label": "Apprendre la ligne de basse",
+      "icon": "circle.dotted"
+    }
+  ],
+  "value": "18:42",
+  "caption": "Finir les diapos",
+  "progress": 0.2521486779848735,
+  "buttons": [
+    {
+      "title": "Pause",
+      "action": "toggle"
+    },
+    {
+      "title": "Étape faite",
+      "action": "done"
+    }
+  ]
+}
