@@ -334,6 +334,141 @@
       "sha256": "36e13dd9458b351fa86f20af7d659cdd5759296be1af8209cde08139e559c19f"
     },
     {
+      "id": "amorce",
+      "name": "Amorce",
+      "author": "0xS4cha",
+      "description": "The next step of Amorce, the to-do app: start it, pause, tick it, or note a task. Needs Amorce 1.6.",
+      "icon": "line.3.horizontal.decrease",
+      "color": "yellow",
+      "category": "Everyday",
+      "requires": [
+        "jq"
+      ],
+      "contacts": [],
+      "translations": {
+        "fr": {
+          "name": "Amorce",
+          "description": "La prochaine étape d’Amorce, l’app de tâches : commence, mets en pause, coche ou note. Demande Amorce 1.6."
+        },
+        "es": {
+          "name": "Amorce",
+          "description": "El siguiente paso de Amorce, la app de tareas: empieza, pausa, marca o anota. Necesita Amorce 1.6."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "Amorce",
+          "icon": "line.3.horizontal.decrease",
+          "color": "yellow",
+          "refresh": 10,
+          "input": {
+            "action": "add",
+            "placeholder": "Note a task"
+          },
+          "text": "Write the outline of part two",
+          "rows": [
+            {
+              "label": "Find the contract number",
+              "icon": "circle.dotted",
+              "value": "Start",
+              "action": "start/00000001-0000-0000-0000-000000000000"
+            },
+            {
+              "label": "Learn the bass line",
+              "icon": "circle.dotted"
+            }
+          ],
+          "value": "18:42",
+          "caption": "Finish the slides",
+          "progress": 0.2521267232894897,
+          "buttons": [
+            {
+              "title": "Pause",
+              "action": "toggle"
+            },
+            {
+              "title": "Step done",
+              "action": "done"
+            }
+          ]
+        },
+        "es": {
+          "title": "Amorce",
+          "icon": "line.3.horizontal.decrease",
+          "color": "yellow",
+          "refresh": 10,
+          "input": {
+            "action": "add",
+            "placeholder": "Anotar una tarea"
+          },
+          "text": "Escribir el plan de la segunda parte",
+          "rows": [
+            {
+              "label": "Buscar el número de contrato",
+              "icon": "circle.dotted",
+              "value": "Empezar",
+              "action": "start/00000001-0000-0000-0000-000000000000"
+            },
+            {
+              "label": "Aprender la línea de bajo",
+              "icon": "circle.dotted"
+            }
+          ],
+          "value": "18:42",
+          "caption": "Terminar las diapositivas",
+          "progress": 0.2521770480473836,
+          "buttons": [
+            {
+              "title": "Pausa",
+              "action": "toggle"
+            },
+            {
+              "title": "Paso hecho",
+              "action": "done"
+            }
+          ]
+        },
+        "fr": {
+          "title": "Amorce",
+          "icon": "line.3.horizontal.decrease",
+          "color": "yellow",
+          "refresh": 10,
+          "input": {
+            "action": "add",
+            "placeholder": "Noter une tâche"
+          },
+          "text": "Écrire le plan de la partie deux",
+          "rows": [
+            {
+              "label": "Trouver le numéro de contrat",
+              "icon": "circle.dotted",
+              "value": "Commencer",
+              "action": "start/00000001-0000-0000-0000-000000000000"
+            },
+            {
+              "label": "Apprendre la ligne de basse",
+              "icon": "circle.dotted"
+            }
+          ],
+          "value": "18:42",
+          "caption": "Finir les diapos",
+          "progress": 0.2521486779848735,
+          "buttons": [
+            {
+              "title": "Pause",
+              "action": "toggle"
+            },
+            {
+              "title": "Étape faite",
+              "action": "done"
+            }
+          ]
+        }
+      },
+      "file": "amorce.sh",
+      "sha256": "0f25b9a3151ace4db12dee328b9cf6a0f89bca8766a5772824ecf0e2be9d599b"
+    },
+    {
       "id": "converter",
       "name": "Currency converter",
       "author": "0xS4cha",
