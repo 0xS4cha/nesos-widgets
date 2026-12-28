@@ -1,7 +1,8 @@
 # Nesos widgets
 
-Pages made by the community for [Nesos](https://github.com/0xS4cha/nesos), the
+Pages made by the community for [Nesos](https://nesos.sacha-dev.me), the free
 Dynamic Island for the Mac notch. Each one is a script that prints JSON.
+See them all in [the gallery](https://nesos.sacha-dev.me/widgets/).
 
 ## Install one
 
