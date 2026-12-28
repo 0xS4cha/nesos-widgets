@@ -1,0 +1,46 @@
+{
+  "title": "Limites IA",
+  "icon": "gauge.with.dots.needle.67percent",
+  "color": "orange",
+  "value": "72 %",
+  "compact": "72%",
+  "progress": 0.72,
+  "caption": "Claude Code · 5 h, retour à zéro à 16:20",
+  "rows": [
+    {
+      "label": "Claude Code · 5 h",
+      "icon": "sparkle",
+      "color": "orange",
+      "progress": 0.72,
+      "value": "72 %"
+    },
+    {
+      "label": "Claude Code · 7 j",
+      "icon": "sparkle",
+      "color": "green",
+      "progress": 0.38,
+      "value": "38 %"
+    },
+    {
+      "label": "Codex · 5 h",
+      "icon": "chevron.left.forwardslash.chevron.right",
+      "color": "green",
+      "progress": 0.15,
+      "value": "15 %"
+    },
+    {
+      "label": "Codex · 7 j",
+      "icon": "chevron.left.forwardslash.chevron.right",
+      "color": "green",
+      "progress": 0.44,
+      "value": "44 %"
+    }
+  ],
+  "buttons": [
+    {
+      "title": "Délier Claude Code",
+      "action": "disconnect"
+    }
+  ],
+  "refresh": 60
+}
