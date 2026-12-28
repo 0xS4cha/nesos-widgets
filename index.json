@@ -334,6 +334,210 @@
       "sha256": "36e13dd9458b351fa86f20af7d659cdd5759296be1af8209cde08139e559c19f"
     },
     {
+      "id": "ai-limits",
+      "name": "Claude Code and Codex limits",
+      "author": "0xS4cha",
+      "description": "How much of your limits is used, and when they reset. To see those of Claude Code, it becomes its status line, only if you click Connect.",
+      "icon": "gauge.with.dots.needle.67percent",
+      "color": "orange",
+      "category": "Developer",
+      "requires": [
+        "jq"
+      ],
+      "contacts": [],
+      "options": [
+        {
+          "id": "ALERT",
+          "type": "choice",
+          "title": {
+            "en": "Alert me",
+            "fr": "Me prévenir",
+            "es": "Avisarme"
+          },
+          "help": {
+            "en": "When this much of a limit is used.",
+            "fr": "Quand cette part d’une limite est utilisée.",
+            "es": "Cuando se ha usado esta parte de un límite."
+          },
+          "default": "90",
+          "choices": [
+            {
+              "value": "never",
+              "title": {
+                "en": "Never",
+                "fr": "Jamais",
+                "es": "Nunca"
+              }
+            },
+            {
+              "value": "75",
+              "title": "75 %"
+            },
+            {
+              "value": "90",
+              "title": "90 %"
+            },
+            {
+              "value": "100",
+              "title": "100 %"
+            }
+          ]
+        }
+      ],
+      "translations": {
+        "fr": {
+          "name": "Limites de Claude Code et Codex",
+          "description": "La part de tes limites déjà utilisée, et leur retour à zéro. Pour Claude Code, il devient sa ligne d’état, seulement si tu cliques sur Relier."
+        },
+        "es": {
+          "name": "Límites de Claude Code y Codex",
+          "description": "Cuánto has usado de tus límites y cuándo se reinician. Para Claude Code, será su línea de estado, solo si haces clic en Conectar."
+        }
+      },
+      "examples": {
+        "en": {
+          "title": "AI limits",
+          "icon": "gauge.with.dots.needle.67percent",
+          "color": "orange",
+          "value": "72%",
+          "compact": "72%",
+          "progress": 0.72,
+          "caption": "Claude Code · 5 h, resets at 16:20",
+          "rows": [
+            {
+              "label": "Claude Code · 5 h",
+              "icon": "sparkle",
+              "color": "orange",
+              "progress": 0.72,
+              "value": "72%"
+            },
+            {
+              "label": "Claude Code · 7 d",
+              "icon": "sparkle",
+              "color": "green",
+              "progress": 0.38,
+              "value": "38%"
+            },
+            {
+              "label": "Codex · 5 h",
+              "icon": "chevron.left.forwardslash.chevron.right",
+              "color": "green",
+              "progress": 0.15,
+              "value": "15%"
+            },
+            {
+              "label": "Codex · 7 d",
+              "icon": "chevron.left.forwardslash.chevron.right",
+              "color": "green",
+              "progress": 0.44,
+              "value": "44%"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "Disconnect Claude Code",
+              "action": "disconnect"
+            }
+          ],
+          "refresh": 60
+        },
+        "es": {
+          "title": "Límites de IA",
+          "icon": "gauge.with.dots.needle.67percent",
+          "color": "orange",
+          "value": "72 %",
+          "compact": "72%",
+          "progress": 0.72,
+          "caption": "Claude Code · 5 h, se reinicia a las 16:20",
+          "rows": [
+            {
+              "label": "Claude Code · 5 h",
+              "icon": "sparkle",
+              "color": "orange",
+              "progress": 0.72,
+              "value": "72 %"
+            },
+            {
+              "label": "Claude Code · 7 d",
+              "icon": "sparkle",
+              "color": "green",
+              "progress": 0.38,
+              "value": "38 %"
+            },
+            {
+              "label": "Codex · 5 h",
+              "icon": "chevron.left.forwardslash.chevron.right",
+              "color": "green",
+              "progress": 0.15,
+              "value": "15 %"
+            },
+            {
+              "label": "Codex · 7 d",
+              "icon": "chevron.left.forwardslash.chevron.right",
+              "color": "green",
+              "progress": 0.44,
+              "value": "44 %"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "Desconectar Claude Code",
+              "action": "disconnect"
+            }
+          ],
+          "refresh": 60
+        },
+        "fr": {
+          "title": "Limites IA",
+          "icon": "gauge.with.dots.needle.67percent",
+          "color": "orange",
+          "value": "72 %",
+          "compact": "72%",
+          "progress": 0.72,
+          "caption": "Claude Code · 5 h, retour à zéro à 16:20",
+          "rows": [
+            {
+              "label": "Claude Code · 5 h",
+              "icon": "sparkle",
+              "color": "orange",
+              "progress": 0.72,
+              "value": "72 %"
+            },
+            {
+              "label": "Claude Code · 7 j",
+              "icon": "sparkle",
+              "color": "green",
+              "progress": 0.38,
+              "value": "38 %"
+            },
+            {
+              "label": "Codex · 5 h",
+              "icon": "chevron.left.forwardslash.chevron.right",
+              "color": "green",
+              "progress": 0.15,
+              "value": "15 %"
+            },
+            {
+              "label": "Codex · 7 j",
+              "icon": "chevron.left.forwardslash.chevron.right",
+              "color": "green",
+              "progress": 0.44,
+              "value": "44 %"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "Délier Claude Code",
+              "action": "disconnect"
+            }
+          ],
+          "refresh": 60
+        }
+      },
+      "file": "ai-limits.sh",
+      "sha256": "f3cb834b14245888da5d9e91fbd216adb8aa8f4e1f3ac7f2cbf18fcd2aec81a2"
+    },
+    {
       "id": "amorce",
       "name": "Amorce",
       "author": "0xS4cha",
