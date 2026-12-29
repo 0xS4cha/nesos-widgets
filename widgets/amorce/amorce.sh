@@ -1,7 +1,9 @@
 #!/bin/bash
 # The next step of Amorce (https://amorce.sacha-dev.me), a to-do app for Mac. Needs Amorce 1.6.
-# It reads the small file Amorce keeps for its widgets, asks Amorce to do the rest, and sends nothing anywhere.
+# It reads the next step Amorce keeps for its widgets, asks Amorce to do the rest, and sends nothing anywhere.
 FILE="${AMORCE_GLANCE:-$HOME/Library/Application Support/Amorce/glance.json}"
+# From the App Store, Amorce keeps that file to itself, and this small program inside the app reads it out.
+READER="${AMORCE_READER:-/Applications/Amorce.app/Contents/Helpers/amorce-mcp}"
 
 export LC_ALL=en_US.UTF-8
 case $NESOS_LANGUAGE in
@@ -22,6 +24,11 @@ case $1 in
 esac
 
 [ -r "$FILE" ] || FILE=/dev/null
+# Amorce 1.7 and older have a reader too, but it knows nothing about "glance" and waits for its input.
+look() {
+    if [ -z "$AMORCE_GLANCE" ] && [ -x "$READER" ] && "$READER" glance </dev/null 2>/dev/null | grep .; then return; fi
+    cat "$FILE"
+}
 
 # Amorce counts its dates from 2001, Unix from 1970.
 jq -s --argjson w "$words" '
@@ -55,4 +62,4 @@ def clock: (. | ceil) as $s | "\($s / 60 | floor):\("0\($s % 60)"[-2:])";
            elif $over then { title: $w.open, action: "open" } elif $ready then { title: $w.start, action: "start" } else { title: $w.open, action: "open" } end),
           (if $ready and $a.isBreak != true then { title: $w.done, action: "done" } else empty end)]) }
   end
-| with_entries(select(.value != null))' "$FILE"
+| with_entries(select(.value != null))' <(look)
